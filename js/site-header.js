@@ -38,10 +38,20 @@
     const dropdownHosts = document.querySelectorAll('.nav-has-dropdown');
     if (!dropdownHosts.length) return;
 
+    function closeSubmenus(container) {
+      if (!container) return;
+      container.querySelectorAll('.nav-dropdown-has-sub').forEach((subHost) => {
+        subHost.classList.remove('is-sub-open');
+        const subTrig = subHost.querySelector('.nav-sub-toggle');
+        if (subTrig) subTrig.setAttribute('aria-expanded', 'false');
+      });
+    }
+
     function closeAll(exceptHost) {
       dropdownHosts.forEach((host) => {
         if (host !== exceptHost) {
           host.classList.remove('is-open');
+          closeSubmenus(host);
           const trig = host.querySelector('[aria-expanded]');
           if (trig) trig.setAttribute('aria-expanded', 'false');
         }
@@ -64,6 +74,7 @@
           closeTimer = null;
         }
         if (open) closeAll(host);
+        else closeSubmenus(host);
         host.classList.toggle('is-open', open);
         trigger.setAttribute('aria-expanded', String(open));
       }
@@ -80,8 +91,95 @@
 
       host.addEventListener('mouseleave', () => {
         if (window.innerWidth >= 1024) {
-          closeTimer = setTimeout(() => setOpen(false), 140);
+          closeTimer = setTimeout(() => setOpen(false), 160);
         }
+      });
+
+      // Nested flyout submenus (e.g. Resources -> Podcast)
+      panel.querySelectorAll('.nav-dropdown-has-sub').forEach((subHost) => {
+        const subToggle = subHost.querySelector('.nav-sub-toggle');
+        const subLink = subHost.querySelector('.nav-dropdown-sub-link');
+        const subPanel = subHost.querySelector('.nav-submenu-panel');
+        if (!subPanel) return;
+
+        let subCloseTimer = null;
+
+        function positionSubPanel() {
+          subPanel.classList.remove('align-left');
+          const rect = subPanel.getBoundingClientRect();
+          if (rect.right > window.innerWidth - 16) {
+            subPanel.classList.add('align-left');
+          }
+        }
+
+        function setSubOpen(open) {
+          if (subCloseTimer) {
+            clearTimeout(subCloseTimer);
+            subCloseTimer = null;
+          }
+          if (open) {
+            panel.querySelectorAll('.nav-dropdown-has-sub').forEach((other) => {
+              if (other !== subHost) {
+                other.classList.remove('is-sub-open');
+                const otherBtn = other.querySelector('.nav-sub-toggle');
+                if (otherBtn) otherBtn.setAttribute('aria-expanded', 'false');
+              }
+            });
+          }
+          subHost.classList.toggle('is-sub-open', open);
+          if (subToggle) subToggle.setAttribute('aria-expanded', String(open));
+          if (open) positionSubPanel();
+        }
+
+        subHost.addEventListener('mouseenter', () => {
+          if (window.innerWidth >= 1024) setSubOpen(true);
+        });
+
+        subHost.addEventListener('mouseleave', () => {
+          if (window.innerWidth >= 1024) {
+            subCloseTimer = setTimeout(() => setSubOpen(false), 160);
+          }
+        });
+
+        if (subToggle) {
+          subToggle.addEventListener('click', (e) => {
+            e.preventDefault();
+            e.stopPropagation();
+            setSubOpen(!subHost.classList.contains('is-sub-open'));
+          });
+          subToggle.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowRight' || e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              setSubOpen(true);
+              const firstSubLink = subPanel.querySelector('a');
+              if (firstSubLink) firstSubLink.focus();
+            } else if (e.key === 'ArrowLeft' || e.key === 'Escape') {
+              e.preventDefault();
+              setSubOpen(false);
+            }
+          });
+        }
+
+        if (subLink) {
+          subLink.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowRight') {
+              e.preventDefault();
+              setSubOpen(true);
+              const firstSubLink = subPanel.querySelector('a');
+              if (firstSubLink) firstSubLink.focus();
+            }
+          });
+        }
+
+        subPanel.addEventListener('keydown', (e) => {
+          if (e.key === 'ArrowLeft' || e.key === 'Escape') {
+            e.preventDefault();
+            e.stopPropagation();
+            setSubOpen(false);
+            if (subToggle) subToggle.focus();
+            else if (subLink) subLink.focus();
+          }
+        });
       });
 
       trigger.addEventListener('keydown', (e) => {
@@ -152,8 +250,13 @@
         const panelId = btn.getAttribute('aria-controls');
         const panel = panelId ? document.getElementById(panelId) : btn.nextElementSibling;
         const expanded = btn.getAttribute('aria-expanded') === 'true';
-        btn.setAttribute('aria-expanded', String(!expanded));
-        if (panel) panel.classList.toggle('is-open', !expanded);
+        const nextExpanded = !expanded;
+        btn.setAttribute('aria-expanded', String(nextExpanded));
+        const sign = btn.querySelector('span[aria-hidden="true"]');
+        if (sign && (sign.textContent.trim() === '+' || sign.textContent.trim() === '−' || sign.textContent.trim() === '-')) {
+          sign.textContent = nextExpanded ? '−' : '+';
+        }
+        if (panel) panel.classList.toggle('is-open', nextExpanded);
       });
     });
 

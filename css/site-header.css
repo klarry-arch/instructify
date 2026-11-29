@@ -428,6 +428,151 @@ body {
   margin: 4px 6px;
 }
 
+/* ── Nested Flyout Sub-Menu (e.g. Resources -> Podcast Topics) ─ */
+.nav-dropdown-has-sub {
+  position: relative;
+}
+
+.nav-dropdown-sub-row {
+  display: flex;
+  align-items: stretch;
+  gap: 2px;
+  border-radius: 10px;
+  transition: background-color 0.16s ease;
+}
+
+.nav-dropdown-has-sub:hover > .nav-dropdown-sub-row,
+.nav-dropdown-has-sub.is-sub-open > .nav-dropdown-sub-row,
+.nav-dropdown-sub-row:focus-within {
+  background: #EFF6FF;
+}
+
+.nav-dropdown-sub-row .nav-dropdown-sub-link {
+  flex: 1;
+  min-width: 0;
+  border-radius: 10px 0 0 10px;
+}
+
+.nav-dropdown-sub-row .nav-dropdown-sub-link:hover {
+  background: transparent;
+}
+
+.nav-dropdown-has-sub:hover > .nav-dropdown-sub-row .nav-dropdown-icon,
+.nav-dropdown-has-sub.is-sub-open > .nav-dropdown-sub-row .nav-dropdown-icon {
+  background: #DBEAFE;
+  border-color: #BFDBFE;
+}
+
+.nav-dropdown-has-sub:hover > .nav-dropdown-sub-row .nav-dropdown-title,
+.nav-dropdown-has-sub.is-sub-open > .nav-dropdown-sub-row .nav-dropdown-title {
+  color: #2563EB;
+}
+
+.nav-sub-toggle {
+  flex-shrink: 0;
+  width: 34px;
+  min-height: 44px;
+  border: none;
+  background: transparent;
+  color: #5B5882;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border-radius: 0 10px 10px 0;
+  transition: color 0.16s ease, background-color 0.16s ease;
+}
+
+.nav-sub-toggle:hover,
+.nav-dropdown-has-sub.is-sub-open > .nav-dropdown-sub-row .nav-sub-toggle {
+  color: #2563EB;
+  background: rgba(37, 99, 235, 0.08);
+}
+
+.nav-sub-chevron {
+  transition: transform 0.18s ease;
+}
+
+.nav-dropdown-has-sub.is-sub-open > .nav-dropdown-sub-row .nav-sub-chevron {
+  transform: translateX(2px);
+}
+
+.nav-submenu-panel {
+  position: absolute;
+  top: -10px;
+  left: calc(100% + 8px);
+  min-width: 296px;
+  background: #FFFFFF;
+  border: 1px solid #E8E3D5;
+  border-radius: 16px;
+  box-shadow: 0 20px 44px -8px rgba(30, 27, 75, 0.18), 0 4px 12px rgba(30, 27, 75, 0.06);
+  padding: 10px;
+  z-index: 1220;
+  display: none;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.nav-submenu-panel::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -12px;
+  width: 12px;
+}
+
+.nav-submenu-panel.align-left {
+  left: auto;
+  right: calc(100% + 8px);
+}
+
+.nav-submenu-panel.align-left::before {
+  left: auto;
+  right: -12px;
+}
+
+.nav-dropdown-has-sub.is-sub-open > .nav-submenu-panel {
+  display: flex;
+  animation: navDropFade 0.16s ease-out;
+}
+
+.nav-submenu-header {
+  font-family: var(--font-menu, "Montserrat", "Plus Jakarta Sans", Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif) !important;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: #2563EB;
+  padding: 6px 12px 6px;
+  border-bottom: 1px solid #E8E3D5;
+  margin-bottom: 4px;
+}
+
+/* ── Mobile Nested Sub-Accordion (Resources -> Podcast) ──────── */
+.mobile-sub-accordion-group {
+  margin: 2px 0;
+}
+
+.mobile-sub-accordion-trigger {
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  padding: 9px 10px;
+  min-height: 44px;
+  color: #1E1B4B;
+}
+
+.mobile-sub-accordion-panel {
+  margin-left: 14px;
+  padding: 2px 0 8px 14px;
+  border-left: 2px solid #93C5FD;
+}
+
+.mobile-sub-accordion-panel .mobile-sub-link {
+  font-size: 14px !important;
+  padding: 8px 10px;
+}
+
 .nav-bootcamp-badge {
   color: var(--hdr-blue) !important;
   font-weight: 700;

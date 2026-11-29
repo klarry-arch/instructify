@@ -9,15 +9,15 @@
 
 const PODCAST_INFO = {
   name: "The Instructify Kenya Podcast",
-  mainTitle: "Conversations for a Smarter Future",
-  mantra: "Learn · Connect · Innovate · Transform",
-  heroSubtitle: "Where educators connect, ideas grow, and the future of learning takes shape.",
-  description: "A premium educator-focused media and knowledge platform bridging classroom practice, emerging technology, curriculum leadership, and the future of African education.",
+  mainTitle: "Digital Literacy, Safe Internet & Smarter Learning",
+  mantra: "Learn · Protect · Connect · Empower",
+  heroSubtitle: "Practical conversations on digital literacy skills, safe internet use, data privacy, digital citizenship, and ethical technology for educators, learners, and families across Kenya.",
+  description: "Instructify Kenya's educator and learner audio series dedicated to digital literacy skills, safe internet use, data privacy and ODPC compliance, digital citizenship, media literacy, and classroom innovation.",
   host: {
     name: "Alex Nderitu",
     title: "Lead Educator & EdTech Strategist",
     organization: "Instructify Kenya",
-    bio: "Passionate about transforming education across East Africa through digital pedagogical innovations, teacher empowerment, and future-fit competency frameworks. Alex hosts senior policymakers, researchers, master teachers, and changemakers to uncover actionable solutions for tomorrow's classrooms.",
+    bio: "Passionate about transforming education across East Africa through practical digital literacy, child online protection, data privacy awareness, and future-fit competency frameworks. Alex hosts privacy experts, child-safety advocates, master teachers, and EdTech leaders to turn big digital questions into daily school and home habits.",
     image: "assets/images/founder_alex.jpg",
     linkedin: "https://www.linkedin.com/company/instructifykenya",
     twitter: "https://x.com/instructifykenya",
@@ -32,17 +32,352 @@ const PODCAST_INFO = {
   ],
   categories: [
     "All",
-    "Pedagogy",
-    "Technology",
+    "Digital Literacy",
+    "Safe Internet",
+    "Data Privacy",
+    "Digital Citizenship",
+    "Media Literacy",
     "AI",
+    "Pedagogy",
     "Curriculum",
     "Leadership",
-    "Innovation",
     "ICT"
   ]
 };
 
 const PODCAST_EPISODES = [
+  {
+    id: "ep-dl-01",
+    slug: "digital-literacy-skills-every-educator-and-learner-needs",
+    number: "S2 · Ep 01",
+    episodeNum: 11,
+    title: "Digital Literacy Skills Every Educator & Learner Needs Today",
+    subtitle: "Moving beyond basic typing to confident cloud collaboration, critical search, and CBC digital fluency.",
+    description: "Dr. Wanjiku Njoroge unpacks the practical digital literacy skills teachers, students, and parents need in 2026—from organizing cloud workspaces and verifying online sources to embedding the CBC Digital Literacy core competency in every subject.",
+    category: "Digital Literacy",
+    tags: ["Digital Literacy", "Digital Citizenship", "Pedagogy", "ICT", "CBC"],
+    date: "October 18, 2026",
+    isoDate: "2026-10-18",
+    duration: "42 min",
+    durationSeconds: 2520,
+    audioUrl: "https://actions.google.com/sounds/v1/ambiences/rain_heavy.ogg",
+    videoEmbedUrl: "https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ",
+    videoThumbnail: "assets/images/founder_alex.jpg",
+    featured: true,
+    themeColor: "#2563EB",
+    coverGradient: "linear-gradient(135deg, #1E1B4B 0%, #1D4ED8 55%, #2563EB 100%)",
+    guest: {
+      id: "guest-wanjiku-njoroge",
+      name: "Dr. Wanjiku Njoroge",
+      title: "Director of Digital Literacy & CBC Innovation",
+      organization: "Kenya Digital Skills Network",
+      bio: "Digital education specialist who has designed school-wide digital fluency frameworks and teacher coaching toolkits across 28 Kenyan counties.",
+      avatarBg: "linear-gradient(135deg, #EFF6FF 0%, #DBEAFE 100%)",
+      accentColor: "#2563EB",
+      initials: "WN",
+      expertise: ["Digital Literacy", "CBC Core Competencies", "Cloud Fluency"],
+      linkedin: "https://www.linkedin.com",
+      twitter: "https://twitter.com"
+    },
+    takeaways: [
+      "True digital literacy combines technical device fluency, critical information evaluation, and safe digital creation.",
+      "Schools build lasting digital confidence when everyday tasks—schemes of work, learner portfolios, and club notices—use structured cloud habits.",
+      "Teaching learners how search engines rank results prevents blind copy-pasting and builds genuine research competence.",
+      "Every subject teacher—not just the Computer Studies department—shares ownership of the CBC Digital Literacy competency."
+    ],
+    classroomActions: {
+      tryIt: "Run a 15-minute 'Smart Search Challenge' where learners compare three search results on a class topic and identify which source is most credible and why.",
+      adaptIt: "In low-device labs, pair three learners per computer with rotating Navigator, Researcher, and Note-Taker roles so every child builds keyboard and browser fluency.",
+      transformIt: "Map a school-wide Digital Literacy Progression Ladder from Grade 1 to Grade 12 covering file hygiene, collaboration, safe browsing, and digital creation."
+    },
+    transcript: [
+      { time: "00:00", timestampSeconds: 0, speaker: "Alex Nderitu (Host)", text: "Welcome to our special series on Digital Literacy, Safe Internet Use, Data Privacy, and Digital Citizenship. Today Dr. Wanjiku Njoroge joins us to define the real digital literacy skills every learner and educator needs." },
+      { time: "04:15", timestampSeconds: 255, speaker: "Dr. Wanjiku Njoroge", text: "Handing a child a smartphone does not make them digitally literate. Knowing how to scroll is not the same as knowing how to verify a source, protect an account, or collaborate responsibly." },
+      { time: "16:40", timestampSeconds: 1000, speaker: "Dr. Wanjiku Njoroge", text: "Under CBC, Digital Literacy is a core competency across all learning areas. A Kiswahili, Science, or Social Studies teacher can reinforce critical digital habits in ten minutes a week." },
+      { time: "34:20", timestampSeconds: 2060, speaker: "Alex Nderitu (Host)", text: "What is the single best first step for a teacher who still feels intimidated by new digital tools?" },
+      { time: "36:05", timestampSeconds: 2165, speaker: "Dr. Wanjiku Njoroge", text: "Pick one practical workflow—like organizing lesson folders in OneDrive or Google Drive—master it with a colleague, and let your learners see you model lifelong digital learning." }
+    ],
+    relatedCourse: {
+      title: "Digital Literacy & ICT Integration",
+      category: "Digital Skills",
+      link: "courses.html?category=Digital"
+    }
+  },
+  {
+    id: "ep-dl-02",
+    slug: "safe-internet-use-protecting-children-and-teens-online",
+    number: "S2 · Ep 02",
+    episodeNum: 12,
+    title: "Safe Internet Use: Protecting Learners from Online Risks",
+    subtitle: "Practical guardrails against phishing, cyberbullying, unsafe links, and harmful online grooming.",
+    description: "Child Online Protection specialist Samuel Ochieng shares an actionable blueprint for Kenyan schools and families to keep learners safe online—covering safe browsing habits, reporting pathways, parental controls, and open digital conversations.",
+    category: "Safe Internet",
+    tags: ["Safe Internet", "Digital Literacy", "Digital Citizenship", "Online Safety"],
+    date: "October 22, 2026",
+    isoDate: "2026-10-22",
+    duration: "45 min",
+    durationSeconds: 2700,
+    audioUrl: "https://actions.google.com/sounds/v1/ambiences/rain_heavy.ogg",
+    videoEmbedUrl: "https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ",
+    videoThumbnail: "assets/images/founder_alex.jpg",
+    featured: false,
+    themeColor: "#15803D",
+    coverGradient: "linear-gradient(135deg, #1E1B4B 0%, #14532D 55%, #15803D 100%)",
+    guest: {
+      id: "guest-samuel-ochieng",
+      name: "Samuel Ochieng",
+      title: "Child Online Protection Specialist",
+      organization: "East Africa Safer Internet Alliance",
+      bio: "Leads safer-internet workshops for headteachers, guidance counselors, and parent associations across Kenya, focusing on proactive youth safeguarding.",
+      avatarBg: "linear-gradient(135deg, #F0FDF4 0%, #BBF7D0 100%)",
+      accentColor: "#15803D",
+      initials: "SO",
+      expertise: ["Safe Internet Use", "Child Online Protection", "Cyberbullying Response"],
+      linkedin: "https://www.linkedin.com",
+      twitter: "https://twitter.com"
+    },
+    takeaways: [
+      "Fear-based internet bans drive young people into secrecy; calm, judgment-free dialogue makes learners far more likely to report suspicious contacts.",
+      "Teach the 'Pause, Check, Verify' rule before clicking shortened links, pop-up giveaways, or unfamiliar WhatsApp attachments.",
+      "Safe search filters, browser extensions, and DNS filtering provide a helpful safety net, but digital judgement remains the strongest shield.",
+      "Every school needs a clear, student-friendly Cyberbullying & Online Safety Reporting Protocol alongside its physical safeguarding policy."
+    ],
+    classroomActions: {
+      tryIt: "Display three real-looking sample messages (one legitimate school notice, two phishing scams) and let students spot the red flags together.",
+      adaptIt: "Host a 20-minute Parent Digital Safety Clinic during termly academic clinics demonstrating YouTube Restricted Mode, Google Family Link, and safe Wi-Fi schedules.",
+      transformIt: "Launch a student-led Safer Internet Ambassadors club that co-creates posters and assembly skits on spotting scams and standing up against cyberbullying."
+    },
+    transcript: [
+      { time: "00:00", timestampSeconds: 0, speaker: "Alex Nderitu (Host)", text: "Welcome back to The Instructify Kenya Podcast. Today Samuel Ochieng helps us answer a question every parent and teacher asks: how do we make safe internet use second nature for our learners?" },
+      { time: "06:10", timestampSeconds: 370, speaker: "Samuel Ochieng", text: "We teach children how to cross a busy road in Nairobi long before they walk alone. Safe internet use deserves the exact same calm, practical rehearsal." },
+      { time: "21:30", timestampSeconds: 1290, speaker: "Samuel Ochieng", text: "If a teenager feels they will immediately lose their device for reporting a creepy message, they will hide it. Safety starts with trust plus clear guardrails." }
+    ],
+    relatedCourse: {
+      title: "Digital Literacy & Online Safety for Schools",
+      category: "Digital Skills",
+      link: "courses.html?category=Digital"
+    }
+  },
+  {
+    id: "ep-dl-03",
+    slug: "data-privacy-and-protection-in-kenyan-schools",
+    number: "S2 · Ep 03",
+    episodeNum: 13,
+    title: "Data Privacy & Protection: Safeguarding Learners & School Data",
+    subtitle: "Navigating Kenya's Data Protection Act (2019), informed consent, password hygiene, and secure school records.",
+    description: "Data privacy lawyer Adv. Faith Mutindi translates Kenya's Data Protection Act and ODPC requirements into plain English for teachers and school administrators—covering student photos, WhatsApp parent groups, LMS privacy, and strong account security.",
+    category: "Data Privacy",
+    tags: ["Data Privacy", "Safe Internet", "Leadership", "Digital Literacy"],
+    date: "October 26, 2026",
+    isoDate: "2026-10-26",
+    duration: "46 min",
+    durationSeconds: 2760,
+    audioUrl: "https://actions.google.com/sounds/v1/ambiences/rain_heavy.ogg",
+    videoEmbedUrl: "https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ",
+    videoThumbnail: "assets/images/founder_alex.jpg",
+    featured: false,
+    themeColor: "#7C3AED",
+    coverGradient: "linear-gradient(135deg, #1E1B4B 0%, #4C1D95 55%, #7C3AED 100%)",
+    guest: {
+      id: "guest-faith-mutindi",
+      name: "Adv. Faith Mutindi",
+      title: "Data Privacy Counsel & EdTech Compliance Advisor",
+      organization: "Nairobi Privacy & Governance Lab",
+      bio: "Advises Kenyan schools, universities, and EdTech startups on Office of the Data Protection Commissioner (ODPC) registration, child data consent, and breach prevention.",
+      avatarBg: "linear-gradient(135deg, #F3EEFF 0%, #DDD6FE 100%)",
+      accentColor: "#7C3AED",
+      initials: "FM",
+      expertise: ["Kenya Data Protection Act", "Learner Privacy", "Password & Account Hygiene"],
+      linkedin: "https://www.linkedin.com",
+      twitter: "https://twitter.com"
+    },
+    takeaways: [
+      "Learner admission records, health notes, exam scores, and identifiable photos are protected personal data under Kenya's Data Protection Act (2019).",
+      "Schools must collect clear, informed parental consent before publishing student photos or names on social media or public newsletters.",
+      "Never share full student spreadsheets, ID numbers, or medical details in unencrypted public WhatsApp groups or unlocked shared computers.",
+      "Passphrases (12+ characters), unique passwords per platform, and two-factor authentication (2FA) stop over 90% of account takeovers."
+    ],
+    classroomActions: {
+      tryIt: "Guide learners through a 'Privacy Settings Checkup' showing why location tags, phone numbers, school uniforms, and birthdates should never be public on profiles.",
+      adaptIt: "Replace shared staff-room sticky-note passwords with role-based school accounts and automatic 5-minute screen locks on lab PCs.",
+      transformIt: "Draft a simple one-page School Data Privacy Charter & Photo Consent Form aligned with ODPC guidelines and review it at every annual admission intake."
+    },
+    transcript: [
+      { time: "00:00", timestampSeconds: 0, speaker: "Alex Nderitu (Host)", text: "Every school today handles thousands of sensitive learner and parent records. Today Adv. Faith Mutindi breaks down practical Data Privacy and Protection in Kenyan schools." },
+      { time: "07:45", timestampSeconds: 465, speaker: "Adv. Faith Mutindi", text: "Data privacy isn't just a legal checklist for big banks. When a school posts a child's full name, uniform badge, and home estate online without consent, that creates real-world risk." },
+      { time: "25:15", timestampSeconds: 1515, speaker: "Adv. Faith Mutindi", text: "Start with data minimization: only collect what you genuinely need to teach and care for the learner, lock where it lives, and enable two-factor authentication on every admin account." }
+    ],
+    relatedCourse: {
+      title: "School Leadership & Digital Governance",
+      category: "Leadership",
+      link: "courses.html?category=Leadership"
+    }
+  },
+  {
+    id: "ep-dl-04",
+    slug: "raising-responsible-digital-citizens-ethics-and-empathy",
+    number: "S2 · Ep 04",
+    episodeNum: 14,
+    title: "Raising Responsible Digital Citizens: Ethics, Empathy & Digital Footprints",
+    subtitle: "Cultivating kindness, intellectual honesty, and positive online identity across classrooms and social media.",
+    description: "Digital ethics educator Rev. Peter Kipchumba explores how teachers and parents can shape character online—teaching learners to manage their permanent digital footprint, credit creators fairly, and practice empathy in chats, forums, and social spaces.",
+    category: "Digital Citizenship",
+    tags: ["Digital Citizenship", "Digital Literacy", "Safe Internet", "Curriculum"],
+    date: "October 30, 2026",
+    isoDate: "2026-10-30",
+    duration: "40 min",
+    durationSeconds: 2400,
+    audioUrl: "https://actions.google.com/sounds/v1/ambiences/rain_heavy.ogg",
+    videoEmbedUrl: "https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ",
+    videoThumbnail: "assets/images/founder_alex.jpg",
+    featured: false,
+    themeColor: "#0284C7",
+    coverGradient: "linear-gradient(135deg, #1E1B4B 0%, #0C4A6E 55%, #0284C7 100%)",
+    guest: {
+      id: "guest-peter-kipchumba",
+      name: "Rev. Peter Kipchumba",
+      title: "Digital Ethics Educator & Student Wellbeing Lead",
+      organization: "Values-First Digital Schools Kenya",
+      bio: "Curriculum author and school chaplain integrating Ubuntu values, empathy, and positive digital citizenship into Kenyan upper-primary and secondary character programmes.",
+      avatarBg: "linear-gradient(135deg, #E0F2FE 0%, #BAE6FD 100%)",
+      accentColor: "#0284C7",
+      initials: "PK",
+      expertise: ["Digital Citizenship", "Online Ethics", "Positive Digital Footprints"],
+      linkedin: "https://www.linkedin.com",
+      twitter: "https://twitter.com"
+    },
+    takeaways: [
+      "Digital citizenship is character in action: the same respect, honesty, and Ubuntu we expect in person applies behind every screen.",
+      "Screenshots last forever—teaching learners the 'Billboard Test' before posting prevents impulsive harm to themselves and classmates.",
+      "Respecting copyright, citing sources, and crediting photographers teaches young creators to value both others' work and their own.",
+      "Empower learners to build positive digital footprints through coding showcases, writing blogs, and community problem-solving projects."
+    ],
+    classroomActions: {
+      tryIt: "Co-author a 5-point 'Class Digital Citizenship Pledge' with your students covering respectful replies, no sharing screenshots without permission, and honest citation.",
+      adaptIt: "Use role-play scenario cards about group-chat disagreements so learners practice de-escalating conflict online before it escalates.",
+      transformIt: "Embed Digital Citizenship mini-modules into Pastoral Programme of Instruction (PPI), Guidance & Counseling, and ICT clubs termly."
+    },
+    transcript: [
+      { time: "00:00", timestampSeconds: 0, speaker: "Alex Nderitu (Host)", text: "Being connected is easy; being a wise, kind, ethical digital citizen takes intentional mentorship. Today Rev. Peter Kipchumba joins us on Raising Responsible Digital Citizens." },
+      { time: "08:20", timestampSeconds: 500, speaker: "Rev. Peter Kipchumba", text: "Our African principle of Ubuntu—I am because we are—is the ultimate antidote to online cruelty. Behind every username is a real human being." },
+      { time: "23:10", timestampSeconds: 1390, speaker: "Rev. Peter Kipchumba", text: "Instead of only telling teens what not to post, invite them to build a portfolio of kindness, curiosity, and innovation they will be proud of ten years from now." }
+    ],
+    relatedCourse: {
+      title: "Digital Skills & Responsible Citizenship",
+      category: "Digital Skills",
+      link: "courses.html?category=Digital"
+    }
+  },
+  {
+    id: "ep-dl-05",
+    slug: "media-literacy-misinformation-and-ai-deepfakes",
+    number: "S2 · Ep 05",
+    episodeNum: 15,
+    title: "Media Literacy, Misinformation & AI Deepfakes in the Classroom",
+    subtitle: "Equipping learners to fact-check viral forwards, spot synthetic media, and think critically online.",
+    description: "Fact-checking trainer Lydia Wambui shares simple, classroom-ready verification habits—from lateral reading and reverse image checks to identifying AI-generated voice clones and fabricated headlines before pressing forward.",
+    category: "Media Literacy",
+    tags: ["Media Literacy", "Digital Literacy", "AI", "Digital Citizenship"],
+    date: "November 03, 2026",
+    isoDate: "2026-11-03",
+    duration: "39 min",
+    durationSeconds: 2340,
+    audioUrl: "https://actions.google.com/sounds/v1/ambiences/rain_heavy.ogg",
+    videoEmbedUrl: "https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ",
+    videoThumbnail: "assets/images/founder_alex.jpg",
+    featured: false,
+    themeColor: "#D97706",
+    coverGradient: "linear-gradient(135deg, #1E1B4B 0%, #78350F 55%, #D97706 100%)",
+    guest: {
+      id: "guest-lydia-wambui",
+      name: "Lydia Wambui",
+      title: "Fact-Checking Editor & Media Literacy Trainer",
+      organization: "Africa Verify Education Desk",
+      bio: "Journalist and media literacy educator training teachers and youth across East Africa to combat disinformation, viral hoaxes, and synthetic AI manipulation.",
+      avatarBg: "linear-gradient(135deg, #FEF9C3 0%, #FDE68A 100%)",
+      accentColor: "#B45309",
+      initials: "LW",
+      expertise: ["Media Literacy", "Fact-Checking", "AI Deepfake Awareness"],
+      linkedin: "https://www.linkedin.com",
+      twitter: "https://twitter.com"
+    },
+    takeaways: [
+      "Emotional headlines designed to trigger instant outrage or panic are the number-one hallmark of viral misinformation.",
+      "Teach the SIFT method—Stop, Investigate the source, Find better coverage, Trace claims to the original—as a 60-second classroom reflex.",
+      "With realistic AI images and voice clones, healthy skepticism and cross-checking official channels are core 21st-century survival skills.",
+      "Media literacy strengthens both academic research quality and civic resilience across communities."
+    ],
+    classroomActions: {
+      tryIt: "Run a 'Real or AI?' visual warm-up with 4 images and ask learners to inspect hands, text, lighting, and source metadata before voting.",
+      adaptIt: "Print anonymized examples of viral 'forwarded many times' chain messages and have groups apply a 4-question verification checklist offline.",
+      transformIt: "Integrate a Media & Information Literacy week into school library programmes across Languages, Social Studies, and Computer Studies."
+    },
+    transcript: [
+      { time: "00:00", timestampSeconds: 0, speaker: "Alex Nderitu (Host)", text: "In a world of viral forwards and ultra-realistic AI deepfakes, how do we teach young people what to trust? Lydia Wambui joins us to unpack Media Literacy in the classroom." },
+      { time: "05:30", timestampSeconds: 330, speaker: "Lydia Wambui", text: "Fact-checkers rarely stay on one webpage. They open a new tab and ask: who is behind this claim, and what do independent trusted sources say?" },
+      { time: "22:45", timestampSeconds: 1365, speaker: "Lydia Wambui", text: "When students realize that pausing ten seconds before forwarding protects their whole family from hoaxes and scams, media literacy becomes deeply personal." }
+    ],
+    relatedCourse: {
+      title: "AI for Educators & Critical Media Literacy",
+      category: "AI & Digital Skills",
+      link: "courses.html?category=AI"
+    }
+  },
+  {
+    id: "ep-dl-06",
+    slug: "cybersecurity-hygiene-and-digital-wellbeing-for-schools",
+    number: "S2 · Ep 06",
+    episodeNum: 16,
+    title: "Cybersecurity Hygiene & Digital Wellbeing for Kenyan Campuses",
+    subtitle: "Securing school Wi-Fi, stopping mobile-money scams, and fostering healthy screen-time balance.",
+    description: "School network architect Eng. Kevin Mwenda outlines practical, budget-friendly cybersecurity essentials for schools and teachers—protecting shared labs from malware, defeating social-engineering scams, and balancing productivity with digital wellbeing.",
+    category: "Safe Internet",
+    tags: ["Safe Internet", "Data Privacy", "Digital Literacy", "ICT"],
+    date: "November 07, 2026",
+    isoDate: "2026-11-07",
+    duration: "43 min",
+    durationSeconds: 2580,
+    audioUrl: "https://actions.google.com/sounds/v1/ambiences/rain_heavy.ogg",
+    videoEmbedUrl: "https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ",
+    videoThumbnail: "assets/images/founder_alex.jpg",
+    featured: false,
+    themeColor: "#E11D48",
+    coverGradient: "linear-gradient(135deg, #1E1B4B 0%, #881337 55%, #E11D48 100%)",
+    guest: {
+      id: "guest-kevin-mwenda",
+      name: "Eng. Kevin Mwenda",
+      title: "School Network Security Architect",
+      organization: "SecureCampus Africa",
+      bio: "Cybersecurity engineer helping schools, TVETs, and training institutes secure Wi-Fi networks, prevent ransomware, and build practical cyber-hygiene cultures.",
+      avatarBg: "linear-gradient(135deg, #FFE4E6 0%, #FECDD3 100%)",
+      accentColor: "#E11D48",
+      initials: "KM",
+      expertise: ["Cyber Hygiene", "School Network Security", "Digital Wellbeing"],
+      linkedin: "https://www.linkedin.com",
+      twitter: "https://twitter.com"
+    },
+    takeaways: [
+      "Separate guest/student Wi-Fi from administrative finance and exam networks—this single step prevents most school network breaches.",
+      "Regular automatic OS updates and verified offline backups (3-2-1 backup rule) protect school records against ransomware.",
+      "Beware urgent mobile-money or SIM-swap scams impersonating school bursars or ministry officials—always verify via known official phone numbers.",
+      "Digital wellbeing matters too: scheduled screen-free evenings, notification boundaries, and ergonomic lab breaks sustain teacher and student health."
+    ],
+    classroomActions: {
+      tryIt: "Audit one device today: run pending security updates, turn on 2FA for your main email, and silence non-essential notification banners during teaching hours.",
+      adaptIt: "Post a clear '5 Golden Rules of Computer Lab Security' chart by the lab door covering USB scans, logging out, and never installing cracked software.",
+      transformIt: "Schedule a termly IT & Cyber Hygiene Checkup combining backup recovery tests, Wi-Fi password rotation, and a 30-minute staff refresher."
+    },
+    transcript: [
+      { time: "00:00", timestampSeconds: 0, speaker: "Alex Nderitu (Host)", text: "Cybersecurity and digital wellbeing go hand in hand for modern schools. Eng. Kevin Mwenda shares practical cyber-hygiene habits any school can start this week." },
+      { time: "09:10", timestampSeconds: 550, speaker: "Eng. Kevin Mwenda", text: "You don't need a million-shilling firewall to protect your school. Separating admin Wi-Fi from student Wi-Fi and keeping offline exam backups eliminates most catastrophic risks." },
+      { time: "27:40", timestampSeconds: 1660, speaker: "Eng. Kevin Mwenda", text: "Healthy tech use also means knowing when to log off. Rested teachers and well-rested learners make sharper, safer choices online." }
+    ],
+    relatedCourse: {
+      title: "ICT Integration & Safe Digital Classrooms",
+      category: "ICT & Security",
+      link: "courses.html?category=ICT"
+    }
+  },
   {
     id: "ep-01",
     slug: "is-the-classroom-ready-for-the-future",
@@ -60,7 +395,7 @@ const PODCAST_EPISODES = [
     audioUrl: "https://actions.google.com/sounds/v1/ambiences/rain_heavy.ogg",
     videoEmbedUrl: "https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ",
     videoThumbnail: "assets/images/founder_alex.jpg",
-    featured: true,
+    featured: false,
     themeColor: "#2563EB",
     coverGradient: "linear-gradient(135deg, #091929 0%, #17326B 50%, #2563EB 100%)",
     guest: {
@@ -588,6 +923,96 @@ const PODCAST_EPISODES = [
  * Guest directory for the "Meet Our Guests" section
  */
 const PODCAST_GUESTS = [
+  {
+    id: "guest-wanjiku-njoroge",
+    name: "Dr. Wanjiku Njoroge",
+    title: "Director of Digital Literacy & CBC Innovation",
+    organization: "Kenya Digital Skills Network",
+    bio: "Digital education specialist who has designed school-wide digital fluency frameworks and teacher coaching toolkits across 28 Kenyan counties.",
+    avatarBg: "linear-gradient(135deg, #EFF6FF 0%, #DBEAFE 100%)",
+    accentColor: "#2563EB",
+    initials: "WN",
+    expertise: ["Digital Literacy", "CBC Core Competencies", "Cloud Fluency"],
+    featuredEpisodes: ["S2 · Ep 01: Digital Literacy Skills Every Educator & Learner Needs Today"],
+    featuredEpisodeId: "ep-dl-01",
+    linkedin: "https://www.linkedin.com",
+    twitter: "https://twitter.com"
+  },
+  {
+    id: "guest-samuel-ochieng",
+    name: "Samuel Ochieng",
+    title: "Child Online Protection Specialist",
+    organization: "East Africa Safer Internet Alliance",
+    bio: "Leads safer-internet workshops for headteachers, guidance counselors, and parent associations across Kenya, focusing on proactive youth safeguarding.",
+    avatarBg: "linear-gradient(135deg, #F0FDF4 0%, #BBF7D0 100%)",
+    accentColor: "#15803D",
+    initials: "SO",
+    expertise: ["Safe Internet Use", "Child Online Protection", "Cyberbullying Response"],
+    featuredEpisodes: ["S2 · Ep 02: Safe Internet Use: Protecting Learners from Online Risks"],
+    featuredEpisodeId: "ep-dl-02",
+    linkedin: "https://www.linkedin.com",
+    twitter: "https://twitter.com"
+  },
+  {
+    id: "guest-faith-mutindi",
+    name: "Adv. Faith Mutindi",
+    title: "Data Privacy Counsel & EdTech Compliance Advisor",
+    organization: "Nairobi Privacy & Governance Lab",
+    bio: "Advises Kenyan schools, universities, and EdTech startups on Office of the Data Protection Commissioner (ODPC) registration, child data consent, and breach prevention.",
+    avatarBg: "linear-gradient(135deg, #F3EEFF 0%, #DDD6FE 100%)",
+    accentColor: "#7C3AED",
+    initials: "FM",
+    expertise: ["Kenya Data Protection Act", "Learner Privacy", "Password Hygiene"],
+    featuredEpisodes: ["S2 · Ep 03: Data Privacy & Protection: Safeguarding Learners & School Data"],
+    featuredEpisodeId: "ep-dl-03",
+    linkedin: "https://www.linkedin.com",
+    twitter: "https://twitter.com"
+  },
+  {
+    id: "guest-peter-kipchumba",
+    name: "Rev. Peter Kipchumba",
+    title: "Digital Ethics Educator & Student Wellbeing Lead",
+    organization: "Values-First Digital Schools Kenya",
+    bio: "Curriculum author and school chaplain integrating Ubuntu values, empathy, and positive digital citizenship into Kenyan upper-primary and secondary character programmes.",
+    avatarBg: "linear-gradient(135deg, #E0F2FE 0%, #BAE6FD 100%)",
+    accentColor: "#0284C7",
+    initials: "PK",
+    expertise: ["Digital Citizenship", "Online Ethics", "Digital Footprints"],
+    featuredEpisodes: ["S2 · Ep 04: Raising Responsible Digital Citizens: Ethics, Empathy & Digital Footprints"],
+    featuredEpisodeId: "ep-dl-04",
+    linkedin: "https://www.linkedin.com",
+    twitter: "https://twitter.com"
+  },
+  {
+    id: "guest-lydia-wambui",
+    name: "Lydia Wambui",
+    title: "Fact-Checking Editor & Media Literacy Trainer",
+    organization: "Africa Verify Education Desk",
+    bio: "Journalist and media literacy educator training teachers and youth across East Africa to combat disinformation, viral hoaxes, and synthetic AI manipulation.",
+    avatarBg: "linear-gradient(135deg, #FEF9C3 0%, #FDE68A 100%)",
+    accentColor: "#B45309",
+    initials: "LW",
+    expertise: ["Media Literacy", "Fact-Checking", "AI Deepfake Awareness"],
+    featuredEpisodes: ["S2 · Ep 05: Media Literacy, Misinformation & AI Deepfakes in the Classroom"],
+    featuredEpisodeId: "ep-dl-05",
+    linkedin: "https://www.linkedin.com",
+    twitter: "https://twitter.com"
+  },
+  {
+    id: "guest-kevin-mwenda",
+    name: "Eng. Kevin Mwenda",
+    title: "School Network Security Architect",
+    organization: "SecureCampus Africa",
+    bio: "Cybersecurity engineer helping schools, TVETs, and training institutes secure Wi-Fi networks, prevent ransomware, and build practical cyber-hygiene cultures.",
+    avatarBg: "linear-gradient(135deg, #FFE4E6 0%, #FECDD3 100%)",
+    accentColor: "#E11D48",
+    initials: "KM",
+    expertise: ["Cyber Hygiene", "School Network Security", "Digital Wellbeing"],
+    featuredEpisodes: ["S2 · Ep 06: Cybersecurity Hygiene & Digital Wellbeing for Kenyan Campuses"],
+    featuredEpisodeId: "ep-dl-06",
+    linkedin: "https://www.linkedin.com",
+    twitter: "https://twitter.com"
+  },
   {
     id: "guest-angela-mutua",
     name: "Dr. Angela Mutua",

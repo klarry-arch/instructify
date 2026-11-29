@@ -77,6 +77,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const latestDescEl = document.getElementById('latest-ep-desc');
     const latestGuestNameEl = document.getElementById('latest-guest-name');
     const latestGuestTitleEl = document.getElementById('latest-guest-title');
+    const latestGuestInitialsEl = document.getElementById('latest-guest-initials');
     const latestNumBadge = document.getElementById('latest-ep-num');
     const latestDateBadge = document.getElementById('latest-ep-date');
     const latestDurationBadge = document.getElementById('latest-ep-duration');
@@ -87,10 +88,16 @@ document.addEventListener('DOMContentLoaded', () => {
     if (latestDescEl) latestDescEl.textContent = ep.description;
     if (latestGuestNameEl) latestGuestNameEl.textContent = ep.guest.name;
     if (latestGuestTitleEl) latestGuestTitleEl.textContent = `${ep.guest.title} · ${ep.guest.organization}`;
+    if (latestGuestInitialsEl) {
+      latestGuestInitialsEl.textContent = ep.guest.initials;
+      if (ep.guest.avatarBg) latestGuestInitialsEl.style.background = ep.guest.avatarBg;
+      if (ep.guest.accentColor) latestGuestInitialsEl.style.color = ep.guest.accentColor;
+    }
     if (latestNumBadge) latestNumBadge.textContent = ep.number;
     if (latestDateBadge) latestDateBadge.textContent = ep.date;
     if (latestDurationBadge) latestDurationBadge.textContent = ep.duration;
     if (latestCatBadge) latestCatBadge.textContent = ep.category;
+    if (totalTimeEl && ep.durationSeconds) totalTimeEl.textContent = formatTime(ep.durationSeconds);
     if (latestWatchBtn) {
       latestWatchBtn.onclick = () => openVideoModal(ep.id);
     }
@@ -238,24 +245,92 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // ── Category Filter Pills Bar ──
+  // ── Category Filter Pills Bar & URL Topic Deep-Linking ──
   let activeCategory = "All";
+
+  function resolveCategoryParam(raw) {
+    if (!raw || typeof PODCAST_INFO === 'undefined') return null;
+    const normalized = raw.trim().toLowerCase().replace(/[-_+]+/g, ' ');
+    const aliasMap = {
+      'all': 'All',
+      'digital literacy': 'Digital Literacy',
+      'digital skills': 'Digital Literacy',
+      'safe internet': 'Safe Internet',
+      'safe internet use': 'Safe Internet',
+      'online safety': 'Safe Internet',
+      'cybersecurity': 'Safe Internet',
+      'data privacy': 'Data Privacy',
+      'privacy': 'Data Privacy',
+      'data protection': 'Data Privacy',
+      'digital citizenship': 'Digital Citizenship',
+      'citizenship': 'Digital Citizenship',
+      'media literacy': 'Media Literacy',
+      'misinformation': 'Media Literacy',
+      'ai': 'AI',
+      'pedagogy': 'Pedagogy',
+      'curriculum': 'Curriculum',
+      'leadership': 'Leadership',
+      'ict': 'ICT'
+    };
+    if (aliasMap[normalized]) return aliasMap[normalized];
+    const direct = PODCAST_INFO.categories.find(c => c.toLowerCase() === normalized);
+    return direct || null;
+  }
+
+  function syncActiveCategoryUI() {
+    if (categoryPillsContainer) {
+      categoryPillsContainer.querySelectorAll('.cat-pill').forEach(b => {
+        const isMatch = b.getAttribute('data-cat') === activeCategory;
+        b.classList.toggle('active', isMatch);
+        b.setAttribute('aria-pressed', String(isMatch));
+      });
+    }
+    document.querySelectorAll('[data-podcast-topic]').forEach(el => {
+      const isMatch = el.getAttribute('data-podcast-topic') === activeCategory;
+      el.classList.toggle('is-active', isMatch);
+    });
+  }
+
+  window.selectPodcastCategory = function(catName, shouldScroll = false) {
+    const resolved = resolveCategoryParam(catName) || 'All';
+    activeCategory = resolved;
+    syncActiveCategoryUI();
+    filterAndRenderEpisodes();
+
+    if (window.history && window.history.replaceState && !document.getElementById('episode-detail-root')) {
+      const url = new URL(window.location.href);
+      if (resolved === 'All') url.searchParams.delete('category');
+      else url.searchParams.set('category', resolved);
+      window.history.replaceState({}, '', url.pathname + url.search + url.hash);
+    }
+
+    if (shouldScroll) {
+      const lib = document.getElementById('episode-library');
+      if (lib) lib.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  };
 
   function renderCategoryPills() {
     if (!categoryPillsContainer || typeof PODCAST_INFO === 'undefined') return;
 
     categoryPillsContainer.innerHTML = PODCAST_INFO.categories.map(cat => `
-      <button class="cat-pill ${cat === activeCategory ? 'active' : ''}" data-cat="${cat}" aria-label="Filter by ${cat}">
+      <button type="button" class="cat-pill ${cat === activeCategory ? 'active' : ''}" data-cat="${cat}" aria-pressed="${cat === activeCategory}" aria-label="Filter by ${cat}">
         ${cat}
       </button>
     `).join('');
 
     categoryPillsContainer.querySelectorAll('.cat-pill').forEach(btn => {
       btn.addEventListener('click', () => {
-        activeCategory = btn.getAttribute('data-cat');
-        categoryPillsContainer.querySelectorAll('.cat-pill').forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        filterAndRenderEpisodes();
+        window.selectPodcastCategory(btn.getAttribute('data-cat'), false);
+      });
+    });
+
+    document.querySelectorAll('[data-podcast-topic]').forEach(el => {
+      if (el.dataset.topicBound === 'true') return;
+      el.dataset.topicBound = 'true';
+      el.addEventListener('click', (e) => {
+        e.preventDefault();
+        window.selectPodcastCategory(el.getAttribute('data-podcast-topic'), true);
       });
     });
   }
@@ -610,11 +685,24 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // ── Initialize Hub View ──
+  const hubUrlParams = new URLSearchParams(window.location.search);
+  const initialCategoryParam = hubUrlParams.get('category') || hubUrlParams.get('topic');
+  const initialQueryParam = hubUrlParams.get('q');
+  const resolvedInitCat = resolveCategoryParam(initialCategoryParam);
+  if (resolvedInitCat) {
+    activeCategory = resolvedInitCat;
+  }
+  if (searchInput && initialQueryParam) {
+    searchInput.value = initialQueryParam;
+  }
+
   renderCategoryPills();
+  syncActiveCategoryUI();
   if (typeof PODCAST_EPISODES !== 'undefined') {
-    renderEpisodeCards(PODCAST_EPISODES);
+    filterAndRenderEpisodes();
     if (PODCAST_EPISODES.length > 0) {
-      loadEpisode(PODCAST_EPISODES[0], false);
+      const featuredEp = PODCAST_EPISODES.find(ep => ep.featured) || PODCAST_EPISODES[0];
+      loadEpisode(featuredEp, false);
     }
   }
   renderGuestsDirectory();
@@ -623,7 +711,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const isEpisodeDetailPage = document.getElementById('episode-detail-root');
   if (isEpisodeDetailPage && typeof PODCAST_EPISODES !== 'undefined') {
     const urlParams = new URLSearchParams(window.location.search);
-    const epId = urlParams.get('id') || 'ep-01';
+    const epId = urlParams.get('id') || (PODCAST_EPISODES[0] ? PODCAST_EPISODES[0].id : 'ep-01');
     const activeEp = PODCAST_EPISODES.find(x => x.id === epId) || PODCAST_EPISODES[0];
 
     loadEpisode(activeEp, false);

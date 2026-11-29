@@ -10,7 +10,7 @@
   <link rel="stylesheet" href="css/animations.css?v=2026.6">
   <link rel="stylesheet" href="css/components.css?v=2026.26">
   <link rel="stylesheet" href="css/live-chat.css?v=2026.6">
-  <link rel="stylesheet" href="css/site-header.css?v=2026.30">
+  <link rel="stylesheet" href="css/site-header.css?v=2026.31">
   <link rel="stylesheet" href="css/site-footer.css?v=2026.30">
 </head>
 <body>
@@ -50,13 +50,171 @@
         <!-- Desktop Navigation Links -->
         <nav class="desktop-nav" aria-label="Primary Navigation">
           <ul class="header-nav-links">
-            <li><a href="index.html" class="header-nav-link">Home</a></li>
-            <li><a href="about.html" class="header-nav-link">About Us</a></li>
-            <li><a href="courses.html" class="header-nav-link">Programmes</a></li>
-            <li><a href="coding-bootcamp" class="header-nav-link nav-bootcamp-badge active" aria-current="page">Boot Camp</a></li>
-            <li><a href="resources.html" class="header-nav-link">Resources</a></li>
-            <li><a href="index.html#faq" class="header-nav-link">FAQ</a></li>
-            <li><a href="contact.html" class="header-nav-link">Contact</a></li>
+            <li class="header-nav-item"><a href="index.html" class="header-nav-link">Home</a></li>
+            <li class="header-nav-item"><a href="about.html" class="header-nav-link">About Us</a></li>
+            <li class="header-nav-item nav-has-dropdown">
+              <button type="button" class="nav-dropdown-trigger active" aria-expanded="false" aria-haspopup="true" aria-controls="nav-menu-courses">
+                <span>Courses</span>
+                <svg class="nav-dropdown-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+              <div id="nav-menu-courses" class="nav-dropdown-panel" role="menu">
+                <a href="courses.html?category=AI" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dropdown-icon" aria-hidden="true">🤖</span>
+                  <span class="nav-dropdown-meta">
+                    <span class="nav-dropdown-title">AI for Educators</span>
+                    <span class="nav-dropdown-desc">Practical generative AI prompts, lesson design &amp; assessments</span>
+                  </span>
+                </a>
+                <a href="courses.html?category=Digital" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dropdown-icon" aria-hidden="true">💻</span>
+                  <span class="nav-dropdown-meta">
+                    <span class="nav-dropdown-title">Digital Skills</span>
+                    <span class="nav-dropdown-desc">Core digital literacy, Microsoft 365 &amp; online safety</span>
+                  </span>
+                </a>
+                <a href="courses.html?category=ICT" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dropdown-icon" aria-hidden="true">🖥️</span>
+                  <span class="nav-dropdown-meta">
+                    <span class="nav-dropdown-title">ICT Integration</span>
+                    <span class="nav-dropdown-desc">Smart classrooms, ClassVR &amp; blended instruction</span>
+                  </span>
+                </a>
+                <a href="cpd-registration.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dropdown-icon" aria-hidden="true">🎓</span>
+                  <span class="nav-dropdown-meta">
+                    <span class="nav-dropdown-title">CPD Programmes</span>
+                    <span class="nav-dropdown-desc">Professional Development &amp; CBC Teacher Registration</span>
+                  </span>
+                </a>
+                <a href="courses.html?category=Leadership" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dropdown-icon" aria-hidden="true">🏛️</span>
+                  <span class="nav-dropdown-meta">
+                    <span class="nav-dropdown-title">School Leadership</span>
+                    <span class="nav-dropdown-desc">Institutional digital strategy &amp; management tracks</span>
+                  </span>
+                </a>
+                <div class="nav-dropdown-divider"></div>
+                <a href="courses.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dropdown-icon" aria-hidden="true">📚</span>
+                  <span class="nav-dropdown-meta">
+                    <span class="nav-dropdown-title">Browse All Courses &rarr;</span>
+                    <span class="nav-dropdown-desc">Explore free and paid certificate programmes</span>
+                  </span>
+                </a>
+              </div>
+            </li>
+            <li class="header-nav-item nav-has-dropdown">
+              <button type="button" class="nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true" aria-controls="nav-menu-resources">
+                <span>Resources</span>
+                <svg class="nav-dropdown-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+              <div id="nav-menu-resources" class="nav-dropdown-panel" role="menu">
+                <a href="blog.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dropdown-icon" aria-hidden="true">📰</span>
+                  <span class="nav-dropdown-meta">
+                    <span class="nav-dropdown-title">Blog &amp; Articles</span>
+                    <span class="nav-dropdown-desc">Practical insights on AI, CBC &amp; Kenyan classrooms</span>
+                  </span>
+                </a>
+                <div class="nav-dropdown-has-sub">
+                  <div class="nav-dropdown-sub-row">
+                    <a href="podcast.html" class="nav-dropdown-item nav-dropdown-sub-link" role="menuitem">
+                      <span class="nav-dropdown-icon" aria-hidden="true">🎙️</span>
+                      <span class="nav-dropdown-meta">
+                        <span class="nav-dropdown-title">Podcast <span class="nav-badge-new">New</span></span>
+                        <span class="nav-dropdown-desc">Digital literacy, safe internet, data privacy &amp; citizenship</span>
+                      </span>
+                    </a>
+                    <button type="button" class="nav-sub-toggle" aria-expanded="false" aria-haspopup="true"
+                      aria-controls="nav-submenu-podcast" aria-label="Toggle Podcast topics submenu">
+                      <svg class="nav-sub-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true">
+                        <polyline points="9 6 15 12 9 18"></polyline>
+                      </svg>
+                    </button>
+                  </div>
+                  <div id="nav-submenu-podcast" class="nav-submenu-panel" role="menu" aria-label="Podcast Focus Areas">
+                    <div class="nav-submenu-header">Podcast Focus Areas</div>
+                    <a href="podcast.html" class="nav-dropdown-item" role="menuitem">
+                      <span class="nav-dropdown-icon" aria-hidden="true">🎧</span>
+                      <span class="nav-dropdown-meta">
+                        <span class="nav-dropdown-title">All Podcast Episodes</span>
+                        <span class="nav-dropdown-desc">Full Digital Literacy &amp; Online Safety series</span>
+                      </span>
+                    </a>
+                    <a href="podcast.html?category=Digital%20Literacy#episode-library" class="nav-dropdown-item" role="menuitem">
+                      <span class="nav-dropdown-icon" aria-hidden="true">💡</span>
+                      <span class="nav-dropdown-meta">
+                        <span class="nav-dropdown-title">Digital Literacy Skills</span>
+                        <span class="nav-dropdown-desc">Core digital fluency, cloud skills &amp; CBC readiness</span>
+                      </span>
+                    </a>
+                    <a href="podcast.html?category=Safe%20Internet#episode-library" class="nav-dropdown-item" role="menuitem">
+                      <span class="nav-dropdown-icon" aria-hidden="true">🛡️</span>
+                      <span class="nav-dropdown-meta">
+                        <span class="nav-dropdown-title">Safe Internet Use</span>
+                        <span class="nav-dropdown-desc">Child online protection, scams &amp; cyberbullying defense</span>
+                      </span>
+                    </a>
+                    <a href="podcast.html?category=Data%20Privacy#episode-library" class="nav-dropdown-item" role="menuitem">
+                      <span class="nav-dropdown-icon" aria-hidden="true">🔐</span>
+                      <span class="nav-dropdown-meta">
+                        <span class="nav-dropdown-title">Data Privacy &amp; Protection</span>
+                        <span class="nav-dropdown-desc">ODPC compliance, learner records &amp; password hygiene</span>
+                      </span>
+                    </a>
+                    <a href="podcast.html?category=Digital%20Citizenship#episode-library" class="nav-dropdown-item" role="menuitem">
+                      <span class="nav-dropdown-icon" aria-hidden="true">🌍</span>
+                      <span class="nav-dropdown-meta">
+                        <span class="nav-dropdown-title">Digital Citizenship</span>
+                        <span class="nav-dropdown-desc">Online ethics, empathy &amp; positive digital footprints</span>
+                      </span>
+                    </a>
+                    <a href="podcast.html?category=Media%20Literacy#episode-library" class="nav-dropdown-item" role="menuitem">
+                      <span class="nav-dropdown-icon" aria-hidden="true">🔍</span>
+                      <span class="nav-dropdown-meta">
+                        <span class="nav-dropdown-title">Media Literacy &amp; AI Safety</span>
+                        <span class="nav-dropdown-desc">Fact-checking, misinformation &amp; deepfake awareness</span>
+                      </span>
+                    </a>
+                  </div>
+                </div>
+                <a href="resources.html#guides" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dropdown-icon" aria-hidden="true">📘</span>
+                  <span class="nav-dropdown-meta">
+                    <span class="nav-dropdown-title">Teaching Guides</span>
+                    <span class="nav-dropdown-desc">Structured CBC lesson planning &amp; smart classroom toolkits</span>
+                  </span>
+                </a>
+                <a href="resources.html#downloads" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dropdown-icon" aria-hidden="true">⬇️</span>
+                  <span class="nav-dropdown-meta">
+                    <span class="nav-dropdown-title">Downloads</span>
+                    <span class="nav-dropdown-desc">Classroom rubrics, templates &amp; offline handouts</span>
+                  </span>
+                </a>
+                <a href="resources.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dropdown-icon" aria-hidden="true">🛠️</span>
+                  <span class="nav-dropdown-meta">
+                    <span class="nav-dropdown-title">Digital Tools Hub</span>
+                    <span class="nav-dropdown-desc">Curated EdTech tools and educator resource library</span>
+                  </span>
+                </a>
+                <a href="coding-bootcamp" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dropdown-icon" aria-hidden="true">🚀</span>
+                  <span class="nav-dropdown-meta">
+                    <span class="nav-dropdown-title">Coding Boot Camp <span class="nav-badge-new">New</span></span>
+                    <span class="nav-dropdown-desc">Hands-on coding and digital creativity intake</span>
+                  </span>
+                </a>
+              </div>
+            </li>
+            <li class="header-nav-item"><a href="contact.html" class="header-nav-link">Contact</a></li>
           </ul>
         </nav>
 
@@ -95,21 +253,67 @@
 
   <!-- Mobile Navigation Drawer -->
   <div id="mobile-nav-drawer" class="mobile-drawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+    <div class="mobile-drawer-top">
+      <a href="index.html" class="brand-link" aria-label="Instructify Kenya Homepage">
+        <img src="assets/images/instructify-kenya-logo.png" alt="Instructify Kenya Logo" class="brand-logo-img" width="144" height="34">
+      </a>
+      <button type="button" class="mobile-drawer-close" aria-label="Close navigation menu">&times;</button>
+    </div>
+
     <nav class="mobile-drawer-links" aria-label="Mobile Drawer Navigation">
       <a href="index.html" class="mobile-drawer-link">Home</a>
       <a href="about.html" class="mobile-drawer-link">About Us</a>
-      <a href="courses.html" class="mobile-drawer-link">Featured Programmes</a>
-      <a href="coding-bootcamp" class="mobile-drawer-link active">Coding Boot Camp (Nov–Dec)</a>
-      <a href="index.html#why-instructify" class="mobile-drawer-link">Why Instructify</a>
-      <a href="index.html#training-process" class="mobile-drawer-link">Training Process</a>
-      <a href="index.html#who-we-serve" class="mobile-drawer-link">Who We Serve</a>
-      <a href="index.html#training-formats" class="mobile-drawer-link">Training Formats</a>
-      <a href="resources.html" class="mobile-drawer-link">Teaching Resources</a>
-      <a href="index.html#faq" class="mobile-drawer-link">Frequently Asked Questions</a>
+
+      <div class="mobile-accordion-group">
+        <button type="button" class="mobile-accordion-trigger" aria-expanded="false" aria-controls="mobile-acc-courses">
+          <span>Courses</span>
+          <span aria-hidden="true">+</span>
+        </button>
+        <div id="mobile-acc-courses" class="mobile-accordion-panel">
+          <a href="courses.html" class="mobile-sub-link">All Courses Catalogue</a>
+          <a href="courses.html?category=AI" class="mobile-sub-link">AI for Educators</a>
+          <a href="courses.html?category=Digital" class="mobile-sub-link">Digital Skills</a>
+          <a href="courses.html?category=ICT" class="mobile-sub-link">ICT Integration</a>
+          <a href="cpd-registration.html" class="mobile-sub-link">CPD Programmes</a>
+          <a href="courses.html?category=Leadership" class="mobile-sub-link">School Leadership</a>
+        </div>
+      </div>
+
+      <div class="mobile-accordion-group">
+        <button type="button" class="mobile-accordion-trigger" aria-expanded="false" aria-controls="mobile-acc-resources">
+          <span>Resources</span>
+          <span aria-hidden="true">+</span>
+        </button>
+        <div id="mobile-acc-resources" class="mobile-accordion-panel">
+          <a href="blog.html" class="mobile-sub-link">Blog &amp; Articles</a>
+          <div class="mobile-sub-accordion-group">
+            <button type="button" class="mobile-accordion-trigger mobile-sub-accordion-trigger" aria-expanded="false"
+              aria-controls="mobile-acc-podcast">
+              <span>🎙️ Podcast</span>
+              <span aria-hidden="true">+</span>
+            </button>
+            <div id="mobile-acc-podcast" class="mobile-accordion-panel mobile-sub-accordion-panel">
+              <a href="podcast.html" class="mobile-sub-link">All Podcast Episodes</a>
+              <a href="podcast.html?category=Digital%20Literacy#episode-library" class="mobile-sub-link">Digital Literacy Skills</a>
+              <a href="podcast.html?category=Safe%20Internet#episode-library" class="mobile-sub-link">Safe Internet Use</a>
+              <a href="podcast.html?category=Data%20Privacy#episode-library" class="mobile-sub-link">Data Privacy &amp; Protection</a>
+              <a href="podcast.html?category=Digital%20Citizenship#episode-library" class="mobile-sub-link">Digital Citizenship</a>
+              <a href="podcast.html?category=Media%20Literacy#episode-library" class="mobile-sub-link">Media Literacy &amp; AI Safety</a>
+            </div>
+          </div>
+          <a href="resources.html#guides" class="mobile-sub-link">Teaching Guides</a>
+          <a href="resources.html#downloads" class="mobile-sub-link">Downloads &amp; Templates</a>
+          <a href="resources.html" class="mobile-sub-link">Digital Tools Hub</a>
+          <a href="coding-bootcamp" class="mobile-sub-link">Coding Boot Camp (New)</a>
+        </div>
+      </div>
+
       <a href="contact.html" class="mobile-drawer-link">Contact Us</a>
     </nav>
+
     <div class="mobile-drawer-cta">
-      <a href="index.html#training-request" class="btn-primary-orange">Book School Training</a>
+      <a href="courses.html" class="btn-primary-orange">Explore Courses</a>
+      <a href="index.html#training-request" class="btn-outline-navy">Book School Training</a>
       <a href="tel:+254143024416" class="btn-outline-navy">Call +254 143 024 416</a>
     </div>
   </div><!-- Page Hero Banner -->
@@ -402,6 +606,7 @@
           <li><a href="schools.html">Schools &amp; Institutions</a></li>
           <li><a href="resources.html">Teaching Resources</a></li>
           <li><a href="blog.html">Knowledge Hub &amp; Blog</a></li>
+          <li><a href="podcast.html">Podcast &amp; Insights</a></li>
           <li><a href="events.html">Events &amp; Workshops</a></li>
           <li><a href="index.html#faq">FAQ</a></li>
           <li><a href="contact.html">Contact Us</a></li>
@@ -483,6 +688,6 @@ document.addEventListener('DOMContentLoaded', () => {
 </script>
   <script src="js/chat-config.js?v=19.0"></script>
   <script src="js/live-chat.js?v=19.0"></script>
-  <script src="js/site-header.js?v=2026.2" defer></script>
+  <script src="js/site-header.js?v=2026.31" defer></script>
 </body>
 </html>
