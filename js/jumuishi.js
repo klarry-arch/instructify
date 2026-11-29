@@ -19,6 +19,15 @@
      1. GLOBAL NOTIFICATION & SCREEN READER UTILITIES
      ══════════════════════════════════════════════════════════════ */
   
+  function escapeHtml(value) {
+    return String(value == null ? '' : value)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+  }
+
   function announceToScreenReader(message) {
     const liveRegion = document.getElementById('jum-live-region');
     if (liveRegion) {
