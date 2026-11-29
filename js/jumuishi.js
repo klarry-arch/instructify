@@ -338,33 +338,59 @@
       });
     }
 
-    // Accessibility bar toggle header (desktop and mobile)
-    const a11yHeader = document.querySelector('.jum-a11y-bar-header');
+    // Accessibility drawer toggles (dock tab, subnav button, close button, Escape)
     const a11yBar = document.getElementById('jum-a11y-bar');
-    if (a11yHeader && a11yBar) {
-      a11yHeader.setAttribute('role', 'button');
-      a11yHeader.setAttribute('tabindex', '0');
-      a11yHeader.setAttribute('aria-expanded', 'false');
-      
-      const toggleA11y = () => {
-        if (window.innerWidth <= 767) {
-          a11yBar.classList.toggle('collapsed');
-          const isCollapsed = a11yBar.classList.contains('collapsed');
-          announceToScreenReader(isCollapsed ? 'Accessibility panel minimized' : 'Accessibility panel expanded');
-        } else {
-          a11yBar.classList.toggle('expanded');
-          const isExpanded = a11yBar.classList.contains('expanded');
-          a11yHeader.setAttribute('aria-expanded', isExpanded ? 'true' : 'false');
-          announceToScreenReader(isExpanded ? 'Accessibility panel expanded' : 'Accessibility panel collapsed');
-        }
+    const a11yDockBtn = document.getElementById('jum-a11y-dock-btn');
+    const a11ySubnavBtn = document.getElementById('jum-subnav-a11y-btn');
+    const a11yCloseBtn = document.getElementById('jum-a11y-close-btn');
+
+    if (a11yBar) {
+      const setA11yOpen = (open) => {
+        a11yBar.classList.toggle('expanded', open);
+        a11yBar.classList.toggle('collapsed', !open);
+        if (a11yDockBtn) a11yDockBtn.setAttribute('aria-expanded', String(open));
+        if (a11ySubnavBtn) a11ySubnavBtn.setAttribute('aria-expanded', String(open));
+        announceToScreenReader(open ? 'Accessibility panel opened' : 'Accessibility panel closed');
       };
 
-      a11yHeader.addEventListener('click', toggleA11y);
-      a11yHeader.addEventListener('keydown', (e) => {
-        if (e.key === 'Enter' || e.key === ' ') {
-          e.preventDefault();
-          toggleA11y();
+      const toggleA11y = () => setA11yOpen(!a11yBar.classList.contains('expanded'));
+
+      if (a11yDockBtn) a11yDockBtn.addEventListener('click', toggleA11y);
+      if (a11ySubnavBtn) a11ySubnavBtn.addEventListener('click', toggleA11y);
+      if (a11yCloseBtn) a11yCloseBtn.addEventListener('click', () => setA11yOpen(false));
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && a11yBar.classList.contains('expanded')) {
+          setA11yOpen(false);
         }
+      });
+    }
+
+    // Sticky Quick-Nav Bar Scroll-Spy
+    const subnavLinks = document.querySelectorAll('.jum-subnav-link[data-section]');
+    if (subnavLinks.length > 0 && 'IntersectionObserver' in window) {
+      const sectionIds = Array.from(subnavLinks).map(a => a.getAttribute('data-section'));
+      const setActiveLink = (id) => {
+        subnavLinks.forEach(a => {
+          const match = a.getAttribute('data-section') === id;
+          a.classList.toggle('active', match);
+          if (match) a.setAttribute('aria-current', 'true');
+          else a.removeAttribute('aria-current');
+        });
+      };
+
+      const spyObserver = new IntersectionObserver((entries) => {
+        const visible = entries.filter(e => e.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+        if (visible.length > 0) setActiveLink(visible[0].target.id);
+      }, { rootMargin: '-140px 0px -60% 0px', threshold: 0.01 });
+
+      sectionIds.forEach(id => {
+        const sec = document.getElementById(id);
+        if (sec) spyObserver.observe(sec);
+      });
+
+      subnavLinks.forEach(link => {
+        link.addEventListener('click', () => setActiveLink(link.getAttribute('data-section')));
       });
     }
   }
@@ -3005,7 +3031,7 @@
       statusBadge.className = 'jum-wizard-status ' + (wizardCourse.status || 'draft');
     }
 
-    goToWizardStep(1);
+    goToWizardStep(1, true);
     if (modal) modal.classList.add('active');
     announceToScreenReader('Course creation wizard opened');
   }
@@ -3391,10 +3417,12 @@
     modal.classList.add('active');
   }
 
-  function goToWizardStep(stepNum) {
-    if (wizardCurrentStep === 1) readWizardStep1();
-    if (wizardCurrentStep === 2) readWizardStep2();
-    if (wizardCurrentStep === 4) readWizardStep4();
+  function goToWizardStep(stepNum, skipRead = false) {
+    if (!skipRead) {
+      if (wizardCurrentStep === 1) readWizardStep1();
+      if (wizardCurrentStep === 2) readWizardStep2();
+      if (wizardCurrentStep === 4) readWizardStep4();
+    }
 
     wizardCurrentStep = stepNum;
 
@@ -5139,6 +5167,56 @@
 
     const allLessons = course.lessons || [];
 
+    // Populate Dynamic Course Content Analytics Mini-Dashboard
+    const dashStrip = document.getElementById('jum-viewer-dashboard-strip');
+    if (dashStrip) {
+      const totalMins = allLessons.reduce((acc, l) => {
+        const m = parseInt(String(l.duration || '35').replace(/[^0-9]/g, ''), 10);
+        return acc + (isNaN(m) ? 35 : m);
+      }, 0);
+      const totalMaterials = (course.resources || []).length + allLessons.reduce((acc, l) => acc + ((l.resources || []).length), 0);
+      const totalPoints = allLessons.reduce((acc, l) => acc + (l.assignment?.maxPoints || 20), 0);
+      const totalQuizzes = allLessons.reduce((acc, l) => acc + ((l.quiz?.questions || []).length), 0);
+      const udlCompleteCount = allLessons.filter(l => l.tier1 && l.tier2 && l.tier3).length;
+      const udlPct = allLessons.length > 0 ? Math.round((udlCompleteCount / allLessons.length) * 100) : 100;
+      const needsList = (course.specialNeeds || []).slice(0, 4).map(n => `<span class="jum-dash-need-chip">${escapeHtml(n.replace(/-/g, ' '))}</span>`).join('');
+
+      dashStrip.innerHTML = `
+        <div class="jum-v-dash-card accent-blue">
+          <div class="jum-v-dash-top">
+            <span class="jum-v-dash-icon">📖</span>
+            <span class="jum-v-dash-label">Course Structure</span>
+          </div>
+          <div class="jum-v-dash-val">${allLessons.length} ${allLessons.length === 1 ? 'Lesson' : 'Lessons'}</div>
+          <div class="jum-v-dash-sub">${totalMins} mins total instruction · ${escapeHtml(course.duration || 'Term 1')}</div>
+        </div>
+        <div class="jum-v-dash-card accent-emerald">
+          <div class="jum-v-dash-top">
+            <span class="jum-v-dash-icon">🛡️</span>
+            <span class="jum-v-dash-label">UDL 3-Tier Coverage</span>
+          </div>
+          <div class="jum-v-dash-val">${udlPct}% Ready</div>
+          <div class="jum-v-dash-progress"><span style="width:${udlPct}%"></span></div>
+          <div class="jum-v-dash-sub">Universal · Targeted · Intensive</div>
+        </div>
+        <div class="jum-v-dash-card accent-violet">
+          <div class="jum-v-dash-top">
+            <span class="jum-v-dash-icon">✍️</span>
+            <span class="jum-v-dash-label">Assessments &amp; Quizzes</span>
+          </div>
+          <div class="jum-v-dash-val">${totalPoints} pts &middot; ${totalQuizzes} Qs</div>
+          <div class="jum-v-dash-sub">${totalMaterials} teaching materials attached</div>
+        </div>
+        <div class="jum-v-dash-card accent-gold">
+          <div class="jum-v-dash-top">
+            <span class="jum-v-dash-icon">🌟</span>
+            <span class="jum-v-dash-label">Support Focus</span>
+          </div>
+          <div class="jum-v-dash-chips">${needsList || '<span class="jum-dash-need-chip">Universal UDL</span>'}</div>
+        </div>
+      `;
+    }
+
     if (allLessons.length === 0) {
       listEl.innerHTML = `
         <div style="text-align:center;padding:32px;background:#FFFDF7;border:1.5px dashed #CBD5E1;border-radius:12px;">
@@ -5159,8 +5237,8 @@
         const qCount = (l.quiz?.questions || []).length;
 
         return `
-          <div class="jum-lesson-item" data-lesson-id="${l.id}">
-            <div class="jum-lesson-item-summary" role="button" tabindex="0" aria-expanded="false">
+          <div class="jum-lesson-item${idx === 0 ? ' open' : ''}" data-lesson-id="${l.id}">
+            <div class="jum-lesson-item-summary" role="button" tabindex="0" aria-expanded="${idx === 0 ? 'true' : 'false'}">
               <div class="jum-lesson-item-left">
                 <span class="jum-lesson-num">#${idx + 1}</span>
                 <div>
@@ -6566,8 +6644,11 @@ function initCourseStudio() {
       tabTpl.addEventListener('click', () => {
         tabTpl.classList.add('active');
         tabCourses.classList.remove('active');
+        tabTpl.setAttribute('aria-selected', 'true');
+        tabCourses.setAttribute('aria-selected', 'false');
         viewTpl.style.display = 'block';
         viewCourses.style.display = 'none';
+        renderTemplatesGrid();
       });
     }
 
@@ -6941,8 +7022,10 @@ function initCourseStudio() {
     // Initial load
     loadCourses();
     loadCustomTemplates();
+    loadTemplates();
     updateStudioStats();
     renderCoursesGrid();
+    renderTemplatesGrid();
   }
 
   /* ══════════════════════════════════════════════════════════════

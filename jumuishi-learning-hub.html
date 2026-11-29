@@ -19,8 +19,8 @@
   <link rel="stylesheet" href="css/homepage.css?v=2026.6">
   <link rel="stylesheet" href="css/live-chat.css?v=2026.6">
   
-  <!-- Jumuishi Hub canonical extension styles — v3.3 Responsive Builder Suite & Deep Linking -->
-  <link rel="stylesheet" href="css/jumuishi.css?v=2026.23">
+  <!-- Jumuishi Hub canonical extension styles — v3.4 Modern Dashboard & Navigation Suite -->
+  <link rel="stylesheet" href="css/jumuishi.css?v=2026.33">
   <link rel="stylesheet" href="css/site-header.css?v=2026.32">
   <link rel="stylesheet" href="css/site-footer.css?v=2026.30">
 </head>
@@ -33,67 +33,73 @@
   <div id="jum-live-region" aria-live="polite" aria-atomic="true" class="sr-only"></div>
 
   <!-- ══════════════════════════════════════════════════════════
-       JUMUISHI ACCESSIBILITY FLOATING TOOLBAR
+       JUMUISHI ACCESSIBILITY DOCK & SLIDE-OUT PANEL
        ══════════════════════════════════════════════════════════ -->
+  <button type="button" class="jum-a11y-dock-btn" id="jum-a11y-dock-btn" aria-expanded="false" aria-controls="jum-a11y-bar" aria-label="Open Accessibility Tools">
+    <span class="jum-dock-icon" aria-hidden="true">♿</span>
+    <span class="jum-dock-label">Accessibility</span>
+  </button>
+
   <aside class="jum-a11y-bar" id="jum-a11y-bar" aria-label="Accessibility settings panel" role="region">
-    <div class="jum-a11y-bar-header" title="Click to toggle panel on mobile">
-      <span>Accessibility Tools</span>
+    <div class="jum-a11y-bar-header">
+      <span class="jum-a11y-panel-title">♿ Accessibility Tools</span>
+      <button type="button" class="jum-a11y-close-btn" id="jum-a11y-close-btn" aria-label="Close Accessibility panel">&times;</button>
     </div>
 
-    <!-- Font Size Controls -->
-    <button type="button" class="jum-a11y-btn" id="btn-a11y-font-inc" aria-label="Increase text size">
-      <span class="a11y-icon" aria-hidden="true">A+</span>
-      <span>Larger</span>
-    </button>
-    <button type="button" class="jum-a11y-btn" id="btn-a11y-font-dec" aria-label="Decrease text size">
-      <span class="a11y-icon" aria-hidden="true">A-</span>
-      <span>Smaller</span>
-    </button>
+    <div class="jum-a11y-grid">
+      <!-- Font Size Controls -->
+      <button type="button" class="jum-a11y-btn" id="btn-a11y-font-inc" aria-label="Increase text size">
+        <span class="a11y-icon" aria-hidden="true">A+</span>
+        <span>Larger Text</span>
+      </button>
+      <button type="button" class="jum-a11y-btn" id="btn-a11y-font-dec" aria-label="Decrease text size">
+        <span class="a11y-icon" aria-hidden="true">A-</span>
+        <span>Smaller Text</span>
+      </button>
+
+      <!-- Dyslexia Font Toggle -->
+      <button type="button" class="jum-a11y-btn" id="btn-a11y-dyslexia" aria-pressed="false" aria-label="Toggle dyslexia-friendly typeface">
+        <span class="a11y-icon" aria-hidden="true">📖</span>
+        <span>Dyslexia Font</span>
+      </button>
+
+      <!-- High Contrast Toggle -->
+      <button type="button" class="jum-a11y-btn" id="btn-a11y-contrast" aria-pressed="false" aria-label="Toggle high contrast black and yellow mode">
+        <span class="a11y-icon" aria-hidden="true">🌓</span>
+        <span>High Contrast</span>
+      </button>
+
+      <!-- Simple Language View Toggle -->
+      <button type="button" class="jum-a11y-btn" id="btn-a11y-simple" aria-pressed="false" aria-label="Toggle simplified plain language mode">
+        <span class="a11y-icon" aria-hidden="true">💡</span>
+        <span>Plain Text</span>
+      </button>
+
+      <!-- Text to Speech -->
+      <button type="button" class="jum-a11y-btn" id="btn-a11y-tts" aria-pressed="false" aria-label="Read text aloud using speech synthesis">
+        <span class="a11y-icon" aria-hidden="true">🔊</span>
+        <span>Read Aloud</span>
+      </button>
+
+      <!-- Reduce Motion Toggle -->
+      <button type="button" class="jum-a11y-btn" id="btn-a11y-motion" aria-pressed="false" aria-label="Pause animations and reduce motion">
+        <span class="a11y-icon" aria-hidden="true">⏸️</span>
+        <span>No Motion</span>
+      </button>
+
+      <!-- Hide Decorative Images Toggle -->
+      <button type="button" class="jum-a11y-btn" id="btn-a11y-images" aria-pressed="false" aria-label="Hide decorative visual images">
+        <span class="a11y-icon" aria-hidden="true">🖼️</span>
+        <span>Hide Images</span>
+      </button>
+    </div>
 
     <div class="jum-a11y-divider" role="separator"></div>
-
-    <!-- Dyslexia Font Toggle -->
-    <button type="button" class="jum-a11y-btn" id="btn-a11y-dyslexia" aria-pressed="false" aria-label="Toggle dyslexia-friendly typeface">
-      <span class="a11y-icon" aria-hidden="true">📖</span>
-      <span>Dyslexia</span>
-    </button>
-
-    <!-- High Contrast Toggle -->
-    <button type="button" class="jum-a11y-btn" id="btn-a11y-contrast" aria-pressed="false" aria-label="Toggle high contrast black and yellow mode">
-      <span class="a11y-icon" aria-hidden="true">🌓</span>
-      <span>Contrast</span>
-    </button>
-
-    <!-- Simple Language View Toggle -->
-    <button type="button" class="jum-a11y-btn" id="btn-a11y-simple" aria-pressed="false" aria-label="Toggle simplified plain language mode">
-      <span class="a11y-icon" aria-hidden="true">💡</span>
-      <span>Plain Text</span>
-    </button>
-
-    <!-- Text to Speech -->
-    <button type="button" class="jum-a11y-btn" id="btn-a11y-tts" aria-pressed="false" aria-label="Read text aloud using speech synthesis">
-      <span class="a11y-icon" aria-hidden="true">🔊</span>
-      <span>Read Aloud</span>
-    </button>
-
-    <div class="jum-a11y-divider" role="separator"></div>
-
-    <!-- Reduce Motion Toggle -->
-    <button type="button" class="jum-a11y-btn" id="btn-a11y-motion" aria-pressed="false" aria-label="Pause animations and reduce motion">
-      <span class="a11y-icon" aria-hidden="true">⏸️</span>
-      <span>No Motion</span>
-    </button>
-
-    <!-- Hide Decorative Images Toggle -->
-    <button type="button" class="jum-a11y-btn" id="btn-a11y-images" aria-pressed="false" aria-label="Hide decorative visual images">
-      <span class="a11y-icon" aria-hidden="true">🖼️</span>
-      <span>Hide Img</span>
-    </button>
 
     <!-- Reset Preferences -->
-    <button type="button" class="jum-a11y-btn" id="btn-a11y-reset" aria-label="Reset all accessibility preferences to default">
+    <button type="button" class="jum-a11y-btn jum-a11y-reset-btn" id="btn-a11y-reset" aria-label="Reset all accessibility preferences to default">
       <span class="a11y-icon" aria-hidden="true">🔄</span>
-      <span>Reset</span>
+      <span>Reset Defaults</span>
     </button>
   </aside>
 
@@ -505,6 +511,30 @@
         </div>
       </div>
     </section>
+
+    <!-- ──────────────────────────────────────────────────────────
+         1B. STICKY IN-PAGE QUICK NAVIGATION BAR
+         ────────────────────────────────────────────────────────── -->
+    <nav class="jum-subnav-bar" id="jum-subnav-bar" aria-label="Jumuishi Hub Quick Navigation">
+      <div class="container">
+        <div class="jum-subnav-inner">
+          <div class="jum-subnav-links">
+            <a href="#philosophy" class="jum-subnav-link active" data-section="philosophy">Overview</a>
+            <a href="#support-categories" class="jum-subnav-link" data-section="support-categories">9 Support Needs</a>
+            <a href="#content-builder" class="jum-subnav-link" data-section="content-builder">✨ Content Builder</a>
+            <a href="#course-studio" class="jum-subnav-link" data-section="course-studio">📊 Course Studio</a>
+            <a href="#sample-resource" class="jum-subnav-link" data-section="sample-resource">Sample Lesson</a>
+            <a href="#resource-library" class="jum-subnav-link" data-section="resource-library">Resources</a>
+            <a href="#consultancy-booking" class="jum-subnav-link" data-section="consultancy-booking">Consultancy</a>
+            <a href="#faq" class="jum-subnav-link" data-section="faq">FAQ</a>
+          </div>
+          <button type="button" class="jum-subnav-a11y-btn" id="jum-subnav-a11y-btn" aria-expanded="false" aria-controls="jum-a11y-bar">
+            <span aria-hidden="true">♿</span>
+            <span>Accessibility</span>
+          </button>
+        </div>
+      </div>
+    </nav>
 
     <!-- ──────────────────────────────────────────────────────────
          2. LEARNING DESIGNED AROUND THE CHILD (PHILOSOPHY)
@@ -1739,31 +1769,43 @@
           <!-- Studio Body -->
           <div class="jum-studio-body">
 
-            <!-- Stats Bar -->
+            <!-- Stats Bar (Executive KPI Dashboard) -->
             <div class="jum-studio-stats">
-              <div class="jum-stat-card">
-                <span class="jum-stat-num" id="jum-stat-courses-count">3</span>
-                <span class="jum-stat-label">Active Courses</span>
+              <div class="jum-stat-card kpi-blue">
+                <div class="jum-stat-icon blue" aria-hidden="true">📚</div>
+                <div class="jum-stat-meta">
+                  <span class="jum-stat-num" id="jum-stat-courses-count">3</span>
+                  <span class="jum-stat-label">Active Courses</span>
+                </div>
               </div>
-              <div class="jum-stat-card">
-                <span class="jum-stat-num" id="jum-stat-lessons-count">9</span>
-                <span class="jum-stat-label">Inclusive Lessons</span>
+              <div class="jum-stat-card kpi-emerald">
+                <div class="jum-stat-icon emerald" aria-hidden="true">🧩</div>
+                <div class="jum-stat-meta">
+                  <span class="jum-stat-num" id="jum-stat-lessons-count">9</span>
+                  <span class="jum-stat-label">Inclusive Lessons</span>
+                </div>
               </div>
-              <div class="jum-stat-card">
-                <span class="jum-stat-num" id="jum-stat-attachments-count">6</span>
-                <span class="jum-stat-label">Teaching Materials Attached</span>
+              <div class="jum-stat-card kpi-violet">
+                <div class="jum-stat-icon violet" aria-hidden="true">📎</div>
+                <div class="jum-stat-meta">
+                  <span class="jum-stat-num" id="jum-stat-attachments-count">6</span>
+                  <span class="jum-stat-label">Teaching Materials</span>
+                </div>
               </div>
-              <div class="jum-stat-card">
-                <span class="jum-stat-badge">🔒 Private &amp; Offline Ready</span>
-                <span class="jum-stat-label">Zero-PII Local Storage</span>
+              <div class="jum-stat-card kpi-gold">
+                <div class="jum-stat-icon gold" aria-hidden="true">🔒</div>
+                <div class="jum-stat-meta">
+                  <span class="jum-stat-badge">Private &amp; Offline Ready</span>
+                  <span class="jum-stat-label">Zero-PII Local Storage</span>
+                </div>
               </div>
             </div>
 
-            <!-- Lessons Drawer / Inline Viewer (Active when a course is opened) -->
+            <!-- Lessons Drawer / Inline Course Content Dashboard (Active when a course is opened) -->
             <div class="jum-course-lessons-viewer" id="jum-course-lessons-viewer">
               <div class="jum-viewer-header">
                 <div class="jum-viewer-title-box">
-                  <span class="jum-course-grade-badge" id="jum-viewer-course-grade" style="background:var(--primary-color);color:#fff;margin-bottom:6px;display:inline-block;">Grade 3</span>
+                  <span class="jum-course-grade-badge" id="jum-viewer-course-grade" style="background:var(--color-primary, #2563EB);color:#fff;margin-bottom:8px;display:inline-flex;align-items:center;gap:6px;">Grade 3</span>
                   <h3 id="jum-viewer-course-title">CBC Grade 3: Inclusive Mathematics &amp; Numeracy</h3>
                   <p id="jum-viewer-course-desc">Foundational numeracy emphasizing concrete manipulatives and multisensory representations.</p>
                 </div>
@@ -1785,6 +1827,9 @@
                   </button>
                 </div>
               </div>
+
+              <!-- Dynamic Course Content Analytics Mini-Dashboard -->
+              <div class="jum-viewer-dashboard-strip" id="jum-viewer-dashboard-strip" aria-label="Course Content Analytics"></div>
 
               <!-- Lessons List Container -->
               <div class="jum-lesson-list" id="jum-viewer-lessons-list">
@@ -5078,7 +5123,7 @@
   </script>
 
   <!-- Jumuishi Hub canonical script -->
-  <script src="js/jumuishi.js?v=2026.32"></script>
+  <script src="js/jumuishi.js?v=2026.33"></script>
 
   <!-- Instructify live chat assistant -->
   <script src="js/chat-config.js?v=19.0"></script>

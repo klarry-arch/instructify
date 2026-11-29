@@ -6324,3 +6324,1365 @@ body.jum-high-contrast .jum-course-btn {
   .jumuishi-hero { padding: 28px 0 !important; }
   .jum-section, .jum-section-lg, .jum-cta-section { padding: 28px 0 !important; }
 }
+
+/* ============================================================================
+   JUMUISHI HUB MODERNIZATION SUITE v3.4 (2026.33)
+   - Balanced Typography (Plus Jakarta Sans + Montserrat + Inter)
+   - Unified Instructify Kenya Brand Palette (Deep Indigo, Royal Blue, Sunny Gold, Inclusive Teal)
+   - Sticky In-Page Quick-Navigation Bar + Clean Collapsible Accessibility Dock
+   - Executive Course Studio KPI Cards, LMS Course Cards, Course Analytics Viewer & Wizard Polish
+   ============================================================================ */
+
+/* ── 1. Balanced Typography & Scroll Clearance ──────────────────────────────── */
+.jum-page {
+  font-family: Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color: #1E1B4B;
+  font-size: 15.5px;
+  line-height: 1.65;
+}
+
+.jum-page p,
+.jum-page li,
+.jum-page input,
+.jum-page select,
+.jum-page textarea {
+  font-family: Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+.jum-page h1,
+.jum-page h2,
+.jum-page h3,
+.jum-page h4,
+.jum-hero-h1,
+.jum-section-title,
+.jum-philo-title,
+.jum-cat-title,
+.jum-studio-title,
+.jum-builder-title,
+.jum-course-card-title,
+.jum-lesson-title-text,
+.jum-template-title {
+  font-family: "Plus Jakarta Sans", Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
+  letter-spacing: -0.02em;
+}
+
+.jum-section[id],
+.jum-section-lg[id] {
+  scroll-margin-top: 134px;
+}
+
+.jum-section-eyebrow {
+  font-family: var(--font-menu, "Montserrat", "Plus Jakarta Sans", Inter, sans-serif) !important;
+  font-size: 11.5px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.08em !important;
+  background: #EFF6FF !important;
+  color: #1D4ED8 !important;
+  border: 1px solid #BFDBFE !important;
+}
+
+.jum-section-title {
+  font-size: clamp(25px, 2.7vw, 34px) !important;
+  font-weight: 800 !important;
+  color: #1E1B4B !important;
+  line-height: 1.22 !important;
+}
+
+.jum-section-subtitle {
+  font-family: Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
+  font-size: 16px !important;
+  line-height: 1.66 !important;
+  color: #433F6B !important;
+  max-width: 720px;
+}
+
+/* ── 2. Cohesive Hero & Non-Overlapping Floating Stats ─────────────────────── */
+.jumuishi-hero {
+  background: linear-gradient(135deg, #141136 0%, #1E1B4B 52%, #1D4ED8 100%) !important;
+  padding: 52px 0 48px !important;
+  position: relative;
+  overflow: hidden;
+}
+
+.jumuishi-hero::before {
+  background: radial-gradient(circle at 82% 20%, rgba(37, 99, 235, 0.34) 0%, transparent 55%),
+              radial-gradient(circle at 12% 85%, rgba(250, 204, 21, 0.14) 0%, transparent 48%) !important;
+}
+
+.jum-hero-eyebrow {
+  font-family: var(--font-menu, "Montserrat", "Plus Jakarta Sans", Inter, sans-serif) !important;
+  font-size: 11.5px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.07em !important;
+  background: rgba(255, 255, 255, 0.10) !important;
+  border: 1px solid rgba(255, 255, 255, 0.24) !important;
+  color: #E0E7FF !important;
+}
+
+.jum-hero-eyebrow-dot {
+  background: #FACC15 !important;
+  box-shadow: 0 0 10px rgba(250, 204, 21, 0.7) !important;
+}
+
+.jum-hero-h1 {
+  font-size: clamp(32px, 3.6vw, 44px) !important;
+  font-weight: 800 !important;
+  line-height: 1.16 !important;
+  color: #FFFFFF !important;
+  margin-bottom: 16px !important;
+}
+
+.jum-hero-h1 .highlight-teal {
+  color: #7DD3FC !important;
+}
+
+.jum-hero-h1 .highlight-gold {
+  color: #FDE047 !important;
+}
+
+.jum-hero-subtitle {
+  font-family: Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
+  font-size: 16px !important;
+  line-height: 1.68 !important;
+  color: #E0E7FF !important;
+  margin-bottom: 20px !important;
+}
+
+.jum-hero-trust {
+  background: rgba(255, 255, 255, 0.09) !important;
+  border: 1px solid rgba(255, 255, 255, 0.16) !important;
+  border-left: 4px solid #60A5FA !important;
+  border-radius: 12px !important;
+  color: #F8FAFF !important;
+  font-family: Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
+  font-size: 14px !important;
+  line-height: 1.58 !important;
+}
+
+.jum-hero-relationship {
+  background: rgba(20, 17, 54, 0.48) !important;
+  border: 1px solid rgba(255, 255, 255, 0.16) !important;
+  border-radius: 14px !important;
+  color: #E0E7FF !important;
+  font-family: Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
+  font-size: 13.5px !important;
+  line-height: 1.6 !important;
+}
+
+.jum-hero-ctas {
+  display: flex !important;
+  align-items: center !important;
+  flex-wrap: wrap !important;
+  gap: 12px !important;
+  margin-bottom: 20px !important;
+}
+
+.btn-jum-primary {
+  background: #FACC15 !important;
+  color: #1E1B4B !important;
+  border: 1.5px solid #FACC15 !important;
+  font-family: var(--font-menu, "Montserrat", "Plus Jakarta Sans", Inter, sans-serif) !important;
+  font-size: 14.5px !important;
+  font-weight: 700 !important;
+  padding: 13px 24px !important;
+  border-radius: 12px !important;
+  box-shadow: 0 10px 24px -6px rgba(250, 204, 21, 0.42) !important;
+  transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease !important;
+}
+
+.btn-jum-primary:hover {
+  background: #EAB308 !important;
+  border-color: #EAB308 !important;
+  color: #1E1B4B !important;
+  transform: translateY(-2px);
+}
+
+.btn-jum-secondary {
+  background: rgba(255, 255, 255, 0.12) !important;
+  color: #FFFFFF !important;
+  border: 1.5px solid rgba(255, 255, 255, 0.36) !important;
+  font-family: var(--font-menu, "Montserrat", "Plus Jakarta Sans", Inter, sans-serif) !important;
+  font-size: 14.5px !important;
+  font-weight: 600 !important;
+  padding: 13px 22px !important;
+  border-radius: 12px !important;
+  backdrop-filter: blur(8px);
+}
+
+.btn-jum-secondary:hover {
+  background: rgba(255, 255, 255, 0.22) !important;
+  border-color: #FFFFFF !important;
+  color: #FFFFFF !important;
+  transform: translateY(-2px);
+}
+
+.btn-jum-link {
+  color: #BFDBFE !important;
+  font-family: var(--font-menu, "Montserrat", "Plus Jakarta Sans", Inter, sans-serif) !important;
+  font-size: 13.5px !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  border-bottom: 1px dashed rgba(191, 219, 254, 0.55);
+  padding-bottom: 2px;
+}
+
+.btn-jum-link:hover {
+  color: #FFFFFF !important;
+  border-bottom-color: #FFFFFF;
+}
+
+/* Fix Hero Visual Overlapping Floating Stat Chips */
+.jum-hero-visual {
+  position: relative;
+  padding-bottom: 26px;
+}
+
+.jum-hero-img {
+  border-radius: 22px !important;
+  border: 2px solid rgba(255, 255, 255, 0.22) !important;
+  box-shadow: 0 24px 52px -12px rgba(0, 0, 0, 0.45) !important;
+}
+
+.jum-hero-stat {
+  background: rgba(255, 255, 255, 0.97) !important;
+  border: 1px solid #E8E3D5 !important;
+  border-radius: 14px !important;
+  padding: 10px 14px !important;
+  box-shadow: 0 14px 32px -8px rgba(20, 17, 54, 0.28) !important;
+  gap: 10px !important;
+  max-width: 220px;
+}
+
+.jum-hero-stat.stat-2 {
+  top: 14px !important;
+  right: 14px !important;
+  bottom: auto !important;
+  left: auto !important;
+}
+
+.jum-hero-stat.stat-3 {
+  bottom: 4px !important;
+  left: 14px !important;
+  top: auto !important;
+  right: auto !important;
+}
+
+.jum-hero-stat.stat-1 {
+  bottom: 4px !important;
+  right: 14px !important;
+  top: auto !important;
+  left: auto !important;
+}
+
+.jum-hero-stat-value {
+  font-family: "Plus Jakarta Sans", Inter, sans-serif !important;
+  font-size: 14px !important;
+  font-weight: 800 !important;
+  color: #1E1B4B !important;
+}
+
+.jum-hero-stat-label {
+  font-family: Inter, sans-serif !important;
+  font-size: 11.5px !important;
+  color: #5B5882 !important;
+}
+
+@media (max-width: 600px) {
+  .jum-hero-stat.stat-1 {
+    display: none !important;
+  }
+}
+
+/* ── 3. Sticky In-Page Quick-Navigation Bar ────────────────────────────────── */
+.jum-subnav-bar {
+  position: sticky;
+  top: 74px;
+  z-index: 880;
+  background: rgba(255, 253, 247, 0.96);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1.5px solid #E8E3D5;
+  box-shadow: 0 6px 18px -8px rgba(30, 27, 75, 0.08);
+}
+
+.jum-subnav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 0;
+}
+
+.jum-subnav-links {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding: 2px 0;
+  min-width: 0;
+  flex: 1;
+}
+
+.jum-subnav-links::-webkit-scrollbar {
+  display: none;
+}
+
+.jum-subnav-link {
+  font-family: var(--font-menu, "Montserrat", "Plus Jakarta Sans", Inter, sans-serif) !important;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #433F6B;
+  text-decoration: none;
+  padding: 8px 13px;
+  border-radius: 999px;
+  white-space: nowrap;
+  border: 1px solid transparent;
+  transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+  min-height: 36px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.jum-subnav-link:hover {
+  background: #EFF6FF;
+  color: #2563EB;
+  border-color: #BFDBFE;
+}
+
+.jum-subnav-link.active {
+  background: #2563EB;
+  color: #FFFFFF !important;
+  border-color: #2563EB;
+  box-shadow: 0 4px 12px -3px rgba(37, 99, 235, 0.35);
+}
+
+.jum-subnav-a11y-btn {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  min-height: 38px;
+  border-radius: 999px;
+  background: #EFF6FF;
+  color: #1D4ED8;
+  border: 1.5px solid #BFDBFE;
+  font-family: var(--font-menu, "Montserrat", "Plus Jakarta Sans", Inter, sans-serif) !important;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+}
+
+.jum-subnav-a11y-btn:hover,
+.jum-subnav-a11y-btn[aria-expanded="true"] {
+  background: #1E1B4B;
+  color: #FFFFFF;
+  border-color: #1E1B4B;
+}
+
+@media (max-width: 767px) {
+  .jum-subnav-bar {
+    top: 66px;
+  }
+  .jum-subnav-a11y-btn span:last-child {
+    display: none;
+  }
+}
+
+/* ── 4. Clean Collapsible Accessibility Dock & Drawer (Zero Clipping) ─────── */
+.jum-a11y-dock-btn {
+  position: fixed;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 945;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #1E1B4B;
+  color: #FFFFFF;
+  border: 1.5px solid rgba(255, 255, 255, 0.18);
+  border-right: none;
+  border-radius: 14px 0 0 14px;
+  padding: 14px 10px;
+  cursor: pointer;
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  font-family: var(--font-menu, "Montserrat", "Plus Jakarta Sans", Inter, sans-serif) !important;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  box-shadow: -6px 10px 26px rgba(20, 17, 54, 0.24);
+  transition: background-color 0.2s ease, padding-right 0.2s ease;
+}
+
+.jum-a11y-dock-btn:hover,
+.jum-a11y-dock-btn[aria-expanded="true"] {
+  background: #2563EB;
+  padding-right: 13px;
+}
+
+.jum-a11y-dock-btn .jum-dock-icon {
+  writing-mode: horizontal-tb;
+  font-size: 16px;
+  line-height: 1;
+}
+
+.jum-a11y-bar {
+  position: fixed !important;
+  top: 50% !important;
+  right: 16px !important;
+  left: auto !important;
+  bottom: auto !important;
+  width: 274px !important;
+  max-width: calc(100vw - 32px) !important;
+  max-height: 82vh !important;
+  transform: translateY(-50%) translateX(calc(100% + 48px)) !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  z-index: 960 !important;
+  background: #FFFFFF !important;
+  border: 1.5px solid #E8E3D5 !important;
+  border-radius: 20px !important;
+  box-shadow: 0 24px 56px -12px rgba(20, 17, 54, 0.28), 0 4px 14px rgba(20, 17, 54, 0.08) !important;
+  padding: 16px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 10px !important;
+  transition: transform 0.26s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.2s ease !important;
+  overflow-y: auto !important;
+}
+
+.jum-a11y-bar:hover:not(.expanded) {
+  transform: translateY(-50%) translateX(calc(100% + 48px)) !important;
+  opacity: 0 !important;
+}
+
+.jum-a11y-bar.expanded {
+  transform: translateY(-50%) translateX(0) !important;
+  opacity: 1 !important;
+  pointer-events: auto !important;
+}
+
+.jum-a11y-bar-header {
+  writing-mode: horizontal-tb !important;
+  transform: none !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  padding: 0 0 10px 0 !important;
+  margin: 0 !important;
+  border-bottom: 1px solid #E8E3D5 !important;
+  letter-spacing: 0.04em !important;
+  font-size: 12px !important;
+  font-weight: 800 !important;
+  color: #1E1B4B !important;
+  text-transform: uppercase !important;
+  font-family: var(--font-menu, "Montserrat", "Plus Jakarta Sans", Inter, sans-serif) !important;
+}
+
+.jum-a11y-close-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  border: 1px solid #E8E3D5;
+  background: #FFFDF7;
+  color: #1E1B4B;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.jum-a11y-close-btn:hover {
+  background: #EFF6FF;
+  border-color: #2563EB;
+  color: #2563EB;
+}
+
+.jum-a11y-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.jum-a11y-btn {
+  padding: 10px 8px !important;
+  border-radius: 12px !important;
+  border: 1.5px solid #E8E3D5 !important;
+  background: #FFFDF7 !important;
+  color: #1E1B4B !important;
+  font-family: var(--font-menu, "Montserrat", "Plus Jakarta Sans", Inter, sans-serif) !important;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  min-width: 0 !important;
+  min-height: 58px !important;
+  gap: 4px !important;
+}
+
+.jum-a11y-btn:hover {
+  background: #EFF6FF !important;
+  border-color: #2563EB !important;
+  color: #2563EB !important;
+}
+
+.jum-a11y-btn.active,
+.jum-a11y-btn[aria-pressed="true"] {
+  background: #2563EB !important;
+  border-color: #2563EB !important;
+  color: #FFFFFF !important;
+}
+
+.jum-a11y-reset-btn {
+  width: 100%;
+  flex-direction: row !important;
+  min-height: 42px !important;
+  justify-content: center !important;
+  gap: 8px !important;
+}
+
+@media (max-width: 767px) {
+  .jum-a11y-dock-btn {
+    display: none;
+  }
+  .jum-a11y-bar {
+    top: auto !important;
+    bottom: 16px !important;
+    right: 16px !important;
+    left: 16px !important;
+    width: auto !important;
+    transform: translateY(120%) !important;
+  }
+  .jum-a11y-bar.expanded {
+    transform: translateY(0) !important;
+  }
+}
+
+/* ── 5. Support Category Cards & Content Builder Polish ───────────────────── */
+.jum-cat-btn {
+  border-color: #2563EB !important;
+  color: #2563EB !important;
+  font-family: var(--font-menu, "Montserrat", "Plus Jakarta Sans", Inter, sans-serif) !important;
+  font-weight: 700 !important;
+}
+
+.jum-cat-btn:hover {
+  background: #2563EB !important;
+  color: #FFFFFF !important;
+}
+
+.jum-builder-header,
+.jum-studio-header {
+  background: linear-gradient(135deg, #1E1B4B 0%, #1D4ED8 60%, #2563EB 100%) !important;
+}
+
+.jum-label {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px;
+}
+
+.jum-label .optional-tag {
+  white-space: nowrap !important;
+  font-weight: 500;
+  font-size: 12.5px;
+  color: #5B5882;
+}
+
+/* ── 6. Course Studio Executive KPI Dashboard & Toolbar ───────────────────── */
+.jum-studio-mode-bar {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  flex-wrap: wrap !important;
+  gap: 12px !important;
+  padding: 16px 24px !important;
+  background: #FFFDF7 !important;
+  border-bottom: 1px solid #E8E3D5 !important;
+}
+
+.jum-studio-search-filter {
+  display: flex !important;
+  align-items: center !important;
+  flex-wrap: wrap !important;
+  gap: 8px !important;
+  flex: 1 1 540px !important;
+  min-width: 0;
+}
+
+.jum-search-input-wrap {
+  position: relative !important;
+  flex: 1 1 200px !important;
+  min-width: 185px !important;
+}
+
+.jum-search-icon {
+  position: absolute !important;
+  left: 14px !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  pointer-events: none !important;
+  font-size: 15px !important;
+  line-height: 1 !important;
+  z-index: 2;
+}
+
+.jum-studio-search,
+input.jum-studio-search[type="text"],
+#jum-course-search,
+#jum-template-search {
+  width: 100% !important;
+  padding: 10px 14px 10px 44px !important;
+  padding-left: 44px !important;
+  border-radius: 10px !important;
+  border: 1.5px solid #E8E3D5 !important;
+  background: #FFFFFF !important;
+  color: #1E1B4B !important;
+  font-size: 13.5px !important;
+  min-height: 42px !important;
+  box-sizing: border-box !important;
+}
+
+.jum-studio-search:focus {
+  border-color: #2563EB !important;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14) !important;
+}
+
+.jum-filter-select-wrap {
+  flex: 0 1 168px;
+  min-width: 148px;
+}
+
+.jum-studio-mode-bar .jum-studio-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.jum-studio-mode-bar .btn-jum-outline-sm {
+  padding: 8px 12px !important;
+  font-size: 12.5px !important;
+  min-height: 40px !important;
+  white-space: nowrap;
+}
+
+.jum-studio-select {
+  width: 100% !important;
+  min-height: 42px !important;
+  padding: 9px 32px 9px 12px !important;
+  border-radius: 10px !important;
+  border: 1.5px solid #E8E3D5 !important;
+  background-color: #FFFFFF !important;
+  color: #1E1B4B !important;
+  font-size: 13.5px !important;
+  font-weight: 600 !important;
+}
+
+/* Executive 4-Card KPI Strip */
+.jum-studio-stats {
+  display: grid !important;
+  grid-template-columns: repeat(4, 1fr) !important;
+  gap: 16px !important;
+  margin-bottom: 28px !important;
+}
+
+.jum-stat-card {
+  background: #FFFFFF !important;
+  border: 1.5px solid #E8E3D5 !important;
+  border-top: 4px solid #2563EB !important;
+  border-radius: 16px !important;
+  padding: 18px 20px !important;
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  gap: 14px !important;
+  box-shadow: 0 8px 22px -10px rgba(30, 27, 75, 0.08) !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease !important;
+}
+
+.jum-stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px -10px rgba(37, 99, 235, 0.16) !important;
+}
+
+.jum-stat-card.kpi-blue { border-top-color: #2563EB !important; }
+.jum-stat-card.kpi-emerald { border-top-color: #15803D !important; }
+.jum-stat-card.kpi-violet { border-top-color: #7C3AED !important; }
+.jum-stat-card.kpi-gold { border-top-color: #EAB308 !important; }
+
+.jum-stat-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 13px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 21px;
+  flex-shrink: 0;
+}
+
+.jum-stat-icon.blue { background: #EFF6FF; border: 1px solid #BFDBFE; }
+.jum-stat-icon.emerald { background: #F0FDF4; border: 1px solid #BBF7D0; }
+.jum-stat-icon.violet { background: #F5F3FF; border: 1px solid #DDD6FE; }
+.jum-stat-icon.gold { background: #FEF9C3; border: 1px solid #FDE047; }
+
+.jum-stat-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.jum-stat-num {
+  font-family: "Plus Jakarta Sans", Inter, sans-serif !important;
+  font-size: 26px !important;
+  font-weight: 800 !important;
+  color: #1E1B4B !important;
+  line-height: 1.15 !important;
+  font-variant-numeric: tabular-nums;
+}
+
+.jum-stat-label {
+  font-family: var(--font-menu, "Montserrat", "Plus Jakarta Sans", Inter, sans-serif) !important;
+  font-size: 11.5px !important;
+  font-weight: 600 !important;
+  color: #5B5882 !important;
+  letter-spacing: 0.02em;
+}
+
+.jum-stat-badge {
+  display: inline-flex !important;
+  align-items: center !important;
+  font-family: var(--font-menu, "Montserrat", "Plus Jakarta Sans", Inter, sans-serif) !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  color: #15803D !important;
+  background: #F0FDF4 !important;
+  border: 1px solid #BBF7D0 !important;
+  padding: 4px 10px !important;
+  border-radius: 999px !important;
+  width: fit-content;
+}
+
+@media (max-width: 1024px) {
+  .jum-studio-stats {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+
+@media (max-width: 560px) {
+  .jum-studio-stats {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* ── 7. Modern LMS Course Cards (Fixes all unstyled Studio card classes) ───── */
+.jum-course-cards-container {
+  display: grid !important;
+  grid-template-columns: repeat(3, 1fr) !important;
+  gap: 22px !important;
+  align-items: stretch !important;
+}
+
+@media (max-width: 1080px) {
+  .jum-course-cards-container {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+
+@media (max-width: 680px) {
+  .jum-course-cards-container {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+.jum-course-card {
+  background: #FFFFFF !important;
+  border: 1.5px solid #E8E3D5 !important;
+  border-top: 4px solid #2563EB !important;
+  border-radius: 18px !important;
+  padding: 22px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 12px !important;
+  position: relative !important;
+  box-shadow: 0 10px 26px -10px rgba(30, 27, 75, 0.08) !important;
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease !important;
+}
+
+.jum-course-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 36px -10px rgba(37, 99, 235, 0.18) !important;
+  border-color: #BFDBFE !important;
+}
+
+.jum-course-card.theme-emerald,
+.jum-course-card.theme-green { border-top-color: #15803D !important; }
+.jum-course-card.theme-purple { border-top-color: #7C3AED !important; }
+.jum-course-card.theme-amber,
+.jum-course-card.theme-orange { border-top-color: #D97706 !important; }
+
+.jum-card-top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.jum-card-identity {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-width: 0;
+}
+
+.jum-card-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: #EFF6FF;
+  border: 1px solid #BFDBFE;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.jum-course-card.theme-emerald .jum-card-icon,
+.jum-course-card.theme-green .jum-card-icon {
+  background: #F0FDF4;
+  border-color: #BBF7D0;
+}
+
+.jum-course-card.theme-purple .jum-card-icon {
+  background: #F5F3FF;
+  border-color: #DDD6FE;
+}
+
+.jum-course-card.theme-amber .jum-card-icon,
+.jum-course-card.theme-orange .jum-card-icon {
+  background: #FEF9C3;
+  border-color: #FDE047;
+}
+
+.jum-card-identity > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.jum-card-code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 11px;
+  font-weight: 700;
+  color: #433F6B;
+  background: #F7F3E6;
+  border: 1px solid #E8E3D5;
+  padding: 2px 8px;
+  border-radius: 6px;
+  letter-spacing: 0.03em;
+}
+
+.jum-card-status {
+  font-family: var(--font-menu, "Montserrat", "Plus Jakarta Sans", Inter, sans-serif);
+  font-size: 10.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 3px 9px;
+  border-radius: 999px;
+}
+
+.jum-card-status.published {
+  background: #F0FDF4;
+  color: #15803D;
+  border: 1px solid #BBF7D0;
+}
+
+.jum-card-status.draft {
+  background: #FEF9C3;
+  color: #1E1B4B;
+  border: 1px solid #FDE047;
+}
+
+.jum-card-status.archived {
+  background: #EFECE2;
+  color: #5B5882;
+  border: 1px solid #DDD8C8;
+}
+
+.jum-verified-ribbon {
+  font-size: 10.5px;
+  font-weight: 700;
+  color: #1D4ED8;
+  background: #EFF6FF;
+  border: 1px solid #BFDBFE;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.jum-card-actions-menu {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.jum-btn-card-menu {
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  border: 1px solid #E8E3D5;
+  background: #FFFDF7;
+  color: #433F6B;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+}
+
+.jum-btn-card-menu:hover {
+  background: #EFF6FF;
+  border-color: #2563EB;
+  color: #2563EB;
+}
+
+.jum-card-dropdown {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  min-width: 215px;
+  background: #FFFFFF;
+  border: 1px solid #E8E3D5;
+  border-radius: 14px;
+  box-shadow: 0 18px 40px -8px rgba(30, 27, 75, 0.18);
+  padding: 6px;
+  z-index: 40;
+}
+
+.jum-card-dropdown button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-align: left;
+  padding: 9px 11px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: #1E1B4B;
+  font-family: Inter, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.jum-card-dropdown button:hover {
+  background: #EFF6FF;
+  color: #2563EB;
+}
+
+.jum-card-dropdown .jum-dropdown-danger {
+  color: #DC2626;
+}
+
+.jum-card-dropdown .jum-dropdown-danger:hover {
+  background: #FEF2F2;
+  color: #DC2626;
+}
+
+.jum-course-card-title {
+  font-size: 17.5px !important;
+  font-weight: 800 !important;
+  color: #1E1B4B !important;
+  line-height: 1.32 !important;
+  margin: 2px 0 0 !important;
+}
+
+.jum-course-card-desc {
+  font-size: 13.8px !important;
+  color: #433F6B !important;
+  line-height: 1.58 !important;
+  margin: 0 !important;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.jum-course-card-meta {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 6px !important;
+  padding: 10px 0 2px !important;
+  border-top: 1px dashed #E8E3D5 !important;
+  border-bottom: none !important;
+}
+
+.jum-course-card-meta span {
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  color: #433F6B !important;
+  background: #FFFDF7 !important;
+  border: 1px solid #E8E3D5 !important;
+  padding: 4px 9px !important;
+  border-radius: 8px !important;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.jum-course-card-needs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.jum-course-need-tag {
+  font-family: var(--font-menu, "Montserrat", "Plus Jakarta Sans", Inter, sans-serif);
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: capitalize;
+  color: #1D4ED8;
+  background: #EFF6FF;
+  border: 1px solid #BFDBFE;
+  padding: 3px 9px;
+  border-radius: 999px;
+}
+
+.jum-card-footer {
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid #E8E3D5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.jum-card-quick-stats {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #5B5882;
+}
+
+.jum-card-primary-btns {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.jum-btn-card-secondary {
+  padding: 8px 14px;
+  min-height: 38px;
+  border-radius: 10px;
+  border: 1.5px solid #BFDBFE;
+  background: #FFFFFF;
+  color: #1D4ED8;
+  font-family: var(--font-menu, "Montserrat", "Plus Jakarta Sans", Inter, sans-serif);
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.16s ease, border-color 0.16s ease;
+}
+
+.jum-btn-card-secondary:hover {
+  background: #EFF6FF;
+  border-color: #2563EB;
+}
+
+.jum-btn-card-primary {
+  padding: 8px 15px;
+  min-height: 38px;
+  border-radius: 10px;
+  border: 1.5px solid #2563EB;
+  background: #2563EB;
+  color: #FFFFFF;
+  font-family: var(--font-menu, "Montserrat", "Plus Jakarta Sans", Inter, sans-serif);
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 6px 14px -4px rgba(37, 99, 235, 0.36);
+  transition: background-color 0.16s ease, transform 0.16s ease;
+}
+
+.jum-btn-card-primary:hover {
+  background: #1D4ED8;
+  border-color: #1D4ED8;
+  transform: translateY(-1px);
+}
+
+/* ── 8. Course Content Viewer Analytics Mini-Dashboard & Lesson Cards ─────── */
+.jum-course-lessons-viewer {
+  background: #FFFDF7 !important;
+  border: 1.5px solid #BFDBFE !important;
+  border-radius: 20px !important;
+  padding: 24px !important;
+  margin-bottom: 28px !important;
+  box-shadow: 0 14px 34px -12px rgba(37, 99, 235, 0.16) !important;
+}
+
+.jum-viewer-dashboard-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin: 18px 0 22px;
+}
+
+@media (max-width: 1024px) {
+  .jum-viewer-dashboard-strip {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .jum-viewer-dashboard-strip {
+    grid-template-columns: 1fr;
+  }
+}
+
+.jum-v-dash-card {
+  background: #FFFFFF;
+  border: 1.5px solid #E8E3D5;
+  border-left: 4px solid #2563EB;
+  border-radius: 14px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.jum-v-dash-card.accent-emerald { border-left-color: #15803D; }
+.jum-v-dash-card.accent-violet { border-left-color: #7C3AED; }
+.jum-v-dash-card.accent-gold { border-left-color: #EAB308; }
+
+.jum-v-dash-top {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.jum-v-dash-icon {
+  font-size: 15px;
+}
+
+.jum-v-dash-label {
+  font-family: var(--font-menu, "Montserrat", "Plus Jakarta Sans", Inter, sans-serif);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #5B5882;
+}
+
+.jum-v-dash-val {
+  font-family: "Plus Jakarta Sans", Inter, sans-serif;
+  font-size: 19px;
+  font-weight: 800;
+  color: #1E1B4B;
+  line-height: 1.2;
+}
+
+.jum-v-dash-sub {
+  font-size: 12px;
+  color: #5B5882;
+}
+
+.jum-v-dash-progress {
+  height: 6px;
+  width: 100%;
+  border-radius: 999px;
+  background: #E8E3D5;
+  overflow: hidden;
+}
+
+.jum-v-dash-progress > span {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #15803D 0%, #2563EB 100%);
+}
+
+.jum-v-dash-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 2px;
+}
+
+.jum-dash-need-chip {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: capitalize;
+  color: #1E1B4B;
+  background: #FEF9C3;
+  border: 1px solid #FDE047;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+/* Lesson Accordion Header Polish */
+.jum-lesson-item {
+  background: #FFFFFF !important;
+  border: 1.5px solid #E8E3D5 !important;
+  border-radius: 16px !important;
+  overflow: hidden;
+  box-shadow: 0 6px 18px -8px rgba(30, 27, 75, 0.06);
+}
+
+.jum-lesson-item-summary {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 16px !important;
+  padding: 16px 20px !important;
+  background: #FFFDF7 !important;
+  border-bottom: 1px solid #E8E3D5;
+  cursor: pointer;
+}
+
+.jum-lesson-item-left {
+  display: flex !important;
+  align-items: center !important;
+  gap: 14px !important;
+  min-width: 0;
+}
+
+.jum-lesson-num {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: #2563EB !important;
+  color: #FFFFFF !important;
+  font-family: "Plus Jakarta Sans", Inter, sans-serif;
+  font-size: 13px;
+  font-weight: 800;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.jum-lesson-title-text {
+  font-size: 16.5px !important;
+  font-weight: 800 !important;
+  color: #1E1B4B !important;
+  margin: 0 0 6px 0 !important;
+}
+
+.jum-lesson-item-actions {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  flex-shrink: 0;
+}
+
+.jum-lesson-item-actions .jum-btn-tree-act {
+  padding: 7px 14px !important;
+  border-radius: 9px !important;
+  border: 1.5px solid #BFDBFE !important;
+  background: #FFFFFF !important;
+  color: #1D4ED8 !important;
+  font-family: var(--font-menu, "Montserrat", "Plus Jakarta Sans", Inter, sans-serif) !important;
+  font-size: 12.5px !important;
+  font-weight: 700 !important;
+  cursor: pointer;
+}
+
+.jum-lesson-item-actions .jum-btn-tree-act:hover {
+  background: #EFF6FF !important;
+  border-color: #2563EB !important;
+}
+
+/* ── 9. Course Creation Studio Modal Polish (Header Buttons & 2-Col Grid) ─── */
+.jum-wizard-header {
+  background: linear-gradient(135deg, #1E1B4B 0%, #1D4ED8 60%, #2563EB 100%) !important;
+  padding: 18px 24px !important;
+}
+
+#jum-btn-wizard-publish {
+  background: #FACC15 !important;
+  color: #1E1B4B !important;
+  border: 1.5px solid #FACC15 !important;
+  font-family: var(--font-menu, "Montserrat", "Plus Jakarta Sans", Inter, sans-serif) !important;
+  font-weight: 700 !important;
+  padding: 9px 18px !important;
+  border-radius: 999px !important;
+}
+
+#jum-btn-wizard-publish:hover {
+  background: #EAB308 !important;
+  border-color: #EAB308 !important;
+}
+
+#jum-btn-wizard-close {
+  width: 36px !important;
+  height: 36px !important;
+  border-radius: 50% !important;
+  background: rgba(255, 255, 255, 0.16) !important;
+  color: #FFFFFF !important;
+  border: 1px solid rgba(255, 255, 255, 0.3) !important;
+  font-size: 20px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+#jum-btn-wizard-close:hover {
+  background: rgba(255, 255, 255, 0.28) !important;
+}
+
+.jum-form-grid-2 {
+  display: grid !important;
+  grid-template-columns: repeat(2, 1fr) !important;
+  gap: 16px 20px !important;
+}
+
+.jum-form-grid-2 .jum-form-group.full {
+  grid-column: 1 / -1 !important;
+}
+
+@media (max-width: 720px) {
+  .jum-form-grid-2 {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* ── 10. Special Needs Adaptation Templates Dashboard Grid ────────────────── */
+.jum-template-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, 1fr) !important;
+  gap: 20px !important;
+  align-items: stretch !important;
+}
+
+@media (max-width: 1080px) {
+  .jum-template-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+
+@media (max-width: 680px) {
+  .jum-template-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+/* ── End Jumuishi Hub Modernization Suite v3.4 ── */
