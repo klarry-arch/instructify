@@ -4,1184 +4,44 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description"
-    content="Learn about Instructify Kenya — empowering educators, learners, and institutions through practical training, strategic consultancy, and curriculum development across Kenya.">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
   <title>About Us | Instructify Kenya</title>
+  <meta name="description"
+    content="Instructify Kenya empowers educators and transforms schools across all 47 Kenyan counties through practical AI, Microsoft 365, and CBC-aligned professional development.">
+  <link rel="canonical" href="https://instructify.co.ke/about.html">
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://instructify.co.ke/about.html">
+  <meta property="og:title" content="About Us | Instructify Kenya">
+  <meta property="og:description"
+    content="Practical educator empowerment, hands-on professional development, and school digital transformation across Kenya.">
+  <meta property="og:image" content="https://instructify.co.ke/assets/images/about_strategy_session.jpg">
+  <meta property="og:locale" content="en_KE">
+  <meta property="og:site_name" content="Instructify Kenya">
+
+  <!-- Favicons -->
   <link rel="icon" href="assets/images/instructify-logo.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/images/favicon-32x32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+
+  <!-- Preload Hero Image & Inter Typography -->
+  <link rel="preload" as="image" href="assets/images/about_strategy_session.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/brand-tokens.css?v=2026.35">
-  <link rel="stylesheet" href="css/global.css?v=2026.35">
-  <link rel="stylesheet" href="css/animations.css?v=2026.17">
-  <link rel="stylesheet" href="css/components.css?v=2026.35">
-  <link rel="stylesheet" href="css/homepage.css?v=2026.17">
-  <link rel="stylesheet" href="css/about.css?v=2026.35">
-  <link rel="stylesheet" href="css/docmed-theme.css?v=2026.23">
+
+  <!-- Canonical Design System & Mobile-First About Stylesheet -->
+  <link rel="stylesheet" href="css/brand-tokens.css?v=2026.36">
+  <link rel="stylesheet" href="css/components.css?v=2026.36">
+  <link rel="stylesheet" href="css/site-header.css?v=2026.36">
+  <link rel="stylesheet" href="css/site-footer.css?v=2026.36">
+  <link rel="stylesheet" href="css/about.css?v=2026.36">
   <link rel="stylesheet" href="css/live-chat.css?v=2026.17">
-
-  <style id="critical-header-css">
-    #site-header .docmed-topbar,
-    .docmed-topbar {
-      display: none !important;
-      visibility: hidden !important;
-      height: 0 !important;
-      overflow: hidden !important;
-    }
-
-    .about-hero-section {
-      padding-top: 44px !important;
-    }
-
-    @media (max-width: 768px) {
-      .about-hero-section {
-        padding-top: 32px !important;
-      }
-    }
-  </style>
-
-  <style id="about-luxury-cards-css">
-    /* ══════════════════════════════════════════════════════════════
-       CATCHY & APPEALING MISSION, VISION & VALUES CARDS
-       ══════════════════════════════════════════════════════════════ */
-    .about-mvv-section {
-      background: #F6F8FC !important;
-      padding: 48px 0 !important;
-      border-top: 1px solid #DCE2EC !important;
-      border-bottom: 1px solid #DCE2EC !important;
-      position: relative !important;
-    }
-
-    .mvv-header-center {
-      text-align: center !important;
-      max-width: 740px !important;
-      margin: 0 auto 52px auto !important;
-    }
-
-    .mvv-pill-badge {
-      display: inline-flex !important;
-      align-items: center !important;
-      gap: 8px !important;
-      padding: 7px 18px !important;
-      border-radius: 999px !important;
-      background: #F1F6FF !important;
-      border: 1.5px solid #C7D2FE !important;
-      color: #1652B8 !important;
-      font-size: 11.5px !important;
-      font-weight: 800 !important;
-      letter-spacing: 0.08em !important;
-      text-transform: uppercase !important;
-      margin-bottom: 16px !important;
-    }
-
-    .mvv-main-heading {
-      font-family: var(--font-heading) !important;
-      font-size: clamp(30px, 4vw, 42px) !important;
-      font-weight: 800 !important;
-      color: #172033 !important;
-      margin: 0 0 14px 0 !important;
-      letter-spacing: -0.025em !important;
-      line-height: 1.2 !important;
-    }
-
-    .mvv-main-heading span.grad-accent {
-      background: linear-gradient(135deg, #123F91 0%, #1652B8 100%) !important;
-      -webkit-background-clip: text !important;
-      -webkit-text-fill-color: transparent !important;
-    }
-
-    .mvv-sub-text {
-      font-family: var(--font-body) !important;
-      font-size: 16.5px !important;
-      color: #586174 !important;
-      line-height: 1.68 !important;
-      margin: 0 auto !important;
-    }
-
-    /* ══════════════════════════════════════════════════════════════
-   MISSION & VISION CATCHY LUXURY CARD SYSTEM (CENTRED & BEAUTIFIED)
-   ══════════════════════════════════════════════════════════════ */
-    .mv-cards-grid {
-      display: grid !important;
-      grid-template-columns: repeat(2, 1fr) !important;
-      gap: 36px !important;
-      margin-bottom: 64px !important;
-      align-items: stretch !important;
-    }
-
-    @media (max-width: 900px) {
-      .mv-cards-grid {
-        grid-template-columns: 1fr !important;
-        gap: 28px !important;
-      }
-    }
-
-    .mv-card {
-      position: relative !important;
-      background: #FFFFFF !important;
-      border-radius: 26px !important;
-      padding: 44px 36px 38px !important;
-      display: flex !important;
-      flex-direction: column !important;
-      align-items: center !important;
-      text-align: center !important;
-      overflow: hidden !important;
-      transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1) !important;
-    }
-
-    /* 5px Top Gradient Stripe */
-    .mv-card::before {
-      content: '' !important;
-      position: absolute !important;
-      top: 0 !important;
-      left: 0 !important;
-      right: 0 !important;
-      height: 5px !important;
-      z-index: 3 !important;
-    }
-
-    /* Mission Card: Royal Blue Sapphire */
-    .mv-card-mission {
-      border: 1.5px solid rgba(22, 82, 184, 0.25) !important;
-      background: radial-gradient(circle at 50% 0%, rgba(22, 82, 184, 0.05) 0%, #FFFFFF 65%) !important;
-      box-shadow: 0 10px 30px -4px rgba(22, 82, 184, 0.08), 0 4px 12px rgba(20, 45, 80, 0.03) !important;
-    }
-
-    .mv-card-mission::before {
-      background: linear-gradient(90deg, #1652B8, #1652B8, #60A5FA) !important;
-    }
-
-    .mv-card-mission:hover {
-      transform: translateY(-8px) !important;
-      border-color: #1652B8 !important;
-      box-shadow: 0 24px 50px -10px rgba(22, 82, 184, 0.25), 0 0 0 1px rgba(22, 82, 184, 0.20) !important;
-    }
-
-    /* Vision Card: Radiant Emerald Jade */
-    .mv-card-vision {
-      border: 1.5px solid rgba(5, 150, 105, 0.25) !important;
-      background: radial-gradient(circle at 50% 0%, rgba(16, 185, 129, 0.05) 0%, #FFFFFF 65%) !important;
-      box-shadow: 0 10px 30px -4px rgba(5, 150, 105, 0.08), 0 4px 12px rgba(20, 45, 80, 0.03) !important;
-    }
-
-    .mv-card-vision::before {
-      background: linear-gradient(90deg, #065F46, #059669, #34D399) !important;
-    }
-
-    .mv-card-vision:hover {
-      transform: translateY(-8px) !important;
-      border-color: #059669 !important;
-      box-shadow: 0 24px 50px -10px rgba(5, 150, 105, 0.25), 0 0 0 1px rgba(5, 150, 105, 0.20) !important;
-    }
-
-    /* Centred Tag Pill Badge */
-    .mv-badge-wrapper {
-      margin: 0 auto 18px auto !important;
-      display: flex !important;
-      justify-content: center !important;
-    }
-
-    .mv-tag-pill {
-      font-family: var(--font-heading) !important;
-      font-size: 11.5px !important;
-      font-weight: 800 !important;
-      text-transform: uppercase !important;
-      letter-spacing: 0.07em !important;
-      padding: 6px 16px !important;
-      border-radius: 999px !important;
-      display: inline-flex !important;
-      align-items: center !important;
-      gap: 6px !important;
-    }
-
-    .mv-tag-pill-mission {
-      background: #F1F6FF !important;
-      color: #123F91 !important;
-      border: 1px solid #C2DAFF !important;
-      box-shadow: 0 2px 8px rgba(22, 82, 184, 0.12) !important;
-    }
-
-    .mv-tag-pill-vision {
-      background: #ECFDF5 !important;
-      color: #047857 !important;
-      border: 1px solid #BBF7D0 !important;
-      box-shadow: 0 2px 8px rgba(5, 150, 105, 0.12) !important;
-    }
-
-    /* Centred 76px Icon Box */
-    .mv-icon-box-lg {
-      align-self: center !important;
-      margin: 0 auto 20px auto !important;
-      width: 76px !important;
-      height: 76px !important;
-      min-width: 76px !important;
-      min-height: 76px !important;
-      border-radius: 24px !important;
-      display: flex !important;
-      align-items: center !important;
-      justify-content: center !important;
-      text-align: center !important;
-      border: 4px solid #FFFFFF !important;
-      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s ease !important;
-    }
-
-    .mv-icon-box-mission {
-      background: linear-gradient(135deg, #1652B8 0%, #123F91 50%, #1652B8 100%) !important;
-      box-shadow: 0 14px 32px -4px rgba(22, 82, 184, 0.45), 0 0 0 6px #F1F6FF !important;
-    }
-
-    .mv-icon-box-vision {
-      background: linear-gradient(135deg, #065F46 0%, #047857 50%, #059669 100%) !important;
-      box-shadow: 0 14px 32px -4px rgba(16, 185, 129, 0.45), 0 0 0 6px #ECFDF5 !important;
-    }
-
-    .mv-card-mission:hover .mv-icon-box-lg {
-      transform: translateY(-5px) scale(1.10) rotate(4deg) !important;
-      box-shadow: 0 18px 40px -4px rgba(22, 82, 184, 0.60), 0 0 0 8px #DCEAFF !important;
-    }
-
-    .mv-card-vision:hover .mv-icon-box-lg {
-      transform: translateY(-5px) scale(1.10) rotate(4deg) !important;
-      box-shadow: 0 18px 40px -4px rgba(16, 185, 129, 0.60), 0 0 0 8px #D1FAE5 !important;
-    }
-
-    /* Centred Headings with Catchy Beautiful Colours */
-    .mv-card-title {
-      align-self: center !important;
-      font-family: var(--font-heading) !important;
-      font-size: clamp(26px, 2.5vw, 32px) !important;
-      font-weight: 850 !important;
-      margin: 0 auto 16px auto !important;
-      letter-spacing: -0.025em !important;
-      line-height: 1.2 !important;
-      text-align: center !important;
-      width: 100% !important;
-    }
-
-    .mv-title-mission {
-      color: #1652B8 !important;
-      background: linear-gradient(135deg, #1652B8 0%, #123F91 45%, #1652B8 80%, #38BDF8 100%) !important;
-      -webkit-background-clip: text !important;
-      -webkit-text-fill-color: transparent !important;
-      display: inline-block !important;
-    }
-
-    .mv-title-vision {
-      color: #047857 !important;
-      background: linear-gradient(135deg, #065F46 0%, #047857 45%, #059669 80%, #10B981 100%) !important;
-      -webkit-background-clip: text !important;
-      -webkit-text-fill-color: transparent !important;
-      display: inline-block !important;
-    }
-
-    /* Centred Card Description Text */
-    .mv-card-text {
-      align-self: center !important;
-      font-family: var(--font-heading) !important;
-      font-size: 16px !important;
-      line-height: 1.75 !important;
-      color: #586174 !important;
-      margin: 0 auto 26px auto !important;
-      max-width: 520px !important;
-      text-align: center !important;
-      font-weight: 400 !important;
-    }
-
-    /* Key Takeaways Interactive Stack */
-    .mv-takeaways-list {
-      align-self: center !important;
-      width: 100% !important;
-      max-width: 520px !important;
-      display: flex !important;
-      flex-direction: column !important;
-      gap: 12px !important;
-      padding-top: 22px !important;
-      border-top: 1px solid #DCE2EC !important;
-      list-style: none !important;
-      padding-left: 0 !important;
-      margin: auto auto 0 auto !important;
-    }
-
-    .mv-takeaway-item {
-      background: #F6F8FC !important;
-      border: 1.5px solid #F1F6FF !important;
-      border-radius: 14px !important;
-      padding: 12px 18px !important;
-      display: flex !important;
-      align-items: center !important;
-      text-align: left !important;
-      gap: 12px !important;
-      font-family: var(--font-heading) !important;
-      font-size: 14px !important;
-      font-weight: 600 !important;
-      color: #172033 !important;
-      transition: all 0.22s ease !important;
-    }
-
-    .mv-card-mission .mv-takeaway-item:hover {
-      background: #FFFFFF !important;
-      border-color: #C2DAFF !important;
-      transform: translateY(-2px) !important;
-      box-shadow: 0 6px 16px -4px rgba(22, 82, 184, 0.15) !important;
-    }
-
-    .mv-card-vision .mv-takeaway-item:hover {
-      background: #FFFFFF !important;
-      border-color: #BBF7D0 !important;
-      transform: translateY(-2px) !important;
-      box-shadow: 0 6px 16px -4px rgba(5, 150, 105, 0.15) !important;
-    }
-
-    .mv-takeaway-item span.check {
-      display: inline-flex !important;
-      align-items: center !important;
-      justify-content: center !important;
-      width: 24px !important;
-      height: 24px !important;
-      min-width: 24px !important;
-      border-radius: 50% !important;
-      font-size: 13px !important;
-      font-weight: 850 !important;
-      flex-shrink: 0 !important;
-    }
-
-    .check-mission {
-      background: #DCEAFF !important;
-      color: #123F91 !important;
-    }
-
-    .check-vision {
-      background: #DCFCE7 !important;
-      color: #047857 !important;
-    }
-
-    /* Core Values 8-Card Grid */
-    .cv-grid {
-      display: grid !important;
-      grid-template-columns: repeat(4, 1fr) !important;
-      gap: 24px !important;
-    }
-
-    .cv-card {
-      background: #FFFFFF !important;
-      border: 1.5px solid #DCE2EC !important;
-      border-radius: 20px !important;
-      padding: 30px 24px 26px !important;
-      position: relative !important;
-      overflow: hidden !important;
-      display: flex !important;
-      flex-direction: column !important;
-      align-items: center !important;
-      text-align: center !important;
-      box-shadow: 0 6px 20px -2px rgba(20, 45, 80, 0.05), 0 2px 6px -1px rgba(20, 45, 80, 0.02) !important;
-      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.35s ease, box-shadow 0.35s ease !important;
-      height: 100% !important;
-    }
-
-    .cv-card::before {
-      content: '' !important;
-      position: absolute !important;
-      top: 0 !important;
-      left: 0 !important;
-      right: 0 !important;
-      height: 4px !important;
-      background: var(--val-color, #1652B8) !important;
-      transition: height 0.25s ease !important;
-    }
-
-    .cv-card:hover {
-      transform: translateY(-8px) !important;
-      border-color: var(--val-color, #1652B8) !important;
-      box-shadow: 0 20px 40px -8px var(--val-glow, rgba(22, 82, 184, 0.20)) !important;
-    }
-
-    .cv-card:hover::before {
-      height: 6px !important;
-    }
-
-    .cv-index-watermark {
-      position: absolute !important;
-      top: 14px !important;
-      right: 18px !important;
-      font-family: var(--font-heading) !important;
-      font-size: 15px !important;
-      font-weight: 800 !important;
-      color: #DCE2EC !important;
-      opacity: 0.8 !important;
-      letter-spacing: -0.02em !important;
-    }
-
-    .cv-icon-ring {
-      width: 58px !important;
-      height: 58px !important;
-      border-radius: 18px !important;
-      display: flex !important;
-      align-items: center !important;
-      justify-content: center !important;
-      margin-bottom: 18px !important;
-      box-shadow: 0 10px 22px -4px var(--val-glow, rgba(22, 82, 184, 0.35)) !important;
-      flex-shrink: 0 !important;
-      transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1) !important;
-    }
-
-    .cv-card:hover .cv-icon-ring {
-      transform: scale(1.10) rotate(-3deg) !important;
-    }
-
-    .cv-card-title {
-      font-family: var(--font-heading) !important;
-      font-size: 20px !important;
-      font-weight: 800 !important;
-      color: var(--val-color, #172033) !important;
-      margin: 0 0 10px 0 !important;
-      line-height: 1.2 !important;
-      letter-spacing: -0.01em !important;
-    }
-
-    .cv-card-desc {
-      font-family: var(--font-body) !important;
-      font-size: 14px !important;
-      color: #586174 !important;
-      line-height: 1.62 !important;
-      margin: 0 0 16px 0 !important;
-      flex: 1 !important;
-      font-weight: 400 !important;
-    }
-
-    .cv-card-bar {
-      height: 3px !important;
-      width: 44px !important;
-      border-radius: 999px !important;
-      margin-top: auto !important;
-      background: var(--val-bar-grad, var(--val-color, #1652B8)) !important;
-    }
-
-    @media (max-width: 1100px) {
-      .cv-grid {
-        grid-template-columns: repeat(2, 1fr) !important;
-      }
-    }
-
-    @media (max-width: 992px) {
-      .mv-cards-grid {
-        grid-template-columns: 1fr !important;
-        gap: 24px !important;
-      }
-    }
-
-    /* ══════════════════════════════════════════════════════════════
-       UNIFIED EXECUTIVE LEADERSHIP & FOUNDER SHOWCASE CARD
-       ══════════════════════════════════════════════════════════════ */
-    .founder-showcase-card {
-      background: #FFFFFF !important;
-      border: 1.5px solid #DCE2EC !important;
-      border-top: 4px solid #123F91 !important;
-      border-radius: 24px !important;
-      padding: 44px 42px !important;
-      box-shadow: 0 16px 40px -8px rgba(20, 45, 80, 0.08), 0 1px 3px rgba(20, 45, 80, 0.04) !important;
-      max-width: 1040px !important;
-      margin: 0 auto !important;
-      display: grid !important;
-      grid-template-columns: 310px 1fr !important;
-      gap: 44px !important;
-      align-items: start !important;
-      position: relative !important;
-      box-sizing: border-box !important;
-    }
-
-    /* Left Column: Portrait & Identity */
-    .founder-portrait-col {
-      display: flex !important;
-      flex-direction: column !important;
-    }
-
-    .founder-portrait-frame {
-      position: relative !important;
-      margin-bottom: 18px !important;
-      border-radius: 20px !important;
-      overflow: hidden !important;
-      box-shadow: 0 10px 25px rgba(20, 45, 80, 0.10) !important;
-      border: 1.5px solid #DCE2EC !important;
-      background: #F1F6FF !important;
-    }
-
-    .founder-portrait-photo {
-      width: 100% !important;
-      height: 330px !important;
-      object-fit: cover !important;
-      object-position: center top !important;
-      display: block !important;
-      transition: transform 0.3s ease !important;
-    }
-
-    .founder-portrait-frame:hover .founder-portrait-photo {
-      transform: scale(1.02) !important;
-    }
-
-    .founder-portrait-badge {
-      position: absolute !important;
-      bottom: 12px !important;
-      left: 12px !important;
-      background: rgba(255, 255, 255, 0.95) !important;
-      backdrop-filter: blur(8px) !important;
-      border: 1px solid rgba(226, 232, 240, 0.9) !important;
-      padding: 5px 12px !important;
-      border-radius: 999px !important;
-      font-size: 11.5px !important;
-      font-weight: 750 !important;
-      color: #172033 !important;
-      display: inline-flex !important;
-      align-items: center !important;
-      gap: 6px !important;
-      box-shadow: 0 4px 12px rgba(20, 45, 80, 0.10) !important;
-    }
-
-    .founder-portrait-meta {
-      display: flex !important;
-      flex-direction: column !important;
-    }
-
-    .founder-portrait-name {
-      font-family: var(--font-heading) !important;
-      font-size: 24px !important;
-      font-weight: 850 !important;
-      color: #172033 !important;
-      margin: 0 0 4px 0 !important;
-      letter-spacing: -0.02em !important;
-    }
-
-    .founder-portrait-role {
-      font-size: 13px !important;
-      font-weight: 700 !important;
-      color: #123F91 !important;
-      text-transform: uppercase !important;
-      letter-spacing: 0.04em !important;
-      margin-bottom: 12px !important;
-    }
-
-    .founder-degree-list {
-      display: flex !important;
-      flex-direction: column !important;
-      gap: 6px !important;
-      margin-bottom: 14px !important;
-    }
-
-    .founder-degree-item {
-      display: flex !important;
-      align-items: flex-start !important;
-      gap: 8px !important;
-      font-size: 13px !important;
-      color: #586174 !important;
-      line-height: 1.4 !important;
-    }
-
-    .founder-deg-icon {
-      font-size: 14px !important;
-      flex-shrink: 0 !important;
-    }
-
-    .founder-tenure-tag {
-      background: #F6F8FC !important;
-      border: 1px solid #DCE2EC !important;
-      padding: 8px 12px !important;
-      border-radius: 8px !important;
-      font-size: 12px !important;
-      font-weight: 650 !important;
-      color: #586174 !important;
-      margin-bottom: 16px !important;
-    }
-
-    .founder-linkedin-link {
-      display: inline-flex !important;
-      align-items: center !important;
-      justify-content: center !important;
-      gap: 8px !important;
-      padding: 9px 16px !important;
-      border-radius: 10px !important;
-      background: #F1F6FF !important;
-      border: 1.5px solid #C2DAFF !important;
-      color: #123F91 !important;
-      font-size: 13px !important;
-      font-weight: 750 !important;
-      text-decoration: none !important;
-      transition: all 0.2s ease !important;
-    }
-
-    .founder-linkedin-link:hover {
-      background: #123F91 !important;
-      color: #FFFFFF !important;
-      border-color: #123F91 !important;
-    }
-
-    /* Right Column: Letter & Vision */
-    .founder-letter-col {
-      display: flex !important;
-      flex-direction: column !important;
-    }
-
-    .founder-letter-header {
-      display: flex !important;
-      align-items: center !important;
-      justify-content: space-between !important;
-      flex-wrap: wrap !important;
-      gap: 12px !important;
-      margin-bottom: 16px !important;
-    }
-
-    .founder-pill-vision {
-      display: inline-flex !important;
-      align-items: center !important;
-      gap: 7px !important;
-      background: #F1F6FF !important;
-      border: 1.5px solid #C7D2FE !important;
-      color: #123F91 !important;
-      font-size: 11.5px !important;
-      font-weight: 800 !important;
-      letter-spacing: 0.08em !important;
-      text-transform: uppercase !important;
-      padding: 5px 14px !important;
-      border-radius: 999px !important;
-    }
-
-    .sparkle-gold {
-      color: #1652B8 !important;
-    }
-
-    .founder-pill-location {
-      font-size: 12.5px !important;
-      font-weight: 650 !important;
-      color: #586174 !important;
-    }
-
-    .founder-headline-quote {
-      font-family: var(--font-heading) !important;
-      font-size: clamp(23px, 2.7vw, 30px) !important;
-      font-weight: 850 !important;
-      color: #172033 !important;
-      line-height: 1.32 !important;
-      letter-spacing: -0.02em !important;
-      margin: 0 0 20px 0 !important;
-      padding-left: 18px !important;
-      border-left: 4px solid #FFC928 !important;
-    }
-
-    .founder-narrative-paragraphs {
-      font-family: var(--font-body) !important;
-      margin-bottom: 24px !important;
-    }
-
-    .founder-narrative-paragraphs p {
-      font-size: 15.5px !important;
-      line-height: 1.8 !important;
-      color: #586174 !important;
-      margin: 0 0 16px 0 !important;
-      font-weight: 400 !important;
-    }
-
-    .founder-narrative-paragraphs p:last-child {
-      margin-bottom: 0 !important;
-    }
-
-    .founder-badges-row {
-      display: flex !important;
-      flex-wrap: wrap !important;
-      gap: 10px !important;
-      margin-bottom: 26px !important;
-      padding-top: 6px !important;
-    }
-
-    .founder-check-chip {
-      display: inline-flex !important;
-      align-items: center !important;
-      gap: 6px !important;
-      padding: 6px 14px !important;
-      border-radius: 8px !important;
-      background: #DDF7EA !important;
-      border: 1px solid #BBF7D0 !important;
-      color: #166534 !important;
-      font-size: 12.5px !important;
-      font-weight: 700 !important;
-    }
-
-    .check-dot {
-      color: #16875B !important;
-      font-weight: 800 !important;
-    }
-
-    .founder-signature-section {
-      border-top: 1.5px solid #F1F6FF !important;
-      padding-top: 20px !important;
-      display: flex !important;
-      align-items: center !important;
-      justify-content: space-between !important;
-      flex-wrap: wrap !important;
-      gap: 16px !important;
-    }
-
-    .founder-signature-left {
-      display: flex !important;
-      flex-direction: column !important;
-    }
-
-    .founder-signature-art {
-      font-family: 'Caveat', cursive, sans-serif !important;
-      font-size: 42px !important;
-      font-weight: 700 !important;
-      color: #123F91 !important;
-      line-height: 1 !important;
-      letter-spacing: 0.02em !important;
-    }
-
-    .founder-signature-note {
-      font-size: 11px !important;
-      font-weight: 700 !important;
-      letter-spacing: 0.08em !important;
-      text-transform: uppercase !important;
-      color: #94A3B8 !important;
-      margin-top: 2px !important;
-    }
-
-    .founder-signature-byline {
-      display: flex !important;
-      flex-direction: column !important;
-      text-align: right !important;
-    }
-
-    .founder-signature-byline strong {
-      font-family: var(--font-heading) !important;
-      font-size: 15px !important;
-      font-weight: 800 !important;
-      color: #172033 !important;
-    }
-
-    .founder-signature-byline span {
-      font-size: 12px !important;
-      color: #586174 !important;
-    }
-
-    @media (max-width: 960px) {
-      .founder-showcase-card {
-        grid-template-columns: 1fr !important;
-        gap: 32px !important;
-        padding: 32px 24px !important;
-      }
-
-      .founder-portrait-frame {
-        max-width: 320px !important;
-        margin: 0 auto 18px auto !important;
-      }
-
-      .founder-portrait-meta {
-        text-align: center !important;
-        align-items: center !important;
-      }
-
-      .founder-signature-section {
-        flex-direction: column !important;
-        align-items: flex-start !important;
-      }
-
-      .founder-signature-byline {
-        text-align: left !important;
-      }
-    }
-
-    @media (max-width: 640px) {
-      .founder-showcase-card {
-        padding: 24px 18px !important;
-      }
-
-      .founder-portrait-photo {
-        height: 280px !important;
-      }
-
-      .founder-headline-quote {
-        font-size: 21px !important;
-        padding-left: 14px !important;
-      }
-
-      .founder-badges-row {
-        flex-direction: column !important;
-        gap: 8px !important;
-      }
-    }
-
-    @media (max-width: 640px) {
-      .cv-grid {
-        grid-template-columns: 1fr !important;
-      }
-
-      .mv-card {
-        padding: 28px 22px !important;
-      }
-
-      .founder-welcome-box {
-        padding: 30px 22px !important;
-      }
-
-      .founder-statement-box {
-        padding: 18px 20px !important;
-      }
-    }
-
-    /* ══════════════════════════════════════════════════════════════
-       4. WHO WE SERVE: CATCHY & APPEALING CENTRED LUXURY CARDS
-       ══════════════════════════════════════════════════════════════ */
-    .about-serve-section {
-      padding: 48px 0 !important;
-      background: linear-gradient(180deg, #FFFFFF 0%, #F6F8FC 50%, #FFFFFF 100%) !important;
-      position: relative !important;
-    }
-
-    .serve-grid {
-      display: grid !important;
-      grid-template-columns: repeat(5, 1fr) !important;
-      gap: 22px !important;
-      align-items: stretch !important;
-    }
-
-    .serve-card {
-      background: radial-gradient(circle at 50% 0%, var(--serve-light, #F1F6FF) 0%, #FFFFFF 72%) !important;
-      border: 1.5px solid var(--serve-border, #DCE2EC) !important;
-      border-radius: 22px !important;
-      padding: 36px 20px 28px !important;
-      display: flex !important;
-      flex-direction: column !important;
-      align-items: center !important;
-      text-align: center !important;
-      position: relative !important;
-      overflow: hidden !important;
-      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
-        box-shadow 0.35s cubic-bezier(0.16, 1, 0.3, 1),
-        border-color 0.35s ease !important;
-      box-shadow: 0 10px 28px -6px rgba(20, 45, 80, 0.06), 0 2px 8px -2px rgba(20, 45, 80, 0.03) !important;
-      height: 100% !important;
-    }
-
-    .serve-card::before {
-      content: '' !important;
-      position: absolute !important;
-      top: 0 !important;
-      left: 0 !important;
-      right: 0 !important;
-      height: 5px !important;
-      background: linear-gradient(90deg, var(--serve-accent, #1652B8), var(--serve-accent-bright, var(--serve-accent, #1652B8))) !important;
-      transition: height 0.25s ease !important;
-    }
-
-    .serve-card:hover {
-      transform: translateY(-8px) !important;
-      border-color: var(--serve-accent, #1652B8) !important;
-      box-shadow: 0 24px 48px -10px var(--serve-glow, rgba(20, 45, 80, 0.16)),
-        0 0 0 1px var(--serve-accent, #1652B8) !important;
-    }
-
-    .serve-card:hover::before {
-      height: 7px !important;
-    }
-
-    .serve-card-index {
-      position: absolute !important;
-      top: 14px !important;
-      right: 18px !important;
-      font-family: var(--font-heading) !important;
-      font-size: 13px !important;
-      font-weight: 850 !important;
-      color: var(--serve-accent, #94A3B8) !important;
-      opacity: 0.38 !important;
-      letter-spacing: 0.06em !important;
-      transition: opacity 0.3s ease, transform 0.3s ease !important;
-    }
-
-    .serve-card:hover .serve-card-index {
-      opacity: 0.85 !important;
-      transform: scale(1.08) !important;
-    }
-
-    .serve-icon-wrap {
-      width: 66px !important;
-      height: 66px !important;
-      border-radius: 20px !important;
-      display: flex !important;
-      align-items: center !important;
-      justify-content: center !important;
-      font-size: 28px !important;
-      line-height: 1 !important;
-      background: linear-gradient(145deg, #FFFFFF 0%, var(--serve-light, #EEF4FF) 100%) !important;
-      color: var(--serve-accent, #1652B8) !important;
-      border: 1.5px solid var(--serve-border, rgba(22, 82, 184, 0.22)) !important;
-      box-shadow: 0 10px 22px -4px var(--serve-glow, rgba(22, 82, 184, 0.25)),
-        inset 0 2px 4px rgba(255, 255, 255, 0.9) !important;
-      margin: 0 auto 20px auto !important;
-      transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1),
-        box-shadow 0.35s ease,
-        border-color 0.35s ease !important;
-      position: relative !important;
-    }
-
-    .serve-card:hover .serve-icon-wrap {
-      transform: translateY(-4px) scale(1.10) rotate(-3deg) !important;
-      box-shadow: 0 16px 30px -4px var(--serve-glow, rgba(22, 82, 184, 0.35)),
-        0 0 0 5px var(--serve-light, #EEF4FF) !important;
-      border-color: var(--serve-accent, #1652B8) !important;
-    }
-
-    .serve-card-title {
-      font-family: var(--font-heading) !important;
-      font-size: 18px !important;
-      font-weight: 800 !important;
-      color: #172033 !important;
-      margin: 0 0 12px 0 !important;
-      line-height: 1.32 !important;
-      letter-spacing: -0.015em !important;
-      transition: color 0.25s ease !important;
-    }
-
-    .serve-card:hover .serve-card-title {
-      color: var(--serve-accent, #1652B8) !important;
-    }
-
-    .serve-card-desc {
-      font-family: var(--font-body) !important;
-      font-size: 13.8px !important;
-      color: #586174 !important;
-      line-height: 1.64 !important;
-      margin: 0 0 22px 0 !important;
-      flex: 1 1 auto !important;
-      font-weight: 400 !important;
-    }
-
-    .serve-card-link {
-      font-family: var(--font-body) !important;
-      font-size: 12.8px !important;
-      font-weight: 700 !important;
-      color: var(--serve-accent, #1652B8) !important;
-      background: var(--serve-light, #F1F6FF) !important;
-      border: 1.5px solid var(--serve-border, rgba(22, 82, 184, 0.25)) !important;
-      border-radius: 999px !important;
-      padding: 9px 18px !important;
-      text-decoration: none !important;
-      display: inline-flex !important;
-      align-items: center !important;
-      justify-content: center !important;
-      gap: 7px !important;
-      margin-top: auto !important;
-      width: 100%;
-      max-width: 195px !important;
-      transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1) !important;
-      box-shadow: 0 2px 6px rgba(20, 45, 80, 0.03) !important;
-    }
-
-    .serve-card-link .serve-link-arrow {
-      display: inline-block !important;
-      transition: transform 0.25s ease !important;
-      font-size: 14px !important;
-      line-height: 1 !important;
-    }
-
-    .serve-card:hover .serve-card-link,
-    .serve-card-link:hover {
-      background: var(--serve-accent, #1652B8) !important;
-      color: #FFFFFF !important;
-      border-color: var(--serve-accent, #1652B8) !important;
-      box-shadow: 0 8px 20px -3px var(--serve-glow, rgba(22, 82, 184, 0.35)) !important;
-      transform: translateY(-2px) !important;
-    }
-
-    .serve-card:hover .serve-card-link .serve-link-arrow,
-    .serve-card-link:hover .serve-link-arrow {
-      transform: translateX(4px) !important;
-    }
-
-    @media (max-width: 1200px) and (min-width: 901px) {
-      .serve-grid {
-        grid-template-columns: repeat(3, 1fr) !important;
-        gap: 22px !important;
-      }
-    }
-
-    @media (max-width: 900px) and (min-width: 641px) {
-      .serve-grid {
-        grid-template-columns: repeat(2, 1fr) !important;
-        gap: 20px !important;
-      }
-    }
-
-    @media (max-width: 640px) {
-      .serve-grid {
-        grid-template-columns: 1fr !important;
-        gap: 18px !important;
-      }
-
-      .serve-card {
-        padding: 30px 20px 24px !important;
-      }
-    }
-  </style>
-  <link rel="stylesheet" href="css/components.css?v=2026.35">
-  <link rel="stylesheet" href="css/site-header.css?v=2026.35">
-  <link rel="stylesheet" href="css/site-footer.css?v=2026.35">
-  <style id="about-scale-std">
-    body {
-      font-family: Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    }
-
-    body h1,
-    body .about-hero-text h1 {
-      font-size: 24px !important;
-      font-weight: 700 !important;
-      line-height: 1.25 !important;
-    }
-
-    body main h2,
-    body .about-heading-lg,
-    body .mvv-main-heading,
-    body .about-cta-band h2 {
-      font-size: 22px !important;
-      font-weight: 700 !important;
-      line-height: 1.28 !important;
-    }
-
-    body main h3,
-    body .mv-card-title,
-    body .serve-card-title,
-    body .service-impact-title,
-    body .why-card-title,
-    body .founder-portrait-name,
-    body .challenge-card h3,
-    body .step-card h3 {
-      font-size: 20px !important;
-      font-weight: 600 !important;
-      line-height: 1.30 !important;
-    }
-
-    body main h4,
-    body .cv-card-title {
-      font-size: 16px !important;
-      font-weight: 600 !important;
-      line-height: 1.32 !important;
-    }
-
-    body main h5 {
-      font-size: 14px !important;
-      font-weight: 600 !important;
-      line-height: 1.35 !important;
-    }
-
-    body .btn-primary,
-    body .btn-secondary {
-      font-weight: 600 !important;
-    }
-
-    /* Responsive about-mvv & about-serve spacing */
-    @media (max-width: 1023px) {
-
-      .about-mvv-section,
-      .about-serve-section {
-        padding: 36px 0 !important;
-      }
-    }
-
-    @media (max-width: 767px) {
-
-      .about-mvv-section,
-      .about-serve-section {
-        padding: 28px 0 !important;
-      }
-    }
-
-    /* ── What We Do (3-Pillar Luxury Card Layout) v2026.27 ── */
-    .serve-grid.what-we-do-grid {
-      grid-template-columns: repeat(3, 1fr) !important;
-      gap: 28px !important;
-      align-items: stretch !important;
-    }
-
-    .serve-card.what-we-do-card {
-      padding: 36px 28px 30px !important;
-      align-items: center !important;
-      text-align: center !important;
-    }
-
-    .serve-card.what-we-do-card .serve-icon-wrap {
-      width: 72px !important;
-      height: 72px !important;
-      border-radius: 20px !important;
-      margin: 0 auto 20px auto !important;
-    }
-
-    body .serve-card.what-we-do-card .serve-card-title,
-    body main h3.serve-card-title {
-      font-family: "Plus Jakarta Sans", Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
-      font-size: 20px !important;
-      font-weight: 800 !important;
-      line-height: 1.28 !important;
-      letter-spacing: -0.015em !important;
-      color: #172033 !important;
-      margin: 0 0 10px 0 !important;
-    }
-
-    body .serve-card.what-we-do-card .serve-card-caption,
-    body .serve-card.what-we-do-card .serve-card-caption strong {
-      font-family: "Plus Jakarta Sans", Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
-      font-size: 14.5px !important;
-      font-weight: 700 !important;
-      line-height: 1.44 !important;
-      letter-spacing: -0.01em !important;
-      color: var(--serve-accent-dark, #172033) !important;
-    }
-
-    .serve-card.what-we-do-card .serve-card-caption {
-      margin: 0 0 16px 0 !important;
-      min-height: 2.88em;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .wwd-card-divider {
-      width: 44px;
-      height: 3px;
-      border-radius: 999px;
-      background: linear-gradient(90deg, var(--serve-accent, #1652B8), var(--serve-accent-bright, #60A5FA));
-      margin: 0 auto 18px auto;
-      flex-shrink: 0;
-      opacity: 0.78;
-    }
-
-    .serve-card.what-we-do-card .serve-card-desc {
-      font-family: Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
-      font-size: 14.2px !important;
-      font-weight: 400 !important;
-      line-height: 1.68 !important;
-      color: #586174 !important;
-      text-align: left !important;
-      margin: 0 0 26px 0 !important;
-      flex: 1 1 auto !important;
-    }
-
-    .serve-card.what-we-do-card .serve-card-link {
-      max-width: 220px !important;
-      padding: 10px 20px !important;
-      font-size: 13.5px !important;
-    }
-
-    @media (max-width: 960px) {
-      .serve-grid.what-we-do-grid {
-        grid-template-columns: 1fr !important;
-        gap: 22px !important;
-      }
-
-      .serve-card.what-we-do-card .serve-card-caption {
-        min-height: 0;
-      }
-    }
-
-    /* ── End What We Do Card Layout ── */
-  </style>
 </head>
 
-<body>
+<body class="about-page">
   <a href="#main-content" class="skip-to-content">Skip to main content</a>
 
   <!-- ============================================================
@@ -1783,53 +643,85 @@
     </div>
   </div>
 
+  <!-- ============================================================
+       MAIN CONTENT — MINIMALIST 7-SECTION FLOW
+       1. Hero -> 2. Who We Are -> 3. Three Service Pillars ->
+       4. Challenges We Solve -> 5. Impact Statement ->
+       6. Core Values -> 7. Call to Action
+       ============================================================ -->
   <main id="main-content">
 
-    <!-- ══════════════════════════════════════════════════════════
-     1. HERO SECTION: BALANCED, CLIENT-FOCUSED & CREDIBLE
-     ══════════════════════════════════════════════════════════ -->
-    <section class="about-hero-section">
+    <!-- 1. HERO -->
+    <section id="about-hero" class="about-hero" aria-labelledby="about-hero-heading">
       <div class="about-container">
         <div class="about-hero-grid">
-          <div class="about-hero-text">
-            <div class="hero-badge"
-              style="background:#F1F6FF; color:#1652B8; font-weight:750; border-radius:999px; padding:8px 18px; display:inline-flex; align-items:center; gap:8px; font-size:12.5px; margin-bottom:20px; border:1.5px solid #C7D2FE;">
-              <span>💡</span> Professional Learning &amp; Education Transformation
-            </div>
-            <h1>
-              Empowering Educators. Transforming Institutions Across Kenya.
+          <div class="about-hero-copy">
+            <span class="about-eyebrow-pill">
+              <span class="about-eyebrow-dot" aria-hidden="true"></span>
+              About Instructify Kenya
+            </span>
+            <h1 id="about-hero-heading" class="about-hero-title">
+              Empowering Educators. <span>Transforming Schools.</span>
             </h1>
-            <p>
-              Instructify Kenya empowers educators, schools, and learning institutions through practical teacher
-              professional development, strategic educational consultancy, modern curriculum adaptation, and inclusive
-              digital learning architectures.
+            <p class="about-hero-lead">
+              Practical digital skills, AI training, and CBC-aligned professional development built for Kenyan teachers
+              and modern learning institutions.
             </p>
-            <div class="about-hero-cta-row">
-              <a href="#services" class="btn btn-primary btn-lg">
-                Explore Our Services →
+            <div class="about-cta-group">
+              <a href="index.html#training-request" class="about-btn about-btn--primary">
+                <span>Book School Training</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
               </a>
-              <a href="contact.html" class="btn btn-secondary btn-lg">
-                Partner With Us
+              <a href="courses.html" class="about-btn about-btn--outline">
+                <span>Explore Courses</span>
               </a>
             </div>
-          </div>
-          <div class="about-hero-image-wrap">
-            <img src="assets/images/about_strategy_session.jpg"
-              alt="Instructify Kenya leadership and education strategy planning session" loading="eager" width="800"
-              height="450">
-            <div class="about-image-badge">
-              <div
-                style="width:42px; height:42px; border-radius:12px; background:#EEF4FF; color:var(--royal-blue, #1652B8); display:flex; align-items:center; justify-content:center; flex-shrink:0;">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
-                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <circle cx="12" cy="12" r="10" />
-                  <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
-                  <path d="M2 12h20" />
+            <ul class="about-hero-trust" aria-label="Key platform highlights">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
                 </svg>
-              </div>
+                <span>CBC &amp; CBE Aligned</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>100% Practical Outputs</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>Verifiable CPD Certificates</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="about-hero-media">
+            <div class="about-hero-frame">
+              <img src="assets/images/about_strategy_session.jpg"
+                alt="Kenyan educators collaborating with laptops during an Instructify digital strategy workshop"
+                class="about-hero-img" width="800" height="600" loading="eager">
+            </div>
+            <div class="about-hero-chip">
+              <span class="about-hero-chip-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </span>
               <div>
-                <div style="font-weight:800; font-size:14.5px; color:#0E1726; line-height:1.2;">Local Relevance</div>
-                <div style="font-size:12.5px; color:#586174; font-weight:600;">Blended with Global Standards</div>
+                <span class="about-hero-chip-title">Serving All 47 Kenyan Counties</span>
+                <span class="about-hero-chip-sub">Online, blended &amp; on-site institutional training</span>
               </div>
             </div>
           </div>
@@ -1837,64 +729,78 @@
       </div>
     </section>
 
-    <!-- ══════════════════════════════════════════════════════════
-     2. WHO WE ARE SECTION: TWO-COLUMN VALUE PROPOSITION
-     ══════════════════════════════════════════════════════════ -->
-    <section class="about-who-section" aria-labelledby="who-we-are-title">
+    <!-- 2. WHO WE ARE -->
+    <section id="who-we-are" class="about-section" aria-labelledby="who-heading">
       <div class="about-container">
         <div class="about-who-grid">
-          <div class="about-who-content">
-            <span class="about-section-badge badge-blue">WHO WE ARE</span>
-            <h2 id="who-we-are-title" class="about-heading-lg">
-              Bridging Educational Theory with Real-World Classroom Impact
-            </h2>
-            <p class="about-body-text">
-              <strong>Instructify Kenya</strong> is a dedicated education consultancy, educator professional
-              development, and digital learning organisation based in Nairobi, Kenya. We exist to solve the critical
-              disconnect between high-level curriculum frameworks and the practical realities of everyday African
-              classrooms.
+          <div>
+            <span class="about-eyebrow">Who We Are</span>
+            <h2 id="who-heading" class="about-h2">Built for Kenyan Classrooms, Focused on Real Outcomes</h2>
+            <p class="about-who-lead">
+              Instructify Kenya is an education technology and professional development partner helping teachers,
+              principals, and schools turn modern digital tools into everyday classroom impact.
             </p>
-            <p class="about-body-text">
-              From primary and secondary teachers implementing the <strong>Competency-Based Curriculum (CBC)</strong> to
-              school administrators modernising their technology infrastructure, we tackle foundational challenges: rote
-              instruction, low classroom digital integration, and resource limitations.
-            </p>
-            <p class="about-body-text">
-              We partner with educators, private and public schools, corporate institutions, and development partners to
-              deliver practical toolkits, hands-on training workshops, verifiable credentials, and strategic
-              capacity-building roadmaps aimed at measurable learning outcomes.
-            </p>
-
-            <div class="about-chip-grid">
-              <div class="about-chip">
-                <span class="about-chip-icon">🎯</span>
-                <span>Practical &amp; Classroom-Tested Tools</span>
-              </div>
-              <div class="about-chip">
-                <span class="about-chip-icon">🇰🇪</span>
-                <span>Designed around Kenya’s CBC framework</span>
-              </div>
-              <div class="about-chip">
-                <span class="about-chip-icon">♿</span>
-                <span>Accessibility-Focused (WCAG 2.2 AA target)</span>
-              </div>
-              <div class="about-chip">
-                <span class="about-chip-icon">🔒</span>
-                <span>Certificates Verifiable Online</span>
-              </div>
-            </div>
+            <ul class="about-who-points">
+              <li>
+                <span class="about-check-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                </span>
+                <div>
+                  <span class="about-who-point-title">Classroom-Ready Pedagogy</span>
+                  <span class="about-who-point-text">Teachers leave with CBC lesson aids, digital rubrics, and AI
+                    workflows ready to use immediately.</span>
+                </div>
+              </li>
+              <li>
+                <span class="about-check-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                </span>
+                <div>
+                  <span class="about-who-point-title">Built for Local School Realities</span>
+                  <span class="about-who-point-text">Designed for mixed devices, varying connectivity, and real Kenyan
+                    term schedules.</span>
+                </div>
+              </li>
+              <li>
+                <span class="about-check-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                </span>
+                <div>
+                  <span class="about-who-point-title">Inclusive Learning Access</span>
+                  <span class="about-who-point-text">Supporting diverse learners through Universal Design for Learning
+                    and our Jumuishi Hub.</span>
+                </div>
+              </li>
+            </ul>
           </div>
 
           <div class="about-who-visual">
-            <img src="assets/images/about_educator_workshop.jpg?v=2026.21"
-              alt="Kenyan educators actively participating in an interactive training workshop" loading="lazy"
-              width="800" height="450">
-            <div class="about-who-floating-card">
-              <div style="font-size:24px;">🇰🇪</div>
-              <div>
-                <div style="font-weight:800; font-size:14.5px; color:#172033;">Hands-On Educator Workshops</div>
-                <div style="font-size:12.5px; color:#586174; font-weight:600;">Active learning for Kenyan educators
-                </div>
+            <div class="about-who-photo-wrap">
+              <img src="assets/images/home_stem_collaboration.jpg"
+                alt="Kenyan students collaborating on hands-on STEM electronics and coding activities"
+                class="about-who-photo" width="800" height="500" loading="lazy">
+            </div>
+            <div class="about-who-metrics" aria-label="Instructify at a glance">
+              <div class="about-who-metric">
+                <span class="about-who-metric-val">47</span>
+                <span class="about-who-metric-label">Kenyan Counties</span>
+              </div>
+              <div class="about-who-metric">
+                <span class="about-who-metric-val">CBC</span>
+                <span class="about-who-metric-label">&amp; CBE Aligned</span>
+              </div>
+              <div class="about-who-metric">
+                <span class="about-who-metric-val">3 Modes</span>
+                <span class="about-who-metric-label">Online · Blended · On-Site</span>
               </div>
             </div>
           </div>
@@ -1902,985 +808,422 @@
       </div>
     </section>
 
-    <!-- ══════════════════════════════════════════════════════════
-     3. MISSION, VISION & CORE VALUES: CATCHY LUXURY CARDS
-     ══════════════════════════════════════════════════════════ -->
-    <section class="about-mvv-section" aria-labelledby="mvv-heading">
+    <!-- 3. THREE SERVICE PILLARS -->
+    <section id="service-pillars" class="about-section about-section--tinted" aria-labelledby="pillars-heading">
       <div class="about-container">
-        <div class="mvv-header-center">
-          <div class="mvv-pill-badge">
-            <span class="mvv-pill-sparkle">✨</span>
-            <span>PURPOSE &amp; GUIDING PRINCIPLES</span>
-          </div>
-          <h2 id="mvv-heading" class="mvv-main-heading">
-            Our <span class="grad-accent">Mission, Vision</span> &amp; Core Values
-          </h2>
-          <p class="mvv-sub-text">
-            The foundational principles and aspirations steering every learning experience, consultancy engagement, and
-            digital solution we deliver.
+        <div class="about-section-head about-section-head--center">
+          <span class="about-eyebrow">What We Do</span>
+          <h2 id="pillars-heading" class="about-h2">Three Pillars Driving Educational Excellence</h2>
+          <p class="about-subtitle">
+            Structured pathways combining educator empowerment, practical development, and institutional digital
+            transformation.
           </p>
         </div>
 
-        <!-- ══════════════════════════════════════════════════════════
-         MISSION & VISION CARDS (CENTRED, CATCHY & BEAUTIFUL)
-         ══════════════════════════════════════════════════════════ -->
-        <div class="mv-cards-grid">
-          <!-- Mission Card -->
-          <div class="mv-card mv-card-mission">
-            <div class="mv-badge-wrapper">
-              <span class="mv-tag-pill mv-tag-pill-mission">🎯 Action &amp; Execution</span>
+        <div class="about-pillars-grid">
+          <!-- Pillar 1 -->
+          <article class="about-pillar-card">
+            <div class="about-pillar-top">
+              <span class="about-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                  <path d="M6 12v5c3 3 9 3 12 0v-5" />
+                </svg>
+              </span>
+              <span class="about-pillar-tag">01 · Educators</span>
             </div>
-            <div class="mv-icon-box-lg mv-icon-box-mission" role="img" aria-label="Our Mission Icon">
-              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <circle cx="12" cy="12" r="9.5" stroke="#FFFFFF" stroke-width="1.8" stroke-dasharray="2 3" />
-                <circle cx="12" cy="12" r="6.2" stroke="#FFFFFF" stroke-width="2" />
-                <circle cx="12" cy="12" r="2.4" fill="#FFFFFF" />
-                <path d="M19 5L12 12" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" />
-                <path d="M14.5 5H19V9.5" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"
-                  stroke-linejoin="round" />
-                <path d="M5 19L7.8 16.2" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" />
-              </svg>
-            </div>
-            <h3 class="mv-card-title mv-title-mission">Our Mission</h3>
-            <p class="mv-card-text">
-              To deliver hands-on training, strategic consultancy, and learner-centered curriculum development that
-              blends local relevance with global insight, while inspiring curiosity, competence, creativity, and
-              character.
+            <h3 class="about-pillar-title">Educator Empowerment</h3>
+            <p class="about-pillar-desc">
+              Practical courses in AI literacy, Microsoft 365, and CBC digital teaching that save preparation time and
+              boost confidence.
             </p>
-            <ul class="mv-takeaways-list">
-              <li class="mv-takeaway-item">
-                <span class="check check-mission">✓</span>
-                <span>Hands-on teacher training and scheme planning</span>
+            <ul class="about-pillar-list">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>Self-paced &amp; guided tracks</span>
               </li>
-              <li class="mv-takeaway-item">
-                <span class="check check-mission">✓</span>
-                <span>Contextualised CBC pedagogy tailored for Kenyan classrooms</span>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>Ready-to-use classroom toolkits</span>
               </li>
-              <li class="mv-takeaway-item">
-                <span class="check check-mission">✓</span>
-                <span>Measurable competence, character, and institutional impact</span>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>Verifiable CPD certification</span>
               </li>
             </ul>
-          </div>
-
-          <!-- Vision Card -->
-          <div class="mv-card mv-card-vision">
-            <div class="mv-badge-wrapper">
-              <span class="mv-tag-pill mv-tag-pill-vision">✨ Future &amp; Aspiration</span>
-            </div>
-            <div class="mv-icon-box-lg mv-icon-box-vision" role="img" aria-label="Our Vision Icon">
-              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path
-                  d="M2 12C3.8 7.5 7.5 4.5 12 4.5C16.5 4.5 20.2 7.5 22 12C20.2 16.5 16.5 19.5 12 19.5C7.5 19.5 3.8 16.5 2 12Z"
-                  stroke="#FFFFFF" stroke-width="2.2" stroke-linejoin="round" />
-                <circle cx="12" cy="12" r="4.2" stroke="#FFFFFF" stroke-width="1.8" fill="rgba(255,255,255,0.22)" />
-                <polygon points="12,9.2 12.8,11.2 14.8,12 12.8,12.8 12,14.8 11.2,12.8 9.2,12 11.2,11.2"
-                  fill="#FFFFFF" />
-                <path d="M12 1.5V3" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" />
-                <path d="M12 21V22.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" />
-                <path d="M19.5 4.5L18.4 5.6" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" />
-                <path d="M5.6 18.4L4.5 19.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" />
+            <a href="courses.html" class="about-text-link">
+              <span>Explore Courses</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
               </svg>
+            </a>
+          </article>
+
+          <!-- Pillar 2 -->
+          <article class="about-pillar-card about-pillar-card--featured">
+            <div class="about-pillar-top">
+              <span class="about-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                </svg>
+              </span>
+              <span class="about-pillar-tag">02 · Workshops</span>
             </div>
-            <h3 class="mv-card-title mv-title-vision">Our Vision</h3>
-            <p class="mv-card-text">
-              To spark curiosity and nurture wisdom by empowering educators, learners, and institutions to transform
-              learning communities across Kenya and Africa.
+            <h3 class="about-pillar-title">Practical Professional Development</h3>
+            <p class="about-pillar-desc">
+              Hands-on on-site and virtual staff workshops customised to your school's departments, subject needs, and
+              calendar.
             </p>
-            <ul class="mv-takeaways-list">
-              <li class="mv-takeaway-item">
-                <span class="check check-vision">✓</span>
-                <span>Spark lifelong curiosity and nurture wisdom</span>
+            <ul class="about-pillar-list">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>Live applied workshop tasks</span>
               </li>
-              <li class="mv-takeaway-item">
-                <span class="check check-vision">✓</span>
-                <span>Empower educators and institutional leaders across Africa</span>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>Internal champion coaching</span>
               </li>
-              <li class="mv-takeaway-item">
-                <span class="check check-vision">✓</span>
-                <span>Transforming learning communities through inclusive access</span>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>Post-training follow-up guides</span>
               </li>
             </ul>
-          </div>
-        </div>
-
-        <!-- Core Values 8-Card Grid -->
-        <div class="cv-header-center">
-          <span class="mv-tag-pill"
-            style="background:#F5F3FF; color:#7C3AED; border:1px solid #DDD6FE; margin-bottom:12px; display:inline-block;">GUIDING
-            ETHOS</span>
-          <h3
-            style="font-family:var(--font-heading); font-size:20px; font-weight:600; line-height:1.30; color:#172033; margin:0 0 10px 0;">
-            Eight Core Principles That Define Our Culture
-          </h3>
-          <p style="font-size:15px; color:#586174; margin:0;">
-            These authentic values shape every workshop we facilitate, course we author, and school partnership we
-            undertake.
-          </p>
-        </div>
-
-        <div class="cv-grid">
-          <!-- 1 Curiosity -->
-          <div class="cv-card"
-            style="--val-color:#1652B8; --val-glow:rgba(79, 70, 229, 0.22); --val-bar-grad:linear-gradient(90deg, #1652B8, #818CF8);">
-            <span class="cv-index-watermark">01</span>
-            <div class="cv-icon-ring" style="background:linear-gradient(135deg, #123F91, #6366F1);">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2"
-                stroke-linecap="round" stroke-linejoin="round" aria-label="Curiosity" role="img">
-                <path
-                  d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" />
-                <path d="M9 18h6" />
-                <path d="M10 22h4" />
+            <a href="schools.html" class="about-text-link">
+              <span>View School Workshops</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
               </svg>
-            </div>
-            <h4 class="cv-card-title">Curiosity</h4>
-            <p class="cv-card-desc">Celebrating questions, discovery, and the joy of lifelong learning.</p>
-            <div class="cv-card-bar"></div>
-          </div>
-
-          <!-- 2 Creativity -->
-          <div class="cv-card"
-            style="--val-color:#1652B8; --val-glow:rgba(234, 88, 12, 0.22); --val-bar-grad:linear-gradient(90deg, #EA580C, #FB923C);">
-            <span class="cv-index-watermark">02</span>
-            <div class="cv-icon-ring" style="background:linear-gradient(135deg, #C2410C, #F97316);">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2"
-                stroke-linecap="round" stroke-linejoin="round" aria-label="Creativity" role="img">
-                <path
-                  d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3z" />
-              </svg>
-            </div>
-            <h4 class="cv-card-title">Creativity</h4>
-            <p class="cv-card-desc">Designing imaginative, practical, and engaging learning experiences.</p>
-            <div class="cv-card-bar"></div>
-          </div>
-
-          <!-- 3 Relevance -->
-          <div class="cv-card"
-            style="--val-color:#0D9488; --val-glow:rgba(13, 148, 136, 0.22); --val-bar-grad:linear-gradient(90deg, #0D9488, #2DD4BF);">
-            <span class="cv-index-watermark">03</span>
-            <div class="cv-icon-ring" style="background:linear-gradient(135deg, #0F766E, #14B8A6);">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2"
-                stroke-linecap="round" stroke-linejoin="round" aria-label="Relevance" role="img">
-                <circle cx="12" cy="12" r="10" />
-                <circle cx="12" cy="12" r="6" />
-                <circle cx="12" cy="12" r="2" />
-              </svg>
-            </div>
-            <h4 class="cv-card-title">Relevance</h4>
-            <p class="cv-card-desc">Rooting solutions in local cultures, materials, and community needs.</p>
-            <div class="cv-card-bar"></div>
-          </div>
-
-          <!-- 4 Collaboration -->
-          <div class="cv-card"
-            style="--val-color:#1652B8; --val-glow:rgba(22, 82, 184, 0.22); --val-bar-grad:linear-gradient(90deg, #1652B8, #60A5FA);">
-            <span class="cv-index-watermark">04</span>
-            <div class="cv-icon-ring" style="background:linear-gradient(135deg, #123F91, #246BCE);">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2"
-                stroke-linecap="round" stroke-linejoin="round" aria-label="Collaboration" role="img">
-                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
-                <circle cx="9" cy="7" r="4" />
-                <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
-                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
-              </svg>
-            </div>
-            <h4 class="cv-card-title">Collaboration</h4>
-            <p class="cv-card-desc">Co-creating meaningful outcomes alongside educators and leaders.</p>
-            <div class="cv-card-bar"></div>
-          </div>
-
-          <!-- 5 Clarity -->
-          <div class="cv-card"
-            style="--val-color:#7C3AED; --val-glow:rgba(124, 58, 237, 0.22); --val-bar-grad:linear-gradient(90deg, #7C3AED, #A78BFA);">
-            <span class="cv-index-watermark">05</span>
-            <div class="cv-icon-ring" style="background:linear-gradient(135deg, #6D28D9, #8B5CF6);">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2"
-                stroke-linecap="round" stroke-linejoin="round" aria-label="Clarity" role="img">
-                <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z" />
-                <circle cx="12" cy="12" r="3" />
-              </svg>
-            </div>
-            <h4 class="cv-card-title">Clarity</h4>
-            <p class="cv-card-desc">Simplifying complex concepts into clear, learner-friendly formats.</p>
-            <div class="cv-card-bar"></div>
-          </div>
-
-          <!-- 6 Renewal -->
-          <div class="cv-card"
-            style="--val-color:#059669; --val-glow:rgba(5, 150, 105, 0.22); --val-bar-grad:linear-gradient(90deg, #059669, #34D399);">
-            <span class="cv-index-watermark">06</span>
-            <div class="cv-icon-ring" style="background:linear-gradient(135deg, #047857, #10B981);">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2"
-                stroke-linecap="round" stroke-linejoin="round" aria-label="Renewal" role="img">
-                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
-                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
-              </svg>
-            </div>
-            <h4 class="cv-card-title">Renewal</h4>
-            <p class="cv-card-desc">Believing every learning milestone creates room for growth.</p>
-            <div class="cv-card-bar"></div>
-          </div>
-
-          <!-- 7 Integrity -->
-          <div class="cv-card"
-            style="--val-color:#E11D48; --val-glow:rgba(225, 29, 72, 0.22); --val-bar-grad:linear-gradient(90deg, #E11D48, #FB7185);">
-            <span class="cv-index-watermark">07</span>
-            <div class="cv-icon-ring" style="background:linear-gradient(135deg, #BE123C, #F43F5E);">
-              <img src="assets/icons/trust-partnership-dark-gold.png" alt="Integrity" width="34" height="34"
-                style="width:34px;height:34px;object-fit:contain;display:block;" loading="lazy">
-            </div>
-            <h4 class="cv-card-title">Integrity</h4>
-            <p class="cv-card-desc">Leading with honesty, humility, and professional commitment.</p>
-            <div class="cv-card-bar"></div>
-          </div>
-
-          <!-- 8 Excellence -->
-          <div class="cv-card"
-            style="--val-color:#B45309; --val-glow:rgba(180, 83, 9, 0.22); --val-bar-grad:linear-gradient(90deg, #B45309, #FBBF24);">
-            <span class="cv-index-watermark">08</span>
-            <div class="cv-icon-ring" style="background:linear-gradient(135deg, #92400E, #D97706);">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2"
-                stroke-linecap="round" stroke-linejoin="round" aria-label="Excellence" role="img">
-                <circle cx="12" cy="8" r="6" />
-                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
-              </svg>
-            </div>
-            <h4 class="cv-card-title">Excellence</h4>
-            <p class="cv-card-desc">Upholding high standards of educational quality across all services.</p>
-            <div class="cv-card-bar"></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ══════════════════════════════════════════════════════════
-     4. WHAT WE DO: 3 CORE SERVICE PILLARS
-     ══════════════════════════════════════════════════════════ -->
-    <section id="what-we-do" class="about-serve-section" aria-labelledby="what-we-do-heading">
-      <div class="about-container">
-        <div class="text-center" style="max-width:720px; margin:0 auto 44px auto;">
-          <span class="about-section-badge badge-blue">OUR CORE PILLARS</span>
-          <h2 id="what-we-do-heading" class="about-heading-lg" style="margin-bottom:0;">
-            What We Do
-          </h2>
-        </div>
-
-        <div class="serve-grid what-we-do-grid">
-          <!-- 01: Training -->
-          <article class="serve-card what-we-do-card"
-            style="--serve-accent:#1652B8; --serve-accent-dark:#123F91; --serve-accent-bright:#60A5FA; --serve-light:#F1F6FF; --serve-glow:rgba(22, 82, 184,0.22); --serve-border:rgba(22, 82, 184,0.20);">
-            <span class="serve-card-index" aria-hidden="true">01</span>
-            <div class="serve-icon-wrap" aria-hidden="true">
-              <svg width="42" height="42" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <defs>
-                  <linearGradient id="wwd-blue-base" x1="8" y1="8" x2="40" y2="42" gradientUnits="userSpaceOnUse">
-                    <stop offset="0%" stop-color="#60A5FA" />
-                    <stop offset="55%" stop-color="#1652B8" />
-                    <stop offset="100%" stop-color="#123F91" />
-                  </linearGradient>
-                  <linearGradient id="wwd-blue-screen" x1="12" y1="12" x2="36" y2="30" gradientUnits="userSpaceOnUse">
-                    <stop offset="0%" stop-color="#F1F6FF" />
-                    <stop offset="100%" stop-color="#C2DAFF" />
-                  </linearGradient>
-                  <linearGradient id="wwd-gold-spark" x1="31" y1="6" x2="41" y2="18" gradientUnits="userSpaceOnUse">
-                    <stop offset="0%" stop-color="#FEF08A" />
-                    <stop offset="100%" stop-color="#E5AE00" />
-                  </linearGradient>
-                </defs>
-                <ellipse cx="24" cy="42" rx="15" ry="3" fill="#1652B8" fill-opacity="0.18" />
-                <rect x="7" y="10" width="34" height="23" rx="4.5" fill="url(#wwd-blue-base)" />
-                <rect x="10.5" y="13.5" width="27" height="16" rx="2.5" fill="url(#wwd-blue-screen)" />
-                <path
-                  d="M5 35.5C5 34.4 5.9 33.5 7 33.5H41C42.1 33.5 43 34.4 43 35.5C43 37.2 41.6 38.5 40 38.5H8C6.4 38.5 5 37.2 5 35.5Z"
-                  fill="#123F91" />
-                <path d="M18 33.5H30L28.8 35.5H19.2L18 33.5Z" fill="#93C5FD" />
-                <path d="M24 16L15 20.2L24 24.4L33 20.2L24 16Z" fill="#123F91" />
-                <path d="M18.5 22.4V26.2C18.5 27.4 21 28.4 24 28.4C27 28.4 29.5 27.4 29.5 26.2V22.4L24 25L18.5 22.4Z"
-                  fill="#1652B8" />
-                <path d="M37 7L38.3 10.7L42 12L38.3 13.3L37 17L35.7 13.3L32 12L35.7 10.7L37 7Z"
-                  fill="url(#wwd-gold-spark)" />
-              </svg>
-            </div>
-            <h3 class="serve-card-title">Training</h3>
-            <p class="serve-card-caption"><strong>From Chalk to Click: Empowering Educators for the Digital Age</strong>
-            </p>
-            <div class="wwd-card-divider" aria-hidden="true"></div>
-            <p class="serve-card-desc">
-              We deliver transformative professional development programs that equip educators, trainers, and
-              institutional leaders with the skills needed to thrive in modern learning environments. Through practical,
-              hands-on workshops and personalized coaching, we help teaching professionals integrate technology,
-              innovative pedagogy, and learner-centered approaches into their practice. Whether in traditional
-              classrooms, blended settings, or virtual learning spaces, we empower educators to teach with confidence,
-              creativity, and lasting impact.
-            </p>
-            <a href="courses.html" class="serve-card-link">
-              <span>Explore Training</span> <span class="serve-link-arrow" aria-hidden="true">→</span>
             </a>
           </article>
 
-          <!-- 02: Consultancy -->
-          <article class="serve-card what-we-do-card"
-            style="--serve-accent:#7C3AED; --serve-accent-dark:#6D28D9; --serve-accent-bright:#A78BFA; --serve-light:#F5F3FF; --serve-glow:rgba(124,58,237,0.22); --serve-border:rgba(124,58,237,0.20);">
-            <span class="serve-card-index" aria-hidden="true">02</span>
-            <div class="serve-icon-wrap" aria-hidden="true">
-              <svg width="42" height="42" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <defs>
-                  <linearGradient id="wwd-violet-ring" x1="8" y1="6" x2="40" y2="40" gradientUnits="userSpaceOnUse">
-                    <stop offset="0%" stop-color="#A78BFA" />
-                    <stop offset="55%" stop-color="#7C3AED" />
-                    <stop offset="100%" stop-color="#6D28D9" />
-                  </linearGradient>
-                  <linearGradient id="wwd-violet-face" x1="12" y1="10" x2="36" y2="36" gradientUnits="userSpaceOnUse">
-                    <stop offset="0%" stop-color="#FFFFFF" />
-                    <stop offset="100%" stop-color="#EDE9FE" />
-                  </linearGradient>
-                  <linearGradient id="wwd-violet-needle" x1="20" y1="14" x2="32" y2="28" gradientUnits="userSpaceOnUse">
-                    <stop offset="0%" stop-color="#FDE047" />
-                    <stop offset="100%" stop-color="#E5AE00" />
-                  </linearGradient>
-                </defs>
-                <ellipse cx="24" cy="42.5" rx="13.5" ry="2.8" fill="#7C3AED" fill-opacity="0.18" />
-                <circle cx="24" cy="23" r="16.5" fill="url(#wwd-violet-ring)" />
-                <circle cx="24" cy="23" r="12.5" fill="url(#wwd-violet-face)" />
-                <circle cx="24" cy="13.2" r="1.3" fill="#8B5CF6" />
-                <circle cx="24" cy="32.8" r="1.3" fill="#8B5CF6" />
-                <circle cx="14.2" cy="23" r="1.3" fill="#8B5CF6" />
-                <circle cx="33.8" cy="23" r="1.3" fill="#8B5CF6" />
-                <path d="M31.2 15.8L26.5 25.5L21.5 20.5L31.2 15.8Z" fill="url(#wwd-violet-needle)" />
-                <path d="M16.8 30.2L21.5 20.5L26.5 25.5L16.8 30.2Z" fill="#6D28D9" />
-                <circle cx="24" cy="23" r="2.6" fill="#FFFFFF" stroke="#6D28D9" stroke-width="1.5" />
-              </svg>
-            </div>
-            <h3 class="serve-card-title">Consultancy</h3>
-            <p class="serve-card-caption"><strong>Guiding Institutions Toward Purposeful Innovation</strong></p>
-            <div class="wwd-card-divider" aria-hidden="true"></div>
-            <p class="serve-card-desc">
-              Our consultancy services support schools, education ministries, NGOs, and learning organizations in
-              designing sustainable solutions for growth and excellence. From strategic planning and digital
-              transformation to educational branding and leadership development, we partner with institutions to turn
-              vision into action. Combining technical expertise with a deep understanding of educational ecosystems, we
-              help organizations innovate with purpose and achieve meaningful outcomes.
-            </p>
-            <a href="consultancy.html" class="serve-card-link">
-              <span>Explore Consultancy</span> <span class="serve-link-arrow" aria-hidden="true">→</span>
-            </a>
-          </article>
-
-          <!-- 03: Curriculum Development -->
-          <article class="serve-card what-we-do-card"
-            style="--serve-accent:#059669; --serve-accent-dark:#047857; --serve-accent-bright:#34D399; --serve-light:#ECFDF5; --serve-glow:rgba(5,150,105,0.22); --serve-border:rgba(5,150,105,0.20);">
-            <span class="serve-card-index" aria-hidden="true">03</span>
-            <div class="serve-icon-wrap" aria-hidden="true">
-              <svg width="42" height="42" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <defs>
-                  <linearGradient id="wwd-green-cover" x1="6" y1="14" x2="42" y2="39" gradientUnits="userSpaceOnUse">
-                    <stop offset="0%" stop-color="#34D399" />
-                    <stop offset="55%" stop-color="#059669" />
-                    <stop offset="100%" stop-color="#047857" />
-                  </linearGradient>
-                  <linearGradient id="wwd-green-pages" x1="10" y1="12" x2="38" y2="33" gradientUnits="userSpaceOnUse">
-                    <stop offset="0%" stop-color="#FFFFFF" />
-                    <stop offset="100%" stop-color="#D1FAE5" />
-                  </linearGradient>
-                  <linearGradient id="wwd-green-leaf" x1="22" y1="6" x2="32" y2="18" gradientUnits="userSpaceOnUse">
-                    <stop offset="0%" stop-color="#FDE047" />
-                    <stop offset="100%" stop-color="#E5AE00" />
-                  </linearGradient>
-                </defs>
-                <ellipse cx="24" cy="42" rx="15" ry="2.8" fill="#059669" fill-opacity="0.18" />
-                <path
-                  d="M7 16.5C7 14.8 8.4 13.5 10.1 13.7C15.1 14.2 20.1 15.6 24 18.2C27.9 15.6 32.9 14.2 37.9 13.7C39.6 13.5 41 14.8 41 16.5V35.2C41 36.7 39.8 38 38.3 38.1C33.3 38.5 28.1 39.7 24 41.8C19.9 39.7 14.7 38.5 9.7 38.1C8.2 38 7 36.7 7 35.2V16.5Z"
-                  fill="url(#wwd-green-cover)" />
-                <path d="M10.5 16.8C14.9 17.2 19.6 18.5 23.2 20.8V36.4C19.5 34.7 14.9 33.7 10.5 33.4V16.8Z"
-                  fill="url(#wwd-green-pages)" />
-                <path d="M37.5 16.8C33.1 17.2 28.4 18.5 24.8 20.8V36.4C28.5 34.7 33.1 33.7 37.5 33.4V16.8Z"
-                  fill="url(#wwd-green-pages)" />
-                <path d="M13.5 21.8H20.2M13.5 25.8H20.2M13.5 29.8H18.5" stroke="#10B981" stroke-width="1.8"
-                  stroke-linecap="round" />
-                <path d="M27.8 21.8H34.5M27.8 25.8H34.5M27.8 29.8H32.5" stroke="#10B981" stroke-width="1.8"
-                  stroke-linecap="round" />
-                <path d="M24 6.5L25.4 10.3L29.2 11.7L25.4 13.1L24 16.9L22.6 13.1L18.8 11.7L22.6 10.3L24 6.5Z"
-                  fill="url(#wwd-green-leaf)" />
-              </svg>
-            </div>
-            <h3 class="serve-card-title">Curriculum Development</h3>
-            <p class="serve-card-caption"><strong>Crafting Curricula That Inspire Learning and Growth</strong></p>
-            <div class="wwd-card-divider" aria-hidden="true"></div>
-            <p class="serve-card-desc">
-              We design engaging, learner-centered curricula that connect knowledge with real-world application. Our
-              curriculum development approach integrates academic rigor, creativity, local relevance, and values-based
-              learning to create meaningful educational experiences. Whether developing school programs, community
-              learning modules, vocational training content, or national curriculum resources, we create frameworks that
-              spark curiosity, strengthen understanding, and prepare learners for lifelong success.
-            </p>
-            <a href="consultancy-request.html?area=curriculum" class="serve-card-link">
-              <span>Request Consultancy</span> <span class="serve-link-arrow" aria-hidden="true">→</span>
-            </a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ══════════════════════════════════════════════════════════
-     5. SERVICES & AREAS OF IMPACT (ID: #services)
-     ══════════════════════════════════════════════════════════ -->
-    <section class="about-challenges-section" aria-labelledby="challenges-heading">
-      <div class="about-container">
-        <div class="about-sec-head">
-          <span class="about-section-badge badge-blue">CHALLENGES WE HELP SOLVE</span>
-          <h2 id="challenges-heading" class="about-heading-lg">From classroom realities to institutional change</h2>
-          <p>We tackle foundational challenges facing Kenyan classrooms and institutions.</p>
-        </div>
-        <div class="challenge-grid">
-          <article class="challenge-card">
-            <span class="challenge-icon challenge-icon-medallion" aria-hidden="true"><img
-                src="assets/icons/icon-cbc-duotone.svg" alt="" width="36" height="36" loading="lazy"></span>
-            <h3>Rote instruction</h3>
-            <p>Practical, competency-based methods and toolkits that help educators move beyond memorisation.</p>
-          </article>
-          <article class="challenge-card">
-            <span class="challenge-icon challenge-icon-medallion" aria-hidden="true"><img
-                src="assets/icons/icon-digital-duotone.svg" alt="" width="36" height="36" loading="lazy"></span>
-            <h3>Low classroom digital integration</h3>
-            <p>Digital skills training and smart classroom advisory for teachers and school leaders.</p>
-          </article>
-          <article class="challenge-card">
-            <span class="challenge-icon challenge-icon-medallion" aria-hidden="true"><img
-                src="assets/icons/icon-solutions-duotone.svg" alt="" width="36" height="36" loading="lazy"></span>
-            <h3>Resource limitations</h3>
-            <p>Ready-to-use teaching resources and phased roadmaps that help institutions plan with the resources they
-              have.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="services" class="about-services-section" aria-labelledby="services-heading">
-      <div class="about-container">
-        <div class="text-center" style="max-width:740px; margin:0 auto 48px auto;">
-          <span class="about-section-badge badge-blue">OUR CORE EXPERTISE</span>
-          <h2 id="services-heading" class="about-heading-lg" style="margin-bottom:12px;">
-            Services &amp; Areas of Impact
-          </h2>
-          <p style="font-size:16px; color:#586174; line-height:1.65; margin:0 auto;">
-            Six practical, high-value service pillars engineered to elevate instructional quality and accelerate
-            institutional performance.
-          </p>
-        </div>
-
-        <div class="services-impact-grid">
-          <!-- Service 1: Professional Development -->
-          <article class="service-impact-card svc-blue">
-            <div class="service-impact-top">
-              <div class="service-impact-icon" aria-hidden="true">
-                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
-                  <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
-                </svg>
-              </div>
-              <h3 class="service-impact-title">Professional Development for Educators</h3>
-            </div>
-            <p class="service-impact-desc">
-              Contextualised training modules covering Competency-Based Curriculum (CBC) pedagogy, differentiated
-              instruction, active learning, and formative assessment.
-            </p>
-            <div class="service-impact-value">
-              <strong>Practical Client Value</strong>
-              Equips teachers with actionable classroom methods that support student engagement and concept mastery.
-            </div>
-            <div class="service-impact-footer">
-              <a href="cpd-registration.html" class="service-impact-link">
-                <span>Explore Teacher CPD</span>
-                <span class="svc-arrow" aria-hidden="true">&rarr;</span>
-              </a>
-            </div>
-          </article>
-
-          <!-- Service 2: Education Consultancy -->
-          <article class="service-impact-card svc-violet">
-            <div class="service-impact-top">
-              <div class="service-impact-icon" aria-hidden="true">
-                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <circle cx="12" cy="12" r="10" />
-                  <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76" />
-                </svg>
-              </div>
-              <h3 class="service-impact-title">Education Consultancy</h3>
-            </div>
-            <p class="service-impact-desc">
-              Comprehensive strategic advisory for institutions, digital maturity diagnostics, ICT policy development,
-              and academic quality assurance frameworks.
-            </p>
-            <div class="service-impact-value">
-              <strong>Practical Client Value</strong>
-              Helps school boards plan EdTech investment with a clear, phased transformation roadmap and defined
-              milestones.
-            </div>
-            <div class="service-impact-footer">
-              <a href="consultancy.html" class="service-impact-link">
-                <span>Consultancy Services</span>
-                <span class="svc-arrow" aria-hidden="true">&rarr;</span>
-              </a>
-            </div>
-          </article>
-
-          <!-- Service 3: Institutional Capacity Building -->
-          <article class="service-impact-card svc-amber">
-            <div class="service-impact-top">
-              <div class="service-impact-icon" aria-hidden="true">
-                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M3 21h18" />
-                  <path d="M5 21V7l7-4 7 4v14" />
-                  <path d="M9 21v-4a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v4" />
-                  <path d="M9 10h.01" />
-                  <path d="M15 10h.01" />
-                </svg>
-              </div>
-              <h3 class="service-impact-title">Institutional Capacity Building</h3>
-            </div>
-            <p class="service-impact-desc">
-              Whole-school staff training, executive coaching for headteachers, leadership seminars, and administrative
-              workflow modernization.
-            </p>
-            <div class="service-impact-value">
-              <strong>Practical Client Value</strong>
-              Builds a collaborative, forward-thinking staff culture where instructional leadership drives sustained
-              academic progress.
-            </div>
-            <div class="service-impact-footer">
-              <a href="schools.html" class="service-impact-link">
-                <span>School Capacity Solutions</span>
-                <span class="svc-arrow" aria-hidden="true">&rarr;</span>
-              </a>
-            </div>
-          </article>
-
-          <!-- Service 4: Curriculum & Instructional Support -->
-          <article class="service-impact-card svc-emerald">
-            <div class="service-impact-top">
-              <div class="service-impact-icon" aria-hidden="true">
-                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" />
-                  <rect x="8" y="2" width="8" height="4" rx="1" ry="1" />
-                  <path d="m9 14 2 2 4-4" />
-                </svg>
-              </div>
-              <h3 class="service-impact-title">Curriculum &amp; Instructional Support</h3>
-            </div>
-            <p class="service-impact-desc">
-              Scheme-of-work development, classroom lesson rubrics, strand alignment toolkits, assistive learning
-              adaptations, and custom curriculum design.
-            </p>
-            <div class="service-impact-value">
-              <strong>Practical Client Value</strong>
-              Reduces planning time with structured schemes of work and rubrics designed around CBC learning areas.
-            </div>
-            <div class="service-impact-footer">
-              <a href="resources.html" class="service-impact-link">
-                <span>Teaching Toolkits &amp; Guides</span>
-                <span class="svc-arrow" aria-hidden="true">&rarr;</span>
-              </a>
-            </div>
-          </article>
-
-          <!-- Service 5: Digital Skills & Technology Training -->
-          <article class="service-impact-card svc-sky">
-            <div class="service-impact-top">
-              <div class="service-impact-icon" aria-hidden="true">
-                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2" />
+          <!-- Pillar 3 -->
+          <article class="about-pillar-card">
+            <div class="about-pillar-top">
+              <span class="about-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="2" />
                   <line x1="8" y1="21" x2="16" y2="21" />
                   <line x1="12" y1="17" x2="12" y2="21" />
                 </svg>
-              </div>
-              <h3 class="service-impact-title">Digital Skills &amp; Technology Training</h3>
+              </span>
+              <span class="about-pillar-tag">03 · Schools</span>
             </div>
-            <p class="service-impact-desc">
-              Hands-on smart interactive display integration, learning management systems (LMS) deployment, cloud
-              classroom tools, and virtual lab instruction.
+            <h3 class="about-pillar-title">Digital Transformation for Schools</h3>
+            <p class="about-pillar-desc">
+              Institutional consultancy guiding ICT roadmaps, smart classroom adoption, CBC assessment workflows, and
+              inclusive EdTech.
             </p>
-            <div class="service-impact-value">
-              <strong>Practical Client Value</strong>
-              Supports the shift from passive computer rooms to active, blended digital learning hubs where teachers and
-              students thrive.
-            </div>
-            <div class="service-impact-footer">
-              <a href="consultancy.html" class="service-impact-link">
-                <span>Smart Classroom Advisory</span>
-                <span class="svc-arrow" aria-hidden="true">&rarr;</span>
-              </a>
-            </div>
-          </article>
-
-          <!-- Service 6: Learner Development Programmes -->
-          <article class="service-impact-card svc-rose">
-            <div class="service-impact-top">
-              <div class="service-impact-icon" aria-hidden="true">
-                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <polygon
-                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            <ul class="about-pillar-list">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
                 </svg>
-              </div>
-              <h3 class="service-impact-title">Learner Development Programmes</h3>
-            </div>
-            <p class="service-impact-desc">
-              Inclusive student STEM bootcamps, coding fundamentals, digital citizenship, and accessible self-paced
-              courses designed for diverse ability levels.
-            </p>
-            <div class="service-impact-value">
-              <strong>Practical Client Value</strong>
-              Builds foundational critical-thinking and problem-solving skills, preparing Kenyan learners for a digital
-              world.
-            </div>
-            <div class="service-impact-footer">
-              <a href="courses.html" class="service-impact-link">
-                <span>Explore Student Courses</span>
-                <span class="svc-arrow" aria-hidden="true">&rarr;</span>
-              </a>
-            </div>
+                <span>Whole-school ICT strategy</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>CBC digital assessment systems</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>Jumuishi inclusive learning setups</span>
+              </li>
+            </ul>
+            <a href="consultancy.html" class="about-text-link">
+              <span>Explore Consultancy</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ══════════════════════════════════════════════════════════
-     6. WHY CHOOSE US: CONCISE, VERIFIED VALUE PROPOSITIONS
-     ══════════════════════════════════════════════════════════ -->
-    <section class="about-why-section" aria-labelledby="why-heading">
+    <!-- 4. CHALLENGES WE SOLVE -->
+    <section id="challenges" class="about-section" aria-labelledby="challenges-heading">
       <div class="about-container">
-        <div class="text-center" style="max-width:720px; margin:0 auto 48px auto;">
-          <span class="about-section-badge badge-emerald">WHY CHOOSE US</span>
-          <h2 id="why-heading" class="about-heading-lg" style="margin-bottom:12px;">
-            Practical Strengths Engineered for African Realities
-          </h2>
-          <p style="font-size:16px; color:#586174; line-height:1.65; margin:0 auto;">
-            Why educators, institutional heads, and educational partners choose to collaborate with Instructify Kenya.
+        <div class="about-section-head">
+          <span class="about-eyebrow">Challenges We Solve</span>
+          <h2 id="challenges-heading" class="about-h2">Turning Everyday School Bottlenecks into Practical Wins</h2>
+          <p class="about-subtitle">
+            We replace theory-heavy seminars and disconnected tools with workflows educators apply the very next day.
           </p>
         </div>
 
-        <div class="why-grid">
-          <!-- 1: Practical & Relevant -->
-          <article class="why-card why-emerald">
-            <span class="why-card-num" aria-hidden="true">01</span>
-            <div class="why-icon-wrap" aria-hidden="true">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
-                stroke-linecap="round" stroke-linejoin="round">
-                <polyline points="20 6 9 17 4 12" />
-              </svg>
+        <div class="about-challenges-grid">
+          <article class="about-challenge-card">
+            <div class="about-challenge-head">
+              <span class="about-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                  <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+                </svg>
+              </span>
+              <h3 class="about-challenge-title">Theory-Heavy Training</h3>
             </div>
-            <h3 class="why-card-title">Practical &amp; Relevant Learning</h3>
-            <p class="why-card-desc">
-              We replace theoretical lectures with immediate classroom toolkits, schemes-of-work matrices, and tested
-              lesson schemes teachers apply the very next day.
+            <p class="about-challenge-gap">
+              One-off lectures leave teachers with slide decks instead of repeatable digital teaching skills.
             </p>
-            <div class="why-card-footer">
-              <span class="why-card-pill"><span class="why-pill-dot" aria-hidden="true"></span>Immediate Classroom
-                Toolkits</span>
-            </div>
-          </article>
-
-          <!-- 2: Context-Responsive -->
-          <article class="why-card why-blue">
-            <span class="why-card-num" aria-hidden="true">02</span>
-            <div class="why-icon-wrap" aria-hidden="true">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
-                stroke-linecap="round" stroke-linejoin="round">
+            <div class="about-challenge-outcome">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
                 <circle cx="12" cy="12" r="10" />
-                <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
-                <path d="M2 12h20" />
+                <path d="m9 12 2 2 4-4" />
               </svg>
-            </div>
-            <h3 class="why-card-title">Context-Responsive Programmes</h3>
-            <p class="why-card-desc">
-              Every framework respects Kenyan and African educational realities, CBC curriculum guidelines, and
-              low-bandwidth connectivity environments.
-            </p>
-            <div class="why-card-footer">
-              <span class="why-card-pill"><span class="why-pill-dot" aria-hidden="true"></span>CBC &amp; Low-Bandwidth
-                Ready</span>
+              <p>Teachers build live lessons, interactive media, and rubrics during every session.</p>
             </div>
           </article>
 
-          <!-- 3: Flexible Delivery -->
-          <article class="why-card why-violet">
-            <span class="why-card-num" aria-hidden="true">03</span>
-            <div class="why-icon-wrap" aria-hidden="true">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
-                stroke-linecap="round" stroke-linejoin="round">
-                <rect width="18" height="18" x="3" y="3" rx="2" />
-                <path d="m9 8 6 4-6 4Z" />
-              </svg>
+          <article class="about-challenge-card">
+            <div class="about-challenge-head">
+              <span class="about-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <rect x="8" y="2" width="8" height="4" rx="1" />
+                  <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" />
+                  <path d="m9 14 2 2 4-4" />
+                </svg>
+              </span>
+              <h3 class="about-challenge-title">CBC Assessment Workload</h3>
             </div>
-            <h3 class="why-card-title">Flexible Delivery Options</h3>
-            <p class="why-card-desc">
-              Blended delivery models tailored to your schedule: self-paced online modules, interactive in-person
-              workshops, or intensive on-site school coaching.
+            <p class="about-challenge-gap">
+              Drafting competency rubrics, schemes of work, and learner portfolios consumes hours weekly.
             </p>
-            <div class="why-card-footer">
-              <span class="why-card-pill"><span class="why-pill-dot" aria-hidden="true"></span>Online &middot; In-Person
-                &middot; On-Site</span>
+            <div class="about-challenge-outcome">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <path d="m9 12 2 2 4-4" />
+              </svg>
+              <p>AI prompt workflows and Microsoft 365 templates cut lesson and assessment prep time.</p>
             </div>
           </article>
 
-          <!-- 4: Professional Expertise -->
-          <article class="why-card why-amber">
-            <span class="why-card-num" aria-hidden="true">04</span>
-            <div class="why-icon-wrap" aria-hidden="true">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
-                stroke-linecap="round" stroke-linejoin="round">
-                <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
-                <path d="M6 12v5c3 3 9 3 12 0v-5" />
-              </svg>
+          <article class="about-challenge-card">
+            <div class="about-challenge-head">
+              <span class="about-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M5 12.55a11 11 0 0 1 14.08 0" />
+                  <path d="M1.42 9a16 16 0 0 1 21.16 0" />
+                  <path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+                  <line x1="12" y1="20" x2="12.01" y2="20" />
+                </svg>
+              </span>
+              <h3 class="about-challenge-title">Mixed Devices &amp; Connectivity</h3>
             </div>
-            <h3 class="why-card-title">Professional Expertise</h3>
-            <p class="why-card-desc">
-              Led by educational technologists and curriculum designers focused on teacher capacity building.
+            <p class="about-challenge-gap">
+              Generic EdTech programmes break down when schools face uneven hardware or low bandwidth.
             </p>
-            <div class="why-card-footer">
-              <span class="why-card-pill"><span class="why-pill-dot" aria-hidden="true"></span>Curriculum &amp; EdTech
-                Specialists</span>
+            <div class="about-challenge-outcome">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <path d="m9 12 2 2 4-4" />
+              </svg>
+              <p>Practical low-bandwidth, offline-ready, and mixed-device workflows built for Kenyan schools.</p>
             </div>
           </article>
 
-          <!-- 5: Inclusive Learning -->
-          <article class="why-card why-teal">
-            <span class="why-card-num" aria-hidden="true">05</span>
-            <div class="why-icon-wrap" aria-hidden="true">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
-                stroke-linecap="round" stroke-linejoin="round">
-                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
-                <circle cx="9" cy="7" r="4" />
-                <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
-                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+          <article class="about-challenge-card">
+            <div class="about-challenge-head">
+              <span class="about-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M3 3v18h18" />
+                  <path d="m19 9-5 5-4-4-3 3" />
+                </svg>
+              </span>
+              <h3 class="about-challenge-title">Underused School Technology</h3>
+            </div>
+            <p class="about-challenge-gap">
+              Devices and digital platforms sit idle without staff buy-in, champions, or leadership plans.
+            </p>
+            <div class="about-challenge-outcome">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <path d="m9 12 2 2 4-4" />
               </svg>
-            </div>
-            <h3 class="why-card-title">Inclusive Learning Opportunities</h3>
-            <p class="why-card-desc">
-              Engineered with accessibility at the core (targeting WCAG 2.2 AA), ensuring learners of diverse cognitive
-              and physical abilities participate fully.
-            </p>
-            <div class="why-card-footer">
-              <span class="why-card-pill"><span class="why-pill-dot" aria-hidden="true"></span>WCAG 2.2 AA
-                Accessible</span>
-            </div>
-          </article>
-
-          <!-- 6: Support for Educators & Institutions -->
-          <article class="why-card why-rose">
-            <span class="why-card-num" aria-hidden="true">06</span>
-            <div class="why-icon-wrap" aria-hidden="true"
-              style="background:#FFF1F2;border:1.5px solid rgba(225,29,72,0.20);">
-              <img src="assets/icons/trust-partnership-rose.png" alt="" width="34" height="34"
-                style="width:34px;height:34px;object-fit:contain;display:block;" loading="lazy">
-            </div>
-            <h3 class="why-card-title">End-to-End Institutional Support</h3>
-            <p class="why-card-desc">
-              We remain your partners long after the workshop ends, providing continuous advisory, cohort tracking, and
-              implementation follow-through.
-            </p>
-            <div class="why-card-footer">
-              <span class="why-card-pill"><span class="why-pill-dot" aria-hidden="true"></span>Ongoing Post-Workshop
-                Support</span>
+              <p>Structured ICT roadmaps and internal champions drive consistent term-by-term adoption.</p>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ══════════════════════════════════════════════════════════
-     7. TRUST, CREDIBILITY & VERIFIED LEADERSHIP
-     ══════════════════════════════════════════════════════════ -->
-    <section class="about-trust-section" aria-labelledby="leadership-title">
+    <!-- 5. IMPACT STATEMENT -->
+    <section id="impact" class="about-impact-section" aria-labelledby="impact-heading">
       <div class="about-container">
-        <div class="text-center" style="max-width:720px; margin:0 auto 44px auto;">
-          <span class="about-section-badge badge-blue">LEADERSHIP &amp; EXPERTISE</span>
-          <h2 id="leadership-title" class="about-heading-lg" style="margin-bottom:12px;">
-            Leadership &amp; Academic Direction
-          </h2>
-          <p style="font-size:16px; color:#586174; line-height:1.65; margin:0 auto;">
-            Guided by educational designers and technology specialists dedicated to evidence-based learning.
+        <div class="about-impact-panel">
+          <div>
+            <span class="about-impact-pill">Institutional Impact</span>
+            <h2 id="impact-heading" class="about-impact-quote">
+              When educators gain practical digital mastery, entire schools move forward.
+            </h2>
+            <p class="about-impact-sub">
+              We measure impact by teaching hours saved, confident classroom integration, and Kenyan learners equipped
+              for a digital world.
+            </p>
+          </div>
+
+          <div class="about-impact-stats" aria-label="Key impact metrics">
+            <div class="about-impact-stat">
+              <span class="about-impact-num">47</span>
+              <span class="about-impact-label">Kenyan counties supported</span>
+            </div>
+            <div class="about-impact-stat">
+              <span class="about-impact-num">10+</span>
+              <span class="about-impact-label">Applied CPD &amp; AI tracks</span>
+            </div>
+            <div class="about-impact-stat">
+              <span class="about-impact-num">100%</span>
+              <span class="about-impact-label">Hands-on workshop outputs</span>
+            </div>
+            <div class="about-impact-stat">
+              <span class="about-impact-num">24 Hrs</span>
+              <span class="about-impact-label">School proposal turnaround</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CORE VALUES -->
+    <section id="core-values" class="about-section about-section--tinted" aria-labelledby="values-heading">
+      <div class="about-container">
+        <div class="about-section-head about-section-head--center">
+          <span class="about-eyebrow">Core Values</span>
+          <h2 id="values-heading" class="about-h2">Principles Behind Every Programme</h2>
+        </div>
+
+        <div class="about-values-grid">
+          <article class="about-value-card">
+            <span class="about-icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+              </svg>
+            </span>
+            <h3 class="about-value-title">Practicality First</h3>
+            <p class="about-value-desc">Every module builds real classroom outputs teachers apply immediately.</p>
+          </article>
+
+          <article class="about-value-card">
+            <span class="about-icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10" />
+                <line x1="2" y1="12" x2="22" y2="12" />
+                <path
+                  d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+              </svg>
+            </span>
+            <h3 class="about-value-title">Kenyan Relevance</h3>
+            <p class="about-value-desc">Aligned with CBC/CBE competencies, local realities, and school calendars.</p>
+          </article>
+
+          <article class="about-value-card">
+            <span class="about-icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                <path d="m9 12 2 2 4-4" />
+              </svg>
+            </span>
+            <h3 class="about-value-title">Inclusive Access</h3>
+            <p class="about-value-desc">Designing accessible learning tools so every educator and learner thrives.</p>
+          </article>
+
+          <article class="about-value-card">
+            <span class="about-icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path
+                  d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" />
+                <path d="m9 12 2 2 4-4" />
+              </svg>
+            </span>
+            <h3 class="about-value-title">Measurable Growth</h3>
+            <p class="about-value-desc">Committed to verifiable credentials, sustained adoption, and clear outcomes.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CALL TO ACTION -->
+    <section id="about-cta" class="about-cta-section" aria-labelledby="about-cta-heading">
+      <div class="about-container">
+        <div class="about-cta-panel">
+          <h2 id="about-cta-heading" class="about-cta-title">Ready to Empower Your Educators?</h2>
+          <p class="about-cta-desc">
+            Request a customised school training proposal or enrol directly in our practical AI, Microsoft 365, and CBC
+            programmes.
+          </p>
+          <div class="about-cta-group">
+            <a href="index.html#training-request" class="about-btn about-btn--primary">
+              <span>Book School Training</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="courses.html" class="about-btn about-btn--inverse-outline">
+              <span>Explore Courses</span>
+            </a>
+          </div>
+          <p class="about-cta-note">
+            Prefer a direct conversation? <a href="contact.html">Contact our team</a> or call <a
+              href="tel:+254143024416">+254 143 024 416</a>.
           </p>
         </div>
-
-        <!-- Unified Executive Leadership & Founder Showcase Card -->
-        <div class="founder-showcase-card leadership-card founder-welcome-box">
-          <!-- Left Column: Portrait & Verified Identity -->
-          <div class="founder-portrait-col leadership-img-col">
-            <div class="founder-portrait-frame">
-              <img src="assets/images/founder_alex.jpg" alt="Alex, Founder and Lead Educational Designer"
-                class="founder-portrait-photo" width="300" height="340" loading="lazy">
-              <div class="founder-portrait-badge leadership-img-badge">
-                <svg width="15" height="15" viewBox="0 0 20 20" fill="#10B981" aria-hidden="true">
-                  <path fill-rule="evenodd"
-                    d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
-                    clip-rule="evenodd" />
-                </svg>
-                <span>Founder &amp; Academic Director</span>
-              </div>
-            </div>
-
-            <div class="founder-portrait-meta">
-              <h3 class="founder-portrait-name leadership-name">Alex</h3>
-              <div class="founder-portrait-role leadership-role-tag">FOUNDER &amp; LEAD EDUCATIONAL DESIGNER</div>
-
-              <div class="founder-degree-list leadership-credentials">
-                <div class="founder-degree-item">
-                  <span class="founder-deg-icon">🎓</span>
-                  <span><strong>M.Ed</strong> (Curriculum Studies &amp; EdTech, UoN)</span>
-                </div>
-                <div class="founder-degree-item">
-                  <span class="founder-deg-icon">🔬</span>
-                  <span><strong>B.Ed</strong> (Science, Upper Honours)</span>
-                </div>
-              </div>
-
-              <div class="founder-tenure-tag">
-                <span>🛡️ 12+ Years Transforming African Education</span>
-              </div>
-
-              <a href="https://www.linkedin.com/company/instructifykenya" target="_blank" rel="noopener noreferrer"
-                class="founder-linkedin-link">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path
-                    d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
-                </svg>
-                <span>View Professional Profile →</span>
-              </a>
-            </div>
-          </div>
-
-          <!-- Right Column: Executive Vision & Narrative -->
-          <div class="founder-letter-col leadership-content-col">
-            <div class="founder-letter-header">
-              <div class="founder-pill-vision">
-                <span class="sparkle-gold">✦</span>
-                <span>FOUNDER’S MESSAGE &amp; PURPOSE</span>
-              </div>
-              <span class="founder-pill-location">📍 Nairobi, Kenya</span>
-            </div>
-
-            <blockquote class="founder-headline-quote">
-              “We Don’t Just Deliver Content. We Transform. We Awaken. We Ignite Purpose.”
-            </blockquote>
-
-            <div class="founder-narrative-paragraphs leadership-bio">
-              <p>
-                Instructify Kenya was established to bridge the critical gap between educational theory and real-world
-                impact across African classrooms. We empower educators, schools, and institutional leaders with
-                practical, competency-based tools, inclusive learning architectures, and strategic technology support.
-              </p>
-              <p>
-                When educators are equipped with relevant pedagogy and digital mastery, entire communities thrive.
-                Whether you are building 21st-century teaching skills, authoring courses, or guiding an institution
-                through digital transformation, you are warmly welcome to an ecosystem built for meaningful, enduring
-                growth.
-              </p>
-            </div>
-
-            <div class="founder-badges-row">
-              <div class="founder-check-chip">
-                <span class="check-dot">✓</span>
-                <span>Practical Teacher CPD</span>
-              </div>
-              <div class="founder-check-chip">
-                <span class="check-dot">✓</span>
-                <span>Informed by CBC &amp; TSC frameworks</span>
-              </div>
-              <div class="founder-check-chip">
-                <span class="check-dot">✓</span>
-                <span>Universal Inclusive Design</span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Verifiable facts about Instructify Kenya -->
-        <div class="milestones-grid">
-          <div class="milestone-item">
-            <div class="milestone-val" style="color:var(--royal-blue, #1652B8);">Nairobi</div>
-            <div class="milestone-label">Kenya-Based</div>
-            <p class="milestone-desc">Locally rooted team serving educators and institutions in Kenya.</p>
-          </div>
-
-          <div class="milestone-item">
-            <div class="milestone-val" style="color:#047857;">CBC &amp; TSC</div>
-            <div class="milestone-label">Framework-Informed</div>
-            <p class="milestone-desc">Programmes are designed with reference to CBC and TSC CPD frameworks.</p>
-          </div>
-
-          <div class="milestone-item">
-            <div class="milestone-val" style="color:var(--accessible-purple, #6542A6);">WCAG 2.2 AA</div>
-            <div class="milestone-label">Accessibility Target</div>
-            <p class="milestone-desc">Inclusive design principles guide how our learning platform is built.</p>
-          </div>
-
-          <div class="milestone-item">
-            <div class="milestone-val" style="color:#B45309;">Online</div>
-            <div class="milestone-label">Certificate Verification</div>
-            <p class="milestone-desc">Certificates can be checked on our <a href="verify.html">verification page</a>.
-            </p>
-          </div>
-        </div>
-
-        <p class="about-disclaimer">Programmes are designed with reference to CBC and TSC CPD frameworks. This does not
-          imply official approval, accreditation or endorsement by KICD, TSC or any government body.</p>
-      </div>
-    </section>
-
-    <!-- ══════════════════════════════════════════════════════════
-     8. CALL TO ACTION BANNER: HIGH-CONVERSION NEXT STEPS
-     ══════════════════════════════════════════════════════════ -->
-    <section class="about-steps-section" aria-labelledby="steps-heading">
-      <div class="about-container">
-        <div class="about-sec-head">
-          <span class="about-section-badge badge-blue">GET STARTED</span>
-          <h2 id="steps-heading" class="about-heading-lg">How to enquire, register or request a consultation</h2>
-        </div>
-        <div class="steps-grid">
-          <a class="step-card" href="contact.html"><span class="step-num">1</span>
-            <h3>Enquire</h3>
-            <p>Tell us about your needs and we will respond.</p>
-          </a>
-          <a class="step-card" href="cpd-registration.html"><span class="step-num">2</span>
-            <h3>Register</h3>
-            <p>Join Teacher CPD or explore our courses.</p>
-          </a>
-          <a class="step-card" href="consultancy-request.html"><span class="step-num">3</span>
-            <h3>Request a consultation</h3>
-            <p>Book institutional advisory and planning support.</p>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <section class="about-cta-band" aria-labelledby="about-cta-title">
-      <div class="about-container about-cta-inner">
-        <h2 id="about-cta-title">Ready to transform learning in your organisation?</h2>
-        <p>
-          Whether you are an educator upgrading teaching skills, an administrator planning institutional transformation,
-          or an organisation seeking curriculum advisory, Instructify Kenya is your committed partner.
-        </p>
-        <div class="about-cta-actions">
-          <a href="contact.html" class="about-cta-btn about-cta-btn--primary">Partner With Us</a>
-          <a href="consultancy-request.html" class="about-cta-btn about-cta-btn--ghost">Consultancy Request Form</a>
-          <a href="courses.html" class="about-cta-btn about-cta-btn--ghost">Explore Our Programmes</a>
-        </div>
-        <a class="about-cta-wa"
-          href="https://wa.me/254143024416?text=Hello%20Instructify%20Kenya,%20I%20would%20like%20to%20connect."
-          target="_blank" rel="noopener noreferrer">Or chat with us on WhatsApp →</a>
       </div>
     </section>
 
   </main>
 
   <!-- ══════════════════════════════════════════════════════════
-     FOOTER — Dark Logo & Clean Alignment
+     FOOTER — Unified Deep Blue (#0D306F)
      ══════════════════════════════════════════════════════════ -->
   <footer class="site-footer" id="site-footer" role="contentinfo">
     <div class="site-footer-container">
@@ -3039,7 +1382,6 @@
   <script src="js/main.js?v=19.0"></script>
   <script src="js/chat-config.js?v=19.0"></script>
   <script src="js/live-chat.js?v=19.0"></script>
-
   <script src="js/site-header.js?v=2026.35" defer></script>
   <script>document.addEventListener('DOMContentLoaded', () => { if (typeof window.updateAuthUI === 'function') window.updateAuthUI(); });</script>
 </body>
