@@ -794,22 +794,111 @@ body.about-page img {
 }
 
 /* ============================================================
-   SECTION 6: CORE VALUES
+   SECTION 6: MISSION, VISION & CORE VALUES (SUMMARY)
    ============================================================ */
-.about-values-grid {
+.about-mv-grid {
   display: grid;
   grid-template-columns: 1fr;
   gap: 16px;
+  margin-bottom: 24px;
+}
+
+.about-mv-card {
+  position: relative;
+  background: var(--color-surface, #FFFFFF);
+  border: 1px solid var(--color-card-border, #E2E7EF);
+  border-radius: 20px;
+  padding: 26px 22px 24px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  box-shadow: var(--shadow-card, 0 8px 28px rgba(20, 45, 80, 0.07));
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.about-mv-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: var(--color-primary-600, #1652B8);
+}
+
+.about-mv-card--vision::before {
+  background: var(--color-success-600, #16875B);
+}
+
+.about-mv-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-card-hover, 0 14px 36px rgba(20, 45, 80, 0.12));
+}
+
+.about-mv-head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.about-icon-box--green {
+  background: var(--color-success-100, #DDF7EA);
+  color: var(--color-success-600, #16875B);
+}
+
+.about-mv-title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+  color: var(--color-text, #172033);
+}
+
+.about-mv-text {
+  margin: 0;
+  font-size: 15.5px;
+  line-height: 1.62;
+  color: var(--color-benefit-text, #344054);
+}
+
+.about-values-subhead {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 8px 0 18px;
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-primary-600, #1652B8);
+}
+
+.about-values-subhead::before,
+.about-values-subhead::after {
+  content: "";
+  height: 1px;
+  flex: 1;
+  max-width: 120px;
+  background: var(--color-border, #DCE2EC);
+}
+
+.about-values-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
 }
 
 .about-value-card {
   background: var(--color-surface, #FFFFFF);
   border: 1px solid var(--color-card-border, #E2E7EF);
-  border-radius: 20px;
-  padding: 24px 22px;
+  border-radius: 16px;
+  padding: 20px 18px;
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 8px;
   box-shadow: var(--shadow-card, 0 8px 28px rgba(20, 45, 80, 0.07));
   transition: transform 180ms ease, box-shadow 180ms ease;
 }
@@ -819,9 +908,26 @@ body.about-page img {
   box-shadow: var(--shadow-card-hover, 0 14px 36px rgba(20, 45, 80, 0.12));
 }
 
+.about-value-head {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.about-icon-box--sm {
+  width: 38px;
+  height: 38px;
+  border-radius: 11px;
+}
+
+.about-icon-box--sm svg {
+  width: 19px;
+  height: 19px;
+}
+
 .about-value-title {
-  margin: 4px 0 0;
-  font-size: 19px;
+  margin: 0;
+  font-size: 16.5px;
   font-weight: 700;
   line-height: 1.3;
   color: var(--color-text, #172033);
@@ -829,8 +935,8 @@ body.about-page img {
 
 .about-value-desc {
   margin: 0;
-  font-size: 15px;
-  line-height: 1.58;
+  font-size: 14px;
+  line-height: 1.52;
   color: var(--color-text-secondary, #586174);
 }
 
@@ -969,10 +1075,23 @@ body.about-page img {
     gap: 22px;
   }
 
+  .about-mv-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+    margin-bottom: 28px;
+  }
+
+  .about-mv-card {
+    padding: 30px 28px 28px;
+  }
+
   .about-challenge-card,
-  .about-pillar-card,
-  .about-value-card {
+  .about-pillar-card {
     padding: 28px;
+  }
+
+  .about-value-card {
+    padding: 20px;
   }
 
   .about-impact-panel {
@@ -1087,7 +1206,7 @@ body.about-page img {
 
   .about-values-grid {
     grid-template-columns: repeat(4, 1fr);
-    gap: 22px;
+    gap: 16px;
   }
 
   .about-cta-section {
@@ -1107,6 +1226,7 @@ body.about-page img {
   .about-btn svg,
   .about-pillar-card,
   .about-challenge-card,
+  .about-mv-card,
   .about-value-card,
   .about-text-link svg {
     transition: none;
@@ -1114,6 +1234,7 @@ body.about-page img {
 
   .about-pillar-card:hover,
   .about-challenge-card:hover,
+  .about-mv-card:hover,
   .about-value-card:hover,
   .about-btn:active,
   .about-btn:hover svg,
