@@ -86,11 +86,11 @@
       });
 
       host.addEventListener('mouseenter', () => {
-        if (window.innerWidth >= 1024) setOpen(true);
+        if (window.innerWidth >= 900) setOpen(true);
       });
 
       host.addEventListener('mouseleave', () => {
-        if (window.innerWidth >= 1024) {
+        if (window.innerWidth >= 900) {
           closeTimer = setTimeout(() => setOpen(false), 160);
         }
       });
@@ -132,11 +132,11 @@
         }
 
         subHost.addEventListener('mouseenter', () => {
-          if (window.innerWidth >= 1024) setSubOpen(true);
+          if (window.innerWidth >= 900) setSubOpen(true);
         });
 
         subHost.addEventListener('mouseleave', () => {
-          if (window.innerWidth >= 1024) {
+          if (window.innerWidth >= 900) {
             subCloseTimer = setTimeout(() => setSubOpen(false), 160);
           }
         });

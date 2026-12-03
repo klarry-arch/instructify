@@ -8,18 +8,18 @@
   <link rel="icon" href="assets/images/instructify-logo.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/brand-tokens.css?v=2026.30">
-  <link rel="stylesheet" href="css/global.css?v=2026.30">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/brand-tokens.css?v=2026.35">
+  <link rel="stylesheet" href="css/global.css?v=2026.35">
   <link rel="stylesheet" href="css/animations.css?v=2026.17">
-  <link rel="stylesheet" href="css/components.css?v=2026.26">
-  <link rel="stylesheet" href="css/site-header.css?v=2026.30">
+  <link rel="stylesheet" href="css/components.css?v=2026.35">
+  <link rel="stylesheet" href="css/site-header.css?v=2026.35">
   <!-- Paystack Inline JS — loaded async; CheckoutEngine checks availability -->
   <script src="https://js.paystack.co/v1/inline.js" async></script>
   <style>
     .checkout-page {
       min-height: 100vh;
-      background: linear-gradient(135deg, #1E1B4B 0%, #1E40AF 65%, #2563EB 100%);
+      background: linear-gradient(135deg, #172033 0%, #123F91 65%, #1652B8 100%);
       padding: 64px 0 64px;
     }
     .checkout-container {
@@ -52,7 +52,7 @@
     .order-card-title { font-family: var(--font-heading); font-size: 19px; font-weight: 700; color: #FFFFFF; line-height: 1.35; margin-bottom: 12px; }
     .order-card-divider { border: none; border-top: 1px solid rgba(255,255,255,0.16); margin: 16px 0; }
     .order-card-row { display: flex; justify-content: space-between; align-items: center; font-size: 14px; color: #E0E7FF; margin-bottom: 10px; }
-    .order-card-total { font-family: var(--font-heading); font-size: 32px; font-weight: 800; color: #FACC15; line-height: 1.1; }
+    .order-card-total { font-family: var(--font-heading); font-size: 32px; font-weight: 800; color: #FFC928; line-height: 1.1; }
     .order-card-original { font-size: 14px; color: #C7D2FE; text-decoration: line-through; margin-top: 4px; }
     .order-guarantee { display: flex; align-items: center; gap: 8px; font-size: 13px; color: #E0E7FF; margin-top: 18px; padding-top: 14px; border-top: 1px solid rgba(255,255,255,0.16); }
 
@@ -60,7 +60,7 @@
     .form-card {
       background: #FFFFFF;
       border-radius: 16px;
-      border: 1px solid #E8E3D5;
+      border: 1px solid #DCE2EC;
       padding: 24px;
       box-shadow: 0 24px 64px rgba(20, 17, 54, 0.28);
     }
@@ -68,88 +68,88 @@
       .checkout-page { padding: 32px 0 40px; }
       .form-card, .order-card { padding: 20px; }
     }
-    .form-card-title { font-family: var(--font-heading); font-size: 24px; font-weight: 700; line-height: 1.25; color: #1E1B4B; margin: 0 0 8px 0; }
-    .form-card-sub { color: #433F6B; font-size: 15px; margin-bottom: 24px; }
+    .form-card-title { font-family: var(--font-heading); font-size: 24px; font-weight: 700; line-height: 1.25; color: #172033; margin: 0 0 8px 0; }
+    .form-card-sub { color: #586174; font-size: 15px; margin-bottom: 24px; }
     .step-indicator { display: flex; gap: 8px; margin-bottom: 24px; }
-    .step { flex: 1; height: 5px; border-radius: 4px; background: #E8E3D5; transition: background 0.3s; }
-    .step.active { background: #2563EB; }
-    .step.done { background: #15803D; }
+    .step { flex: 1; height: 5px; border-radius: 4px; background: #DCE2EC; transition: background 0.3s; }
+    .step.active { background: #1652B8; }
+    .step.done { background: #16875B; }
 
     /* ── Form fields ── */
     .field-group { margin-bottom: 18px; }
-    .field-label { display: block; font-weight: 600; font-size: 14.5px; color: #1E1B4B; margin-bottom: 6px; }
+    .field-label { display: block; font-weight: 600; font-size: 14.5px; color: #172033; margin-bottom: 6px; }
     .field-input {
       width: 100%; padding: 12px 14px; min-height: 46px;
-      border: 1.5px solid #E8E3D5; border-radius: 10px;
-      font-family: var(--font-body); font-size: 16px; color: #1E1B4B;
-      background: #FFFDF7; outline: none; transition: border-color 0.2s, box-shadow 0.2s;
+      border: 1.5px solid #DCE2EC; border-radius: 10px;
+      font-family: var(--font-body); font-size: 16px; color: #172033;
+      background: #F6F8FC; outline: none; transition: border-color 0.2s, box-shadow 0.2s;
       box-sizing: border-box;
     }
-    .field-input:focus { border-color: #2563EB; box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.18); background: #FFFFFF; }
-    .field-input.error { border-color: #DC2626; }
-    .field-error { font-size: 13.5px; color: #DC2626; font-weight: 600; margin-top: 6px; display: none; }
+    .field-input:focus { border-color: #1652B8; box-shadow: 0 0 0 3px rgba(22, 82, 184, 0.18); background: #FFFFFF; }
+    .field-input.error { border-color: #C93636; }
+    .field-error { font-size: 13.5px; color: #C93636; font-weight: 600; margin-top: 6px; display: none; }
     .field-error.visible { display: block; }
     .field-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
     @media (max-width: 560px) { .field-grid-2 { grid-template-columns: 1fr; } }
-    .field-hint { font-size: 13.5px; color: #5B5882; margin-top: 6px; line-height: 1.45; }
+    .field-hint { font-size: 13.5px; color: #586174; margin-top: 6px; line-height: 1.45; }
 
     /* ── Payment method tabs ── */
     .pay-method-tabs { display: flex; gap: 10px; margin-bottom: 20px; }
     .pay-method-tab {
-      flex: 1; padding: 14px 8px; min-height: 54px; border: 1.5px solid #E8E3D5;
-      border-radius: 12px; background: #FFFDF7; cursor: pointer;
+      flex: 1; padding: 14px 8px; min-height: 54px; border: 1.5px solid #DCE2EC;
+      border-radius: 12px; background: #F6F8FC; cursor: pointer;
       transition: all 0.2s; text-align: center;
     }
-    .pay-method-tab:hover { border-color: #2563EB; background: #EFF6FF; }
-    .pay-method-tab.active { border-color: #2563EB; background: #EFF6FF; }
+    .pay-method-tab:hover { border-color: #1652B8; background: #F1F6FF; }
+    .pay-method-tab.active { border-color: #1652B8; background: #F1F6FF; }
     .pay-method-tab .tab-icon { font-size: 1.4rem; display: block; margin-bottom: 4px; }
-    .pay-method-tab .tab-name { font-family: var(--font-heading); font-size: 13px; font-weight: 600; color: #433F6B; }
-    .pay-method-tab.active .tab-name { color: #1D4ED8; font-weight: 700; }
+    .pay-method-tab .tab-name { font-family: var(--font-heading); font-size: 13px; font-weight: 600; color: #586174; }
+    .pay-method-tab.active .tab-name { color: #123F91; font-weight: 700; }
     .pay-panel { display: none; }
     .pay-panel.active { display: block; }
     .btn-copy-tag {
-      background: #EFF6FF; color: #2563EB; border: 1px solid #BFDBFE;
+      background: #F1F6FF; color: #1652B8; border: 1px solid #C2DAFF;
       border-radius: 6px; font-size: 12.5px; font-weight: 700;
       padding: 4px 10px; min-height: 32px; cursor: pointer; transition: all 0.15s ease;
       display: inline-flex; align-items: center; gap: 4px;
     }
-    .btn-copy-tag:hover { background: #2563EB; color: #FFFFFF; }
-    .btn-copy-tag.copied { background: #15803D; color: #FFFFFF; border-color: #15803D; }
+    .btn-copy-tag:hover { background: #1652B8; color: #FFFFFF; }
+    .btn-copy-tag.copied { background: #16875B; color: #FFFFFF; border-color: #16875B; }
 
     /* ── Status screens ── */
     .status-screen { text-align: center; padding: 24px 8px; }
     .status-icon { width: 76px; height: 76px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; margin: 0 auto 20px; }
     .status-icon.spin { animation: spin 1.2s linear infinite; }
-    .status-title { font-family: var(--font-heading); font-size: 22px; font-weight: 700; color: #1E1B4B; margin-bottom: 8px; line-height: 1.3; }
-    .status-sub { color: #433F6B; font-size: 15px; line-height: 1.6; max-width: 420px; margin: 0 auto 20px; }
-    .status-ref { font-size: 13.5px; color: #433F6B; background: #EFF6FF; border: 1px solid #BFDBFE; border-radius: 10px; padding: 10px 16px; display: inline-block; margin-bottom: 20px; }
-    .status-ref strong { color: #1D4ED8; }
+    .status-title { font-family: var(--font-heading); font-size: 22px; font-weight: 700; color: #172033; margin-bottom: 8px; line-height: 1.3; }
+    .status-sub { color: #586174; font-size: 15px; line-height: 1.6; max-width: 420px; margin: 0 auto 20px; }
+    .status-ref { font-size: 13.5px; color: #586174; background: #F1F6FF; border: 1px solid #C2DAFF; border-radius: 10px; padding: 10px 16px; display: inline-block; margin-bottom: 20px; }
+    .status-ref strong { color: #123F91; }
     @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
 
     /* ── Submit button (Primary Royal Blue) ── */
     .btn-enroll {
       width: 100%; padding: 14px 20px; min-height: 50px;
-      background: #2563EB;
+      background: #1652B8;
       color: #FFFFFF !important; font-family: var(--font-heading); font-weight: 600;
-      font-size: 16px; border: 1.5px solid #2563EB; border-radius: 10px;
+      font-size: 16px; border: 1.5px solid #1652B8; border-radius: 10px;
       cursor: pointer; transition: all 0.2s;
-      box-shadow: 0 8px 20px rgba(37, 99, 235, 0.30);
+      box-shadow: 0 8px 20px rgba(22, 82, 184, 0.30);
       display: flex; align-items: center; justify-content: center; gap: 8px;
     }
-    .btn-enroll:hover:not(:disabled) { background: #1D4ED8; border-color: #1D4ED8; transform: translateY(-1px); box-shadow: 0 12px 24px rgba(29, 78, 216, 0.38); }
+    .btn-enroll:hover:not(:disabled) { background: #123F91; border-color: #123F91; transform: translateY(-1px); box-shadow: 0 12px 24px rgba(29, 78, 216, 0.38); }
     .btn-enroll:disabled { opacity: 0.65; cursor: not-allowed; transform: none; }
     .btn-secondary-outline {
       width: 100%; padding: 12px 18px; min-height: 46px;
-      background: #FFFFFF; color: #2563EB;
-      border: 1.5px solid #2563EB; border-radius: 10px;
+      background: #FFFFFF; color: #1652B8;
+      border: 1.5px solid #1652B8; border-radius: 10px;
       font-family: var(--font-heading); font-weight: 600; font-size: 14.5px; cursor: pointer;
       transition: all 0.2s; margin-top: 12px;
     }
-    .btn-secondary-outline:hover { background: #EFF6FF; }
+    .btn-secondary-outline:hover { background: #F1F6FF; }
 
     /* ── SSL badge ── */
-    .ssl-badge { text-align: center; font-size: 13px; color: #5B5882; margin-top: 16px; display: flex; align-items: center; justify-content: center; gap: 6px; }
-    .installment-badge { background: #F0FDF4; color: #166534; border: 1px solid #BBF7D0; border-radius: 10px; padding: 10px 14px; font-size: 13.5px; font-weight: 600; display: flex; align-items: center; gap: 8px; margin-bottom: 18px; }
+    .ssl-badge { text-align: center; font-size: 13px; color: #586174; margin-top: 16px; display: flex; align-items: center; justify-content: center; gap: 6px; }
+    .installment-badge { background: #DDF7EA; color: #166534; border: 1px solid #BBF7D0; border-radius: 10px; padding: 10px 14px; font-size: 13.5px; font-weight: 600; display: flex; align-items: center; gap: 8px; margin-bottom: 18px; }
 
     @media (max-width: 900px) {
       .checkout-grid { display: flex !important; flex-direction: column !important; }
@@ -173,13 +173,27 @@
 <body>
   <a href="#main-content" class="skip-to-content">Skip to checkout</a>
 
-  <aside class="announcement-bar" role="complementary" aria-label="Announcement">
+  <aside class="announcement-bar" role="complementary" aria-label="2026 Intake Announcement">
     <div class="home-container">
       <div class="announcement-content">
-        <span class="announcement-badge">SECURE CHECKOUT</span>
         <span class="announcement-text">
-          M-Pesa STK Push, Equity Paybill (247247 / 636445), or Card &middot; Need help? Call +254 143 024 416
+          2026 Intake Open &mdash; On-site Digital Skills and AI Workshops Across Kenya
         </span>
+        <a href="tel:+254143024416" class="announcement-phone" aria-label="Call Instructify Kenya on +254 143 024 416">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+          </svg>
+          <span>+254 143 024 416</span>
+        </a>
+        <a href="index.html#training-request" class="announcement-link">
+          <span>Book School Training</span>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
       </div>
     </div>
   </aside>
@@ -187,55 +201,438 @@
   <header class="sticky-header" role="banner">
     <div class="home-container">
       <div class="header-nav-wrap">
+
+        <!-- Brand Logo -->
         <a href="index.html" class="brand-link" aria-label="Instructify Kenya Homepage">
-          <img src="assets/images/instructify-kenya-logo.png" alt="Instructify Kenya Logo" class="brand-logo-img" width="160" height="38">
+          <img src="assets/images/instructify-kenya-logo.png" alt="Instructify Kenya Logo" class="brand-logo-img"
+            width="168" height="40">
         </a>
+
+        <!-- Desktop Navigation Links -->
         <nav class="desktop-nav" aria-label="Primary Navigation">
           <ul class="header-nav-links">
-            <li class="header-nav-item"><a href="index.html" class="header-nav-link">Home</a></li>
-<li class="header-nav-item"><a href="about.html" class="header-nav-link">About Us</a></li>
-                        <li class="header-nav-item"><a href="courses.html" class="header-nav-link active">Courses</a></li>
-            <li class="header-nav-item"><a href="resources.html" class="header-nav-link">Resources</a></li>
-            <li class="header-nav-item"><a href="contact.html" class="header-nav-link">Contact</a></li>
+            <li class="header-nav-item">
+              <a href="index.html" class="header-nav-link">Home</a>
+            </li>
+
+            <li class="header-nav-item">
+              <a href="about.html" class="header-nav-link">About</a>
+            </li>
+
+            <!-- Courses Dropdown -->
+            <li class="header-nav-item nav-has-dropdown">
+              <button type="button" class="nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true"
+                aria-controls="nav-menu-courses">
+                <span>Courses</span>
+                <svg class="nav-dropdown-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
+                  aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+              <div id="nav-menu-courses" class="nav-dropdown-panel" role="menu">
+                <a href="courses.html?category=AI" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dropdown-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3L12 3z"/></svg>
+                  </span>
+                  <span class="nav-dropdown-meta">
+                    <span class="nav-dropdown-title">AI for Educators</span>
+                    <span class="nav-dropdown-desc">Practical generative AI lesson design &amp; assessments</span>
+                  </span>
+                </a>
+                <a href="courses.html?category=Digital" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dropdown-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
+                  </span>
+                  <span class="nav-dropdown-meta">
+                    <span class="nav-dropdown-title">Digital Skills &amp; Microsoft 365</span>
+                    <span class="nav-dropdown-desc">Core digital literacy, productivity &amp; online safety</span>
+                  </span>
+                </a>
+                <a href="courses.html?category=ICT" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dropdown-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                  </span>
+                  <span class="nav-dropdown-meta">
+                    <span class="nav-dropdown-title">ICT Integration</span>
+                    <span class="nav-dropdown-desc">Smart classrooms, ClassVR &amp; blended instruction</span>
+                  </span>
+                </a>
+                <a href="courses.html?category=Curriculum" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dropdown-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg>
+                  </span>
+                  <span class="nav-dropdown-meta">
+                    <span class="nav-dropdown-title">CBC &amp; Assessment</span>
+                    <span class="nav-dropdown-desc">Competency rubrics, learner portfolios &amp; CPD</span>
+                  </span>
+                </a>
+                <a href="courses.html?category=Leadership" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dropdown-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4"/></svg>
+                  </span>
+                  <span class="nav-dropdown-meta">
+                    <span class="nav-dropdown-title">School Leadership</span>
+                    <span class="nav-dropdown-desc">Institutional digital strategy &amp; management tracks</span>
+                  </span>
+                </a>
+                <div class="nav-dropdown-divider"></div>
+                <a href="courses.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dropdown-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                  </span>
+                  <span class="nav-dropdown-meta">
+                    <span class="nav-dropdown-title">Explore All Courses &rarr;</span>
+                    <span class="nav-dropdown-desc">Browse free access and CPD certificate programmes</span>
+                  </span>
+                </a>
+              </div>
+            </li>
+
+            <!-- Training Programmes Dropdown -->
+            <li class="header-nav-item nav-has-dropdown">
+              <button type="button" class="nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true"
+                aria-controls="nav-menu-training">
+                <span>Training Programmes</span>
+                <svg class="nav-dropdown-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
+                  aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+              <div id="nav-menu-training" class="nav-dropdown-panel" role="menu">
+                <a href="schools.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dropdown-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                  </span>
+                  <span class="nav-dropdown-meta">
+                    <span class="nav-dropdown-title">On-Site School Workshops</span>
+                    <span class="nav-dropdown-desc">Customised staff training delivered across all 47 counties</span>
+                  </span>
+                </a>
+                <a href="consultancy.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dropdown-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4"/></svg>
+                  </span>
+                  <span class="nav-dropdown-meta">
+                    <span class="nav-dropdown-title">Institutional Consultancy</span>
+                    <span class="nav-dropdown-desc">ICT strategy, smart classrooms &amp; curriculum advisory</span>
+                  </span>
+                </a>
+                <a href="jumuishi-learning-hub.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dropdown-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+                  </span>
+                  <span class="nav-dropdown-meta">
+                    <span class="nav-dropdown-title">Jumuishi Learning Hub</span>
+                    <span class="nav-dropdown-desc">Inclusive CBC education &amp; accessible learning studio</span>
+                  </span>
+                </a>
+                <a href="cpd-registration.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dropdown-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                  </span>
+                  <span class="nav-dropdown-meta">
+                    <span class="nav-dropdown-title">CPD Registration</span>
+                    <span class="nav-dropdown-desc">Structured teacher professional development cohorts</span>
+                  </span>
+                </a>
+                <a href="coding-bootcamp.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dropdown-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                  </span>
+                  <span class="nav-dropdown-meta">
+                    <span class="nav-dropdown-title">Coding Boot Camp <span class="nav-badge-new">New</span></span>
+                    <span class="nav-dropdown-desc">Hands-on coding &amp; digital creativity intake</span>
+                  </span>
+                </a>
+                <div class="nav-dropdown-divider"></div>
+                <a href="index.html#training-request" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dropdown-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                  </span>
+                  <span class="nav-dropdown-meta">
+                    <span class="nav-dropdown-title">Request a Proposal &rarr;</span>
+                    <span class="nav-dropdown-desc">Book tailored training for your school or team</span>
+                  </span>
+                </a>
+              </div>
+            </li>
+
+            <!-- Resources Dropdown (with Nested Podcast Sub-Menu) -->
+            <li class="header-nav-item nav-has-dropdown">
+              <button type="button" class="nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true"
+                aria-controls="nav-menu-resources">
+                <span>Resources</span>
+                <svg class="nav-dropdown-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
+                  aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+              <div id="nav-menu-resources" class="nav-dropdown-panel" role="menu">
+                <a href="blog.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dropdown-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                  </span>
+                  <span class="nav-dropdown-meta">
+                    <span class="nav-dropdown-title">Blog &amp; Articles</span>
+                    <span class="nav-dropdown-desc">Practical insights on AI, CBC &amp; Kenyan classrooms</span>
+                  </span>
+                </a>
+
+                <div class="nav-dropdown-has-sub">
+                  <div class="nav-dropdown-sub-row">
+                    <a href="podcast.html" class="nav-dropdown-item nav-dropdown-sub-link" role="menuitem">
+                      <span class="nav-dropdown-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/></svg>
+                      </span>
+                      <span class="nav-dropdown-meta">
+                        <span class="nav-dropdown-title">Podcast <span class="nav-badge-new">New</span></span>
+                        <span class="nav-dropdown-desc">Digital literacy, safe internet, data privacy &amp; citizenship</span>
+                      </span>
+                    </a>
+                    <button type="button" class="nav-sub-toggle" aria-expanded="false" aria-haspopup="true"
+                      aria-controls="nav-submenu-podcast" aria-label="Toggle Podcast topics submenu">
+                      <svg class="nav-sub-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true">
+                        <polyline points="9 6 15 12 9 18"></polyline>
+                      </svg>
+                    </button>
+                  </div>
+                  <div id="nav-submenu-podcast" class="nav-submenu-panel" role="menu" aria-label="Podcast Focus Areas">
+                    <div class="nav-submenu-header">Podcast Focus Areas</div>
+                    <a href="podcast.html" class="nav-dropdown-item" role="menuitem">
+                      <span class="nav-dropdown-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/></svg>
+                      </span>
+                      <span class="nav-dropdown-meta">
+                        <span class="nav-dropdown-title">All Podcast Episodes</span>
+                        <span class="nav-dropdown-desc">Full Digital Literacy &amp; Online Safety series</span>
+                      </span>
+                    </a>
+                    <a href="podcast.html?category=Digital%20Literacy#episode-library" class="nav-dropdown-item" role="menuitem">
+                      <span class="nav-dropdown-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                      </span>
+                      <span class="nav-dropdown-meta">
+                        <span class="nav-dropdown-title">Digital Literacy Skills</span>
+                        <span class="nav-dropdown-desc">Core digital fluency, cloud skills &amp; CBC readiness</span>
+                      </span>
+                    </a>
+                    <a href="podcast.html?category=Safe%20Internet#episode-library" class="nav-dropdown-item" role="menuitem">
+                      <span class="nav-dropdown-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+                      </span>
+                      <span class="nav-dropdown-meta">
+                        <span class="nav-dropdown-title">Safe Internet Use</span>
+                        <span class="nav-dropdown-desc">Child online protection, scams &amp; cyberbullying defence</span>
+                      </span>
+                    </a>
+                    <a href="podcast.html?category=Data%20Privacy#episode-library" class="nav-dropdown-item" role="menuitem">
+                      <span class="nav-dropdown-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                      </span>
+                      <span class="nav-dropdown-meta">
+                        <span class="nav-dropdown-title">Data Privacy &amp; Protection</span>
+                        <span class="nav-dropdown-desc">ODPC compliance, learner records &amp; password hygiene</span>
+                      </span>
+                    </a>
+                    <a href="podcast.html?category=Digital%20Citizenship#episode-library" class="nav-dropdown-item" role="menuitem">
+                      <span class="nav-dropdown-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                      </span>
+                      <span class="nav-dropdown-meta">
+                        <span class="nav-dropdown-title">Digital Citizenship</span>
+                        <span class="nav-dropdown-desc">Online ethics, empathy &amp; positive digital footprints</span>
+                      </span>
+                    </a>
+                    <a href="podcast.html?category=Media%20Literacy#episode-library" class="nav-dropdown-item" role="menuitem">
+                      <span class="nav-dropdown-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                      </span>
+                      <span class="nav-dropdown-meta">
+                        <span class="nav-dropdown-title">Media Literacy &amp; AI Safety</span>
+                        <span class="nav-dropdown-desc">Fact-checking, misinformation &amp; deepfake awareness</span>
+                      </span>
+                    </a>
+                  </div>
+                </div>
+
+                <a href="resources.html#guides" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dropdown-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                  </span>
+                  <span class="nav-dropdown-meta">
+                    <span class="nav-dropdown-title">Teaching Guides &amp; Downloads</span>
+                    <span class="nav-dropdown-desc">CBC lesson templates, rubrics &amp; educator toolkits</span>
+                  </span>
+                </a>
+                <a href="verify.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dropdown-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m9 12 2 2 4-4"/></svg>
+                  </span>
+                  <span class="nav-dropdown-meta">
+                    <span class="nav-dropdown-title">Verify Certificate</span>
+                    <span class="nav-dropdown-desc">Check official Instructify CPD credential codes</span>
+                  </span>
+                </a>
+              </div>
+            </li>
+
+            <li class="header-nav-item">
+              <a href="contact.html" class="header-nav-link">Contact</a>
+            </li>
           </ul>
         </nav>
+
+        <!-- Header Right Actions (Auth-aware via js/auth.js) -->
         <div class="header-actions">
           <a href="login.html" id="nav-login-btn" class="nav-login-btn">Log In</a>
+
           <div id="nav-user-menu" class="nav-user-menu nav-has-dropdown">
-            <button type="button" class="nav-user-trigger" aria-expanded="false" aria-haspopup="true" aria-controls="nav-user-dropdown">
+            <button type="button" class="nav-user-trigger" aria-expanded="false" aria-haspopup="true"
+              aria-controls="nav-user-dropdown">
               <span id="nav-user-avatar" class="nav-user-avatar">IK</span>
               <span id="nav-user-name">Account</span>
+              <svg class="nav-dropdown-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
+                aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
             </button>
             <div id="nav-user-dropdown" class="nav-dropdown-panel align-right" role="menu">
-              <a href="courses.html?tab=my-learning" class="nav-dropdown-item" role="menuitem"><span class="nav-dropdown-meta"><span class="nav-dropdown-title">My Courses</span></span></a>
-              <button type="button" class="nav-dropdown-item" role="menuitem" onclick="if(window.logout) window.logout();" style="width:100%; border:none; background:transparent; cursor:pointer; text-align:left;"><span class="nav-dropdown-meta"><span class="nav-dropdown-title" style="color:#DC2626;">Log Out</span></span></button>
+              <a href="courses.html?tab=my-learning" class="nav-dropdown-item" role="menuitem">
+                <span class="nav-dropdown-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                </span>
+                <span class="nav-dropdown-meta">
+                  <span class="nav-dropdown-title">My Courses &amp; Dashboard</span>
+                  <span class="nav-dropdown-desc">Continue enrolled courses &amp; progress</span>
+                </span>
+              </a>
+              <a href="verify.html" class="nav-dropdown-item" role="menuitem">
+                <span class="nav-dropdown-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m9 12 2 2 4-4"/></svg>
+                </span>
+                <span class="nav-dropdown-meta">
+                  <span class="nav-dropdown-title">Verify Certificate</span>
+                  <span class="nav-dropdown-desc">Check CPD credential codes</span>
+                </span>
+              </a>
+              <div class="nav-dropdown-divider"></div>
+              <button type="button" class="nav-dropdown-item" role="menuitem"
+                onclick="if(window.logout) window.logout();"
+                style="width:100%; border:none; background:transparent; cursor:pointer; text-align:left;">
+                <span class="nav-dropdown-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="#C93636" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+                </span>
+                <span class="nav-dropdown-meta">
+                  <span class="nav-dropdown-title" style="color:#C93636;">Log Out</span>
+                </span>
+              </button>
             </div>
           </div>
-          <a href="courses.html" class="btn-primary-orange"><span>All Courses</span></a>
-          <button type="button" class="mobile-nav-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+
+          <a href="courses.html" class="btn-primary-orange">
+            <span>Explore Courses</span>
+          </a>
+
+          <!-- Mobile Hamburger Toggle (< 900px) -->
+          <button type="button" class="mobile-nav-toggle" aria-label="Open navigation menu" aria-expanded="false"
+            aria-controls="mobile-nav-drawer">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="18" x2="21" y2="18" />
             </svg>
           </button>
         </div>
+
       </div>
     </div>
   </header>
 
   <div id="mobile-nav-drawer" class="mobile-drawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
     <div class="mobile-drawer-top">
-      <a href="index.html" class="brand-link"><img src="assets/images/instructify-kenya-logo.png" alt="Instructify Kenya Logo" class="brand-logo-img" width="144" height="34"></a>
+      <a href="index.html" class="brand-link" aria-label="Instructify Kenya Homepage">
+        <img src="assets/images/instructify-kenya-logo.png" alt="Instructify Kenya Logo" class="brand-logo-img"
+          width="152" height="36">
+      </a>
       <button type="button" class="mobile-drawer-close" aria-label="Close navigation menu">&times;</button>
     </div>
+
     <nav class="mobile-drawer-links" aria-label="Mobile Drawer Navigation">
       <a href="index.html" class="mobile-drawer-link">Home</a>
-      <a href="about.html" class="mobile-drawer-link">About Us</a>
-      <a href="courses.html" class="mobile-drawer-link active">All Courses</a>
-      <a href="resources.html" class="mobile-drawer-link">Resources</a>
-      <a href="contact.html" class="mobile-drawer-link">Contact Support</a>
+      <a href="about.html" class="mobile-drawer-link">About</a>
+
+      <div class="mobile-accordion-group">
+        <button type="button" class="mobile-accordion-trigger" aria-expanded="false" aria-controls="mobile-acc-courses">
+          <span>Courses</span>
+          <span aria-hidden="true">+</span>
+        </button>
+        <div id="mobile-acc-courses" class="mobile-accordion-panel">
+          <a href="courses.html" class="mobile-sub-link">All Courses Catalogue</a>
+          <a href="courses.html?category=AI" class="mobile-sub-link">AI for Educators</a>
+          <a href="courses.html?category=Digital" class="mobile-sub-link">Digital Skills &amp; Microsoft 365</a>
+          <a href="courses.html?category=ICT" class="mobile-sub-link">ICT Integration</a>
+          <a href="courses.html?category=Curriculum" class="mobile-sub-link">CBC &amp; Assessment</a>
+          <a href="courses.html?category=Leadership" class="mobile-sub-link">School Leadership</a>
+        </div>
+      </div>
+
+      <div class="mobile-accordion-group">
+        <button type="button" class="mobile-accordion-trigger" aria-expanded="false" aria-controls="mobile-acc-training">
+          <span>Training Programmes</span>
+          <span aria-hidden="true">+</span>
+        </button>
+        <div id="mobile-acc-training" class="mobile-accordion-panel">
+          <a href="schools.html" class="mobile-sub-link">On-Site School Workshops</a>
+          <a href="consultancy.html" class="mobile-sub-link">Institutional Consultancy</a>
+          <a href="jumuishi-learning-hub.html" class="mobile-sub-link">Jumuishi Learning Hub</a>
+          <a href="cpd-registration.html" class="mobile-sub-link">CPD Programmes</a>
+          <a href="coding-bootcamp.html" class="mobile-sub-link">Coding Boot Camp</a>
+        </div>
+      </div>
+
+      <div class="mobile-accordion-group">
+        <button type="button" class="mobile-accordion-trigger" aria-expanded="false"
+          aria-controls="mobile-acc-resources">
+          <span>Resources</span>
+          <span aria-hidden="true">+</span>
+        </button>
+        <div id="mobile-acc-resources" class="mobile-accordion-panel">
+          <a href="blog.html" class="mobile-sub-link">Blog &amp; Articles</a>
+          <div class="mobile-sub-accordion-group">
+            <button type="button" class="mobile-accordion-trigger mobile-sub-accordion-trigger" aria-expanded="false"
+              aria-controls="mobile-acc-podcast">
+              <span>Podcast</span>
+              <span aria-hidden="true">+</span>
+            </button>
+            <div id="mobile-acc-podcast" class="mobile-accordion-panel mobile-sub-accordion-panel">
+              <a href="podcast.html" class="mobile-sub-link">All Podcast Episodes</a>
+              <a href="podcast.html?category=Digital%20Literacy#episode-library" class="mobile-sub-link">Digital Literacy Skills</a>
+              <a href="podcast.html?category=Safe%20Internet#episode-library" class="mobile-sub-link">Safe Internet Use</a>
+              <a href="podcast.html?category=Data%20Privacy#episode-library" class="mobile-sub-link">Data Privacy &amp; Protection</a>
+              <a href="podcast.html?category=Digital%20Citizenship#episode-library" class="mobile-sub-link">Digital Citizenship</a>
+              <a href="podcast.html?category=Media%20Literacy#episode-library" class="mobile-sub-link">Media Literacy &amp; AI Safety</a>
+            </div>
+          </div>
+          <a href="resources.html#guides" class="mobile-sub-link">Teaching Guides &amp; Downloads</a>
+          <a href="resources.html" class="mobile-sub-link">Digital Tools Hub</a>
+          <a href="verify.html" class="mobile-sub-link">Verify Certificate</a>
+        </div>
+      </div>
+
+      <a href="contact.html" class="mobile-drawer-link">Contact</a>
     </nav>
+
     <div class="mobile-drawer-cta">
-      <a href="tel:+254143024416" class="btn-outline-navy">Call +254 143 024 416</a>
+      <a href="courses.html" class="btn-primary-orange">Explore Courses</a>
+      <a href="index.html#training-request" class="btn-secondary-blue">Book School Training</a>
+      <a href="login.html" class="btn-outline-navy">Log In / Create Account</a>
     </div>
   </div>
 
@@ -251,7 +648,7 @@
 
           <!-- ── State: initializing (hidden by default to avoid blocking) ── -->
         <div id="screen-loading" class="status-screen" style="display:none;">
-          <div class="status-icon spin" style="background:#E8F0F8;border:3px solid #2563EB;">⏳</div>
+          <div class="status-icon spin" style="background:#E8F0F8;border:3px solid #1652B8;">⏳</div>
           <div class="status-title">Preparing your checkout…</div>
           <div class="status-sub">Please wait while we load your order details.</div>
         </div>
@@ -315,34 +712,34 @@
 
           <!-- ── Option A: Lipa na M-Pesa Paybill Panel ── -->
           <div id="panel-paybill" class="pay-panel active" role="tabpanel">
-            <div style="background:#FFFDF7; border:2px solid #E8E3D5; border-radius:14px; padding:1.2rem; margin-bottom:1.25rem;">
+            <div style="background:#F6F8FC; border:2px solid #DCE2EC; border-radius:14px; padding:1.2rem; margin-bottom:1.25rem;">
               <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; flex-wrap:wrap; gap:6px;">
-                <span style="font-size:0.75rem; font-weight:700; color:#2563EB; text-transform:uppercase; letter-spacing:0.05em; background:#EEF3FF; padding:4px 10px; border-radius:99px;">
+                <span style="font-size:0.75rem; font-weight:700; color:#1652B8; text-transform:uppercase; letter-spacing:0.05em; background:#EEF3FF; padding:4px 10px; border-radius:99px;">
                   Option A · Equity Paybill
                 </span>
                 <span style="font-size:0.8rem; color:#16A34A; font-weight:700;">● Recommended &bull; Instant</span>
               </div>
 
               <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:12px;">
-                <div style="background:#fff; border:1px solid #E8E3D5; border-radius:10px; padding:10px 12px; position:relative;">
-                  <div style="font-size:0.72rem; color:#5B5882; font-weight:600; text-transform:uppercase;">Business Number</div>
-                  <div style="font-size:1.25rem; font-weight:800; color:#1E1B4B; font-family:monospace; margin-top:2px; letter-spacing:1px;">247247</div>
+                <div style="background:#fff; border:1px solid #DCE2EC; border-radius:10px; padding:10px 12px; position:relative;">
+                  <div style="font-size:0.72rem; color:#586174; font-weight:600; text-transform:uppercase;">Business Number</div>
+                  <div style="font-size:1.25rem; font-weight:800; color:#172033; font-family:monospace; margin-top:2px; letter-spacing:1px;">247247</div>
                   <button type="button" class="btn-copy-tag" onclick="copyText('247247', this)" aria-label="Copy business number 247247" style="position:absolute; top:8px; right:8px;">Copy</button>
                 </div>
-                <div style="background:#fff; border:1px solid #E8E3D5; border-radius:10px; padding:10px 12px; position:relative;">
-                  <div style="font-size:0.72rem; color:#5B5882; font-weight:600; text-transform:uppercase;">Account Number</div>
-                  <div style="font-size:1.25rem; font-weight:800; color:#1E1B4B; font-family:monospace; margin-top:2px; letter-spacing:1px;">636445</div>
+                <div style="background:#fff; border:1px solid #DCE2EC; border-radius:10px; padding:10px 12px; position:relative;">
+                  <div style="font-size:0.72rem; color:#586174; font-weight:600; text-transform:uppercase;">Account Number</div>
+                  <div style="font-size:1.25rem; font-weight:800; color:#172033; font-family:monospace; margin-top:2px; letter-spacing:1px;">636445</div>
                   <button type="button" class="btn-copy-tag" onclick="copyText('636445', this)" aria-label="Copy account number 636445" style="position:absolute; top:8px; right:8px;">Copy</button>
                 </div>
               </div>
 
-              <div style="background:#fff; border:1px solid #E8E3D5; border-radius:10px; padding:10px 14px; margin-bottom:12px; display:flex; justify-content:space-between; align-items:center;">
-                <span style="font-size:0.85rem; color:#5B5882;">Payable Amount:</span>
+              <div style="background:#fff; border:1px solid #DCE2EC; border-radius:10px; padding:10px 14px; margin-bottom:12px; display:flex; justify-content:space-between; align-items:center;">
+                <span style="font-size:0.85rem; color:#586174;">Payable Amount:</span>
                 <strong style="font-size:1.15rem; color:#16A34A; font-weight:800;" id="paybill-amount-display">KES 8,500</strong>
               </div>
 
-              <div style="font-size:0.82rem; color:#433F6B; line-height:1.55; border-top:1px solid #E8E3D5; padding-top:10px;">
-                <strong style="color:#1E1B4B;">How to pay via M-Pesa:</strong>
+              <div style="font-size:0.82rem; color:#586174; line-height:1.55; border-top:1px solid #DCE2EC; padding-top:10px;">
+                <strong style="color:#172033;">How to pay via M-Pesa:</strong>
                 <ol style="margin:6px 0 0 1.2rem; padding:0;">
                   <li>Go to <strong>M-Pesa</strong> &gt; <strong>Lipa na M-Pesa</strong> &gt; <strong>Pay Bill</strong></li>
                   <li>Enter Business No: <strong>247247</strong></li>
@@ -354,7 +751,7 @@
             </div>
 
             <div class="field-group">
-              <label class="field-label" for="paybill-code-input">M-Pesa Confirmation Code <span style="color:#DC2626;">*</span></label>
+              <label class="field-label" for="paybill-code-input">M-Pesa Confirmation Code <span style="color:#C93636;">*</span></label>
               <input type="text" id="paybill-code-input" class="field-input" placeholder="e.g. TD78KL2901" maxlength="14" style="font-family:monospace; font-weight:700; text-transform:uppercase; letter-spacing:1.5px;" oninput="this.value = this.value.toUpperCase()">
               <div class="field-hint">Enter the 10-character code from your Safaricom M-Pesa confirmation SMS.</div>
               <div class="field-error" id="paybill-code-error">Please enter a valid 10-character M-Pesa code (e.g. TD78KL2901).</div>
@@ -375,19 +772,19 @@
           <div id="panel-mpesa" class="pay-panel" role="tabpanel">
             <div style="background:#EEF3FF; border:1.5px solid #CBD5E1; border-radius:14px; padding:1.15rem; margin-bottom:1.25rem;">
               <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; flex-wrap:wrap; gap:6px;">
-                <span style="font-size:0.75rem; font-weight:700; color:#2563EB; text-transform:uppercase; letter-spacing:0.05em; background:#DBEAFE; padding:4px 10px; border-radius:99px;">
+                <span style="font-size:0.75rem; font-weight:700; color:#1652B8; text-transform:uppercase; letter-spacing:0.05em; background:#DCEAFF; padding:4px 10px; border-radius:99px;">
                   Option B · Instructify Kenya Line
                 </span>
-                <span style="font-size:0.85rem; color:#2563EB; font-weight:800; font-family:monospace;">0143 024 416</span>
+                <span style="font-size:0.85rem; color:#1652B8; font-weight:800; font-family:monospace;">0143 024 416</span>
               </div>
-              <p style="font-size:0.84rem; color:#433F6B; margin:0 0 10px 0; line-height:1.5;">
+              <p style="font-size:0.84rem; color:#586174; margin:0 0 10px 0; line-height:1.5;">
                 You can trigger an <strong>Instant M-Pesa STK Prompt</strong> on your phone below, or send funds directly to our verified recipient line:
               </p>
-              <div style="display:flex; gap:10px; align-items:center; background:#fff; border:1px solid #E8E3D5; border-radius:10px; padding:8px 12px; position:relative;">
+              <div style="display:flex; gap:10px; align-items:center; background:#fff; border:1px solid #DCE2EC; border-radius:10px; padding:8px 12px; position:relative;">
                 <span style="font-size:1.3rem;">📱</span>
                 <div style="flex:1;">
-                  <div style="font-size:0.72rem; color:#5B5882; font-weight:600; text-transform:uppercase;">Official Line / Recipient</div>
-                  <div style="font-size:1.1rem; font-weight:800; color:#1E1B4B; font-family:monospace;">0143 024 416</div>
+                  <div style="font-size:0.72rem; color:#586174; font-weight:600; text-transform:uppercase;">Official Line / Recipient</div>
+                  <div style="font-size:1.1rem; font-weight:800; color:#172033; font-family:monospace;">0143 024 416</div>
                 </div>
                 <button type="button" class="btn-copy-tag" onclick="copyText('0143024416', this)" aria-label="Copy phone number 0143024416">Copy</button>
               </div>
@@ -404,10 +801,10 @@
             </div>
 
             <!-- Terms & Refund Policy Acknowledgement -->
-            <div style="margin: 12px 0 6px; font-size: 0.8rem; color: #433F6B; display: flex; align-items: flex-start; gap: 8px;">
-              <input type="checkbox" id="ck-terms-agree" checked style="margin-top: 3px; accent-color: #2563EB; cursor: pointer;">
+            <div style="margin: 12px 0 6px; font-size: 0.8rem; color: #586174; display: flex; align-items: flex-start; gap: 8px;">
+              <input type="checkbox" id="ck-terms-agree" checked style="margin-top: 3px; accent-color: #1652B8; cursor: pointer;">
               <label for="ck-terms-agree" style="cursor: pointer; line-height: 1.45;">
-                I agree to the <a href="contact.html" target="_blank" style="color: #2563EB; font-weight: 650; text-decoration: underline;">Terms of Service</a> and acknowledge the 30-day course enrollment refund policy.
+                I agree to the <a href="contact.html" target="_blank" style="color: #1652B8; font-weight: 650; text-decoration: underline;">Terms of Service</a> and acknowledge the 30-day course enrollment refund policy.
               </label>
             </div>
             <div class="field-error" id="ck-terms-error" style="margin-bottom: 12px;">Please accept the Terms of Service and refund policy before paying.</div>
@@ -419,15 +816,15 @@
             </button>
 
             <!-- PIN Safety Guarantee -->
-            <div style="background: #F0FDF4; border: 1px solid #BBF7D0; border-radius: 8px; padding: 10px 12px; margin-top: 12px; font-size: 0.78rem; color: #166534; display: flex; align-items: center; gap: 8px; line-height: 1.4;">
+            <div style="background: #DDF7EA; border: 1px solid #BBF7D0; border-radius: 8px; padding: 10px 12px; margin-top: 12px; font-size: 0.78rem; color: #166534; display: flex; align-items: center; gap: 8px; line-height: 1.4;">
               <span style="font-size: 1.1rem; flex-shrink: 0;">🛡️</span>
               <span><strong>Security Notice:</strong> Never enter your M-Pesa PIN on any website. You will enter your PIN only on the official prompt on your phone.</span>
             </div>
 
             <!-- Sub-Option B2: Direct code entry if sent manually to 0143 024 416 -->
             <div style="margin-top:1.5rem; padding-top:1.2rem; border-top:1px dashed #CBD5E1;">
-              <div style="font-size:0.85rem; font-weight:700; color:#1E1B4B; margin-bottom:4px;">Already sent money directly to 0143 024 416?</div>
-              <p style="font-size:0.8rem; color:#5B5882; margin-bottom:10px; line-height:1.4;">
+              <div style="font-size:0.85rem; font-weight:700; color:#172033; margin-bottom:4px;">Already sent money directly to 0143 024 416?</div>
+              <p style="font-size:0.8rem; color:#586174; margin-bottom:10px; line-height:1.4;">
                 Enter the M-Pesa confirmation code received from Safaricom to complete your enrollment:
               </p>
               <div style="display:flex; gap:8px;">
@@ -443,7 +840,7 @@
 
           <!-- ── Card Panel ── -->
           <div id="panel-card" class="pay-panel" role="tabpanel">
-            <p style="font-size:0.875rem;color:var(--text-muted, #433F6B);line-height:1.6;margin-bottom:1.25rem;">
+            <p style="font-size:0.875rem;color:var(--text-muted, #586174);line-height:1.6;margin-bottom:1.25rem;">
               Click the button below to open the secure Paystack payment window.
               Your card details are entered directly on Paystack's encrypted form — 
               Instructify never sees or stores your card number.
@@ -459,7 +856,7 @@
 
         <!-- ── State: processing / polling ── -->
         <div id="screen-processing" class="status-screen" style="display:none;">
-          <div class="status-icon spin" style="background:var(--primary-bg, #EEF3FF);border:3px solid var(--primary, #2563EB);font-size:2rem;">⏳</div>
+          <div class="status-icon spin" style="background:var(--primary-bg, #EEF3FF);border:3px solid var(--primary, #1652B8);font-size:2rem;">⏳</div>
           <div class="status-title" id="processing-title">Payment request sent. Check your phone and enter your M-Pesa PIN to complete the payment.</div>
           <div class="status-sub" id="processing-sub">
             We are confirming your payment. Please do not refresh or close this page.
@@ -467,8 +864,8 @@
           <div class="status-ref" style="margin-bottom:1.25rem;">
             Order: <strong id="processing-ref">—</strong> &nbsp;·&nbsp; Phone: <strong id="processing-phone-masked">—</strong> &nbsp;·&nbsp; Amount: <strong id="processing-amount">KES 8,500</strong>
           </div>
-          <div style="width:100%;background:#E8E3D5;border-radius:99px;height:4px;overflow:hidden;max-width:320px;margin:0 auto 1.75rem;">
-            <div id="progress-bar" style="height:100%;background:var(--primary, #2563EB);border-radius:99px;width:0;transition:width 90s linear;"></div>
+          <div style="width:100%;background:#DCE2EC;border-radius:99px;height:4px;overflow:hidden;max-width:320px;margin:0 auto 1.75rem;">
+            <div id="progress-bar" style="height:100%;background:var(--primary, #1652B8);border-radius:99px;width:0;transition:width 90s linear;"></div>
           </div>
           
           <!-- Actions -->
@@ -491,8 +888,8 @@
 
           <!-- Quick Code Verification on Waiting Screen -->
           <div style="margin-top:1.25rem; padding-top:1rem; border-top:1px dashed #CBD5E1; max-width:320px; width:100%; margin-left:auto; margin-right:auto;">
-            <div style="font-size:0.8rem; font-weight:700; color:#1E1B4B; margin-bottom:4px; text-align:center;">Didn't get the phone prompt?</div>
-            <p style="font-size:0.75rem; color:#5B5882; margin-bottom:8px; text-align:center; line-height:1.3;">
+            <div style="font-size:0.8rem; font-weight:700; color:#172033; margin-bottom:4px; text-align:center;">Didn't get the phone prompt?</div>
+            <p style="font-size:0.75rem; color:#586174; margin-bottom:8px; text-align:center; line-height:1.3;">
               Enter your M-Pesa transaction code to verify instantly:
             </p>
             <div style="display:flex; gap:6px;">
@@ -506,32 +903,32 @@
 
         <!-- ── State: success ── -->
         <div id="screen-success" class="status-screen" style="display:none;">
-          <div class="status-icon" style="background:#F0FDF4;border:3px solid #16A34A;font-size:2rem;">✅</div>
+          <div class="status-icon" style="background:#DDF7EA;border:3px solid #16A34A;font-size:2rem;">✅</div>
           <div class="status-title" id="success-title" style="color:#166534;">Payment confirmed. You have been enrolled successfully.</div>
           <div class="status-sub" id="success-sub" style="margin-bottom:1.25rem;">
             You are now enrolled in <strong id="success-course-name">the course</strong>. A confirmation has been registered to your account and dispatched to our academic team.
           </div>
 
-          <div style="background:#FFFDF7;border:1px solid #E8E3D5;border-radius:14px;padding:16px 20px;margin-bottom:1.5rem;text-align:left;font-size:13.5px;width:100%;max-width:380px;margin-left:auto;margin-right:auto;">
+          <div style="background:#F6F8FC;border:1px solid #DCE2EC;border-radius:14px;padding:16px 20px;margin-bottom:1.5rem;text-align:left;font-size:13.5px;width:100%;max-width:380px;margin-left:auto;margin-right:auto;">
             <div style="display:flex;justify-content:space-between;margin-bottom:8px;">
-              <span style="color:#5B5882;">Order Reference:</span>
-              <strong id="success-ref" style="color:#1E1B4B;font-family:monospace;">—</strong>
+              <span style="color:#586174;">Order Reference:</span>
+              <strong id="success-ref" style="color:#172033;font-family:monospace;">—</strong>
             </div>
             <div style="display:flex;justify-content:space-between;margin-bottom:8px;">
-              <span style="color:#5B5882;">M-Pesa Receipt:</span>
-              <strong id="success-receipt" style="color:#2563EB;font-family:monospace;font-weight:700;">—</strong>
+              <span style="color:#586174;">M-Pesa Receipt:</span>
+              <strong id="success-receipt" style="color:#1652B8;font-family:monospace;font-weight:700;">—</strong>
             </div>
             <div style="display:flex;justify-content:space-between;margin-bottom:8px;">
-              <span style="color:#5B5882;">Payment Method:</span>
-              <strong id="success-method" style="color:#1E1B4B;font-weight:600;">—</strong>
+              <span style="color:#586174;">Payment Method:</span>
+              <strong id="success-method" style="color:#172033;font-weight:600;">—</strong>
             </div>
             <div style="display:flex;justify-content:space-between;margin-bottom:8px;">
-              <span style="color:#5B5882;">Amount Paid:</span>
+              <span style="color:#586174;">Amount Paid:</span>
               <strong id="success-amount" style="color:#166534;font-weight:700;">KES 8,500</strong>
             </div>
             <div style="display:flex;justify-content:space-between;">
-              <span style="color:#5B5882;">Date:</span>
-              <span id="success-date" style="color:#1E1B4B;font-weight:600;">—</span>
+              <span style="color:#586174;">Date:</span>
+              <span id="success-date" style="color:#172033;font-weight:600;">—</span>
             </div>
           </div>
 
@@ -539,7 +936,7 @@
             <a href="dashboard-learner.html" class="btn-enroll" style="text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;">
               🚀 Go to Learner Dashboard
             </a>
-            <a id="btn-whatsapp-receipt" href="https://wa.me/254143024416" target="_blank" rel="noopener" class="btn btn-outline" style="text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;border-color:#25D366;color:#166534;background:#F0FDF4;font-weight:700;padding:12px;">
+            <a id="btn-whatsapp-receipt" href="https://wa.me/254143024416" target="_blank" rel="noopener" class="btn btn-outline" style="text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;border-color:#25D366;color:#166534;background:#DDF7EA;font-weight:700;padding:12px;">
               💬 WhatsApp Confirmation (0143 024 416)
             </a>
           </div>
@@ -547,16 +944,16 @@
 
         <!-- ── State: failed / cancelled / timeout ── -->
         <div id="screen-error" class="status-screen" style="display:none;">
-          <div class="status-icon" style="background:#FEF2F2;border:3px solid #DC2626;font-size:2rem;">❌</div>
-          <div class="status-title" style="color:#DC2626;" id="error-title">Payment Unsuccessful</div>
+          <div class="status-icon" style="background:#FDE8E8;border:3px solid #C93636;font-size:2rem;">❌</div>
+          <div class="status-title" style="color:#C93636;" id="error-title">Payment Unsuccessful</div>
           <div class="status-sub" id="error-sub">
             We could not confirm the payment. No enrolment has been activated. Please try again or select another payment method.
           </div>
           <div class="status-ref" id="error-ref" style="display:none;margin-bottom:1.25rem;">Order: <strong></strong></div>
           <button class="btn-enroll" onclick="retryCheckout()" style="margin-top:0.5rem;max-width:320px;width:100%;">Try Again</button>
           <button class="btn-secondary-outline" onclick="window.location.href='courses.html'" style="max-width:320px;width:100%;margin-top:8px;">Browse Courses</button>
-          <p style="font-size:0.8rem;color:#5B5882;margin-top:1.25rem;">
-            Need help? <a href="contact.html" style="color:#2563EB;font-weight:600;">Contact support</a> with your order reference.
+          <p style="font-size:0.8rem;color:#586174;margin-top:1.25rem;">
+            Need help? <a href="contact.html" style="color:#1652B8;font-weight:600;">Contact support</a> with your order reference.
           </p>
         </div>
 
@@ -617,7 +1014,7 @@
 
 <script src="js/main.js?v=19.0"></script>
 <script src="js/auth.js?v=19.0"></script>
-<script src="js/courses.js?v=19.0"></script>
+<script src="js/courses.js?v=2026.35"></script>
 <script src="js/checkout-engine.js?v=19.0"></script>
 <script src="js/form-validator.js"></script>
 <script>
@@ -766,7 +1163,7 @@ function renderState(state) {
       const maskedEl = document.getElementById('processing-phone-masked');
       if (maskedEl) maskedEl.textContent = masked;
       document.getElementById('processing-sub').innerHTML =
-        `We are confirming your payment. Please do not refresh or close this page.<br><small style="color:#5B5882;display:block;margin-top:6px;">Prompt sent to <strong>${masked}</strong></small>`;
+        `We are confirming your payment. Please do not refresh or close this page.<br><small style="color:#586174;display:block;margin-top:6px;">Prompt sent to <strong>${masked}</strong></small>`;
     }
 
     // Cooldown button handling
@@ -1156,7 +1553,7 @@ function retryCheckout() {
 </script>
   <script src="js/chat-config.js?v=19.0"></script>
   <script src="js/live-chat.js?v=19.0"></script>
-  <script src="js/site-header.js?v=2026.10" defer></script>
+  <script src="js/site-header.js?v=2026.35" defer></script>
   <script>document.addEventListener('DOMContentLoaded', () => { if (typeof window.updateAuthUI === 'function') window.updateAuthUI(); });</script>
 </body>
 </html>

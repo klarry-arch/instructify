@@ -331,18 +331,20 @@ window.renderCourseCard = function(course) {
   const origPriceStr = course.originalPrice ? `KES ${typeof course.originalPrice === 'number' ? course.originalPrice.toLocaleString() : course.originalPrice}` : '';
 
   const CATEGORY_MAP = {
-    'EdTech & Smart Learning': { theme: 'edtech', color: '#1D4ED8', bg: '#EFF6FF', border: '#BFDBFE', icon: '🎒' },
-    'ICT': { theme: 'ict', color: '#4338CA', bg: '#EEF2FF', border: '#C7D2FE', icon: '💻' },
-    'Digital Skills': { theme: 'digital', color: '#047857', bg: '#ECFDF5', border: '#A7F3D0', icon: '🎓' },
-    'Curriculum': { theme: 'curriculum', color: '#15803D', bg: '#F0FDF4', border: '#BBF7D0', icon: '📗' },
-    'AI & Tech': { theme: 'ai', color: '#6D28D9', bg: '#F5F3FF', border: '#DDD6FE', icon: '🤖' },
-    'Pedagogy': { theme: 'pedagogy', color: '#B45309', bg: '#FFFBEB', border: '#FDE68A', icon: '🌐' },
-    'Leadership': { theme: 'leadership', color: '#0F4C81', bg: '#F0F7FF', border: '#BAE6FD', icon: '🏛️' },
-    'Assessment': { theme: 'assessment', color: '#BE123C', bg: '#FFF1F2', border: '#FECDD3', icon: '🧠' },
-    'CPD': { theme: 'cpd', color: '#0F766E', bg: '#F0FDFA', border: '#99F6E4', icon: '🏆' }
+    'EdTech & Smart Learning': { theme: 'ict', color: '#0F766E', bg: '#CFFAFE', border: '#A5F3FC', icon: '' },
+    'ICT': { theme: 'ict', color: '#0F766E', bg: '#CFFAFE', border: '#A5F3FC', icon: '' },
+    'Digital Skills': { theme: 'digital', color: '#1652B8', bg: '#DCEAFF', border: '#C2DAFF', icon: '' },
+    'Curriculum': { theme: 'curriculum', color: '#16875B', bg: '#DDF7EA', border: '#A7E4C8', icon: '' },
+    'AI & Tech': { theme: 'ai', color: '#6B21A8', bg: '#F3E8FF', border: '#E9D5FF', icon: '' },
+    'Pedagogy': { theme: 'digital', color: '#1652B8', bg: '#DCEAFF', border: '#C2DAFF', icon: '' },
+    'Leadership': { theme: 'leadership', color: '#92400E', bg: '#FEF3C7', border: '#FDE68A', icon: '' },
+    'Assessment': { theme: 'assessment', color: '#16875B', bg: '#DDF7EA', border: '#A7E4C8', icon: '' },
+    'CPD': { theme: 'cpd', color: '#1652B8', bg: '#F1F6FF', border: '#DCEAFF', icon: '' }
   };
 
-  const cat = CATEGORY_MAP[course.category] || { theme: 'default', color: '#1D4ED8', bg: '#EFF6FF', border: '#BFDBFE', icon: '📚' };
+  const cat = isFreeCourse
+    ? { theme: 'free', color: '#126A49', bg: '#DDF7EA', border: '#A7E4C8', icon: '' }
+    : (CATEGORY_MAP[course.category] || { theme: 'default', color: '#1652B8', bg: '#DCEAFF', border: '#C2DAFF', icon: '' });
   const topics = Array.isArray(course.outcomes) && course.outcomes.length > 0
     ? course.outcomes.slice(0, 4)
     : ['Competency-based digital pedagogy', 'Practical classroom implementation', 'Reflective portfolio building'];
@@ -360,7 +362,7 @@ window.renderCourseCard = function(course) {
       <!-- Thumbnail Area -->
       <div class="lms-course-thumb-box">
         <img src="${course.image}" alt="${course.title}" class="lms-course-thumb-img" loading="lazy" 
-             onerror="this.parentElement.style.background='linear-gradient(135deg,#1E3A8A,#2563EB)';this.style.display='none'">
+             onerror="this.parentElement.style.background='linear-gradient(135deg,#1E3A8A,#1652B8)';this.style.display='none'">
         <span class="lms-course-category-badge" style="color:${cat.color}; background:${cat.bg}; border:1px solid ${cat.border};">
           ${cat.icon} ${course.category}
         </span>

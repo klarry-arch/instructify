@@ -10,19 +10,19 @@
   <link rel="icon" href="assets/images/instructify-logo.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   
   <!-- Base stylesheets from Instructify Kenya design system -->
-  <link rel="stylesheet" href="css/global.css?v=2026.30">
+  <link rel="stylesheet" href="css/global.css?v=2026.35">
   <link rel="stylesheet" href="css/animations.css?v=2026.6">
-  <link rel="stylesheet" href="css/components.css?v=2026.26">
+  <link rel="stylesheet" href="css/components.css?v=2026.35">
   <link rel="stylesheet" href="css/homepage.css?v=2026.6">
   <link rel="stylesheet" href="css/live-chat.css?v=2026.6">
   
   <!-- Jumuishi Hub canonical extension styles — v3.5 Centered Icons & Catchy Card Suite -->
-  <link rel="stylesheet" href="css/jumuishi.css?v=2026.34">
-  <link rel="stylesheet" href="css/site-header.css?v=2026.32">
-  <link rel="stylesheet" href="css/site-footer.css?v=2026.30">
+  <link rel="stylesheet" href="css/jumuishi.css?v=2026.35">
+  <link rel="stylesheet" href="css/site-header.css?v=2026.35">
+  <link rel="stylesheet" href="css/site-footer.css?v=2026.35">
 </head>
 <body>
 
@@ -109,14 +109,27 @@
 <!-- ============================================================
        ANNOUNCEMENT BAR & UNIFIED STICKY HEADER
        ============================================================ -->
-  <aside class="announcement-bar" role="complementary" aria-label="Announcement">
+  <aside class="announcement-bar" role="complementary" aria-label="2026 Intake Announcement">
     <div class="home-container">
       <div class="announcement-content">
-        <span class="announcement-badge">2026 INTAKE OPEN</span>
         <span class="announcement-text">
-          Booking Open: On-Site Digital Skills &amp; AI Workshops for Kenyan Schools across all 47 counties.
+          2026 Intake Open &mdash; On-site Digital Skills and AI Workshops Across Kenya
         </span>
-        <a href="index.html#training-request" class="announcement-link">Book School Training &rarr;</a>
+        <a href="tel:+254143024416" class="announcement-phone" aria-label="Call Instructify Kenya on +254 143 024 416">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+          </svg>
+          <span>+254 143 024 416</span>
+        </a>
+        <a href="index.html#training-request" class="announcement-link">
+          <span>Book School Training</span>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
       </div>
     </div>
   </aside>
@@ -127,58 +140,73 @@
 
         <!-- Brand Logo -->
         <a href="index.html" class="brand-link" aria-label="Instructify Kenya Homepage">
-          <img
-            src="assets/images/instructify-kenya-logo.png"
-            alt="Instructify Kenya Logo"
-            class="brand-logo-img"
-            width="160"
-            height="38"
-          >
+          <img src="assets/images/instructify-kenya-logo.png" alt="Instructify Kenya Logo" class="brand-logo-img"
+            width="168" height="40">
         </a>
 
         <!-- Desktop Navigation Links -->
         <nav class="desktop-nav" aria-label="Primary Navigation">
           <ul class="header-nav-links">
-            <li class="header-nav-item"><a href="index.html" class="header-nav-link">Home</a></li>
-            <li class="header-nav-item"><a href="about.html" class="header-nav-link">About Us</a></li>
+            <li class="header-nav-item">
+              <a href="index.html" class="header-nav-link">Home</a>
+            </li>
+
+            <li class="header-nav-item">
+              <a href="about.html" class="header-nav-link">About</a>
+            </li>
+
+            <!-- Courses Dropdown -->
             <li class="header-nav-item nav-has-dropdown">
-              <button type="button" class="nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true" aria-controls="nav-menu-courses">
+              <button type="button" class="nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true"
+                aria-controls="nav-menu-courses">
                 <span>Courses</span>
-                <svg class="nav-dropdown-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <svg class="nav-dropdown-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
+                  aria-hidden="true">
                   <polyline points="6 9 12 15 18 9"></polyline>
                 </svg>
               </button>
               <div id="nav-menu-courses" class="nav-dropdown-panel" role="menu">
                 <a href="courses.html?category=AI" class="nav-dropdown-item" role="menuitem">
-                  <span class="nav-dropdown-icon" aria-hidden="true">🤖</span>
+                  <span class="nav-dropdown-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3L12 3z"/></svg>
+                  </span>
                   <span class="nav-dropdown-meta">
                     <span class="nav-dropdown-title">AI for Educators</span>
-                    <span class="nav-dropdown-desc">Practical generative AI prompts, lesson design &amp; assessments</span>
+                    <span class="nav-dropdown-desc">Practical generative AI lesson design &amp; assessments</span>
                   </span>
                 </a>
                 <a href="courses.html?category=Digital" class="nav-dropdown-item" role="menuitem">
-                  <span class="nav-dropdown-icon" aria-hidden="true">💻</span>
+                  <span class="nav-dropdown-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
+                  </span>
                   <span class="nav-dropdown-meta">
-                    <span class="nav-dropdown-title">Digital Skills</span>
-                    <span class="nav-dropdown-desc">Core digital literacy, Microsoft 365 &amp; online safety</span>
+                    <span class="nav-dropdown-title">Digital Skills &amp; Microsoft 365</span>
+                    <span class="nav-dropdown-desc">Core digital literacy, productivity &amp; online safety</span>
                   </span>
                 </a>
                 <a href="courses.html?category=ICT" class="nav-dropdown-item" role="menuitem">
-                  <span class="nav-dropdown-icon" aria-hidden="true">🖥️</span>
+                  <span class="nav-dropdown-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                  </span>
                   <span class="nav-dropdown-meta">
                     <span class="nav-dropdown-title">ICT Integration</span>
                     <span class="nav-dropdown-desc">Smart classrooms, ClassVR &amp; blended instruction</span>
                   </span>
                 </a>
-                <a href="cpd-registration.html" class="nav-dropdown-item" role="menuitem">
-                  <span class="nav-dropdown-icon" aria-hidden="true">🎓</span>
+                <a href="courses.html?category=Curriculum" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dropdown-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg>
+                  </span>
                   <span class="nav-dropdown-meta">
-                    <span class="nav-dropdown-title">CPD Programmes</span>
-                    <span class="nav-dropdown-desc">Professional Development &amp; CBC Teacher Registration</span>
+                    <span class="nav-dropdown-title">CBC &amp; Assessment</span>
+                    <span class="nav-dropdown-desc">Competency rubrics, learner portfolios &amp; CPD</span>
                   </span>
                 </a>
                 <a href="courses.html?category=Leadership" class="nav-dropdown-item" role="menuitem">
-                  <span class="nav-dropdown-icon" aria-hidden="true">🏛️</span>
+                  <span class="nav-dropdown-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4"/></svg>
+                  </span>
                   <span class="nav-dropdown-meta">
                     <span class="nav-dropdown-title">School Leadership</span>
                     <span class="nav-dropdown-desc">Institutional digital strategy &amp; management tracks</span>
@@ -186,34 +214,114 @@
                 </a>
                 <div class="nav-dropdown-divider"></div>
                 <a href="courses.html" class="nav-dropdown-item" role="menuitem">
-                  <span class="nav-dropdown-icon" aria-hidden="true">📚</span>
+                  <span class="nav-dropdown-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                  </span>
                   <span class="nav-dropdown-meta">
-                    <span class="nav-dropdown-title">Browse All Courses &rarr;</span>
-                    <span class="nav-dropdown-desc">Explore free and paid certificate programmes</span>
+                    <span class="nav-dropdown-title">Explore All Courses &rarr;</span>
+                    <span class="nav-dropdown-desc">Browse free access and CPD certificate programmes</span>
                   </span>
                 </a>
               </div>
             </li>
-            <li class="header-nav-item"><a href="jumuishi-learning-hub.html" class="header-nav-link active" aria-current="page">Jumuishi Hub</a></li>
+
+            <!-- Training Programmes Dropdown -->
             <li class="header-nav-item nav-has-dropdown">
-              <button type="button" class="nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true" aria-controls="nav-menu-resources">
+              <button type="button" class="nav-dropdown-trigger active" aria-expanded="false" aria-haspopup="true" aria-controls="nav-menu-training">
+                <span>Training Programmes</span>
+                <svg class="nav-dropdown-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
+                  aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+              <div id="nav-menu-training" class="nav-dropdown-panel" role="menu">
+                <a href="schools.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dropdown-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                  </span>
+                  <span class="nav-dropdown-meta">
+                    <span class="nav-dropdown-title">On-Site School Workshops</span>
+                    <span class="nav-dropdown-desc">Customised staff training delivered across all 47 counties</span>
+                  </span>
+                </a>
+                <a href="consultancy.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dropdown-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4"/></svg>
+                  </span>
+                  <span class="nav-dropdown-meta">
+                    <span class="nav-dropdown-title">Institutional Consultancy</span>
+                    <span class="nav-dropdown-desc">ICT strategy, smart classrooms &amp; curriculum advisory</span>
+                  </span>
+                </a>
+                <a href="jumuishi-learning-hub.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dropdown-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+                  </span>
+                  <span class="nav-dropdown-meta">
+                    <span class="nav-dropdown-title">Jumuishi Learning Hub</span>
+                    <span class="nav-dropdown-desc">Inclusive CBC education &amp; accessible learning studio</span>
+                  </span>
+                </a>
+                <a href="cpd-registration.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dropdown-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                  </span>
+                  <span class="nav-dropdown-meta">
+                    <span class="nav-dropdown-title">CPD Registration</span>
+                    <span class="nav-dropdown-desc">Structured teacher professional development cohorts</span>
+                  </span>
+                </a>
+                <a href="coding-bootcamp.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dropdown-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                  </span>
+                  <span class="nav-dropdown-meta">
+                    <span class="nav-dropdown-title">Coding Boot Camp <span class="nav-badge-new">New</span></span>
+                    <span class="nav-dropdown-desc">Hands-on coding &amp; digital creativity intake</span>
+                  </span>
+                </a>
+                <div class="nav-dropdown-divider"></div>
+                <a href="index.html#training-request" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dropdown-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                  </span>
+                  <span class="nav-dropdown-meta">
+                    <span class="nav-dropdown-title">Request a Proposal &rarr;</span>
+                    <span class="nav-dropdown-desc">Book tailored training for your school or team</span>
+                  </span>
+                </a>
+              </div>
+            </li>
+
+            <!-- Resources Dropdown (with Nested Podcast Sub-Menu) -->
+            <li class="header-nav-item nav-has-dropdown">
+              <button type="button" class="nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true"
+                aria-controls="nav-menu-resources">
                 <span>Resources</span>
-                <svg class="nav-dropdown-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <svg class="nav-dropdown-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
+                  aria-hidden="true">
                   <polyline points="6 9 12 15 18 9"></polyline>
                 </svg>
               </button>
               <div id="nav-menu-resources" class="nav-dropdown-panel" role="menu">
                 <a href="blog.html" class="nav-dropdown-item" role="menuitem">
-                  <span class="nav-dropdown-icon" aria-hidden="true">📰</span>
+                  <span class="nav-dropdown-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                  </span>
                   <span class="nav-dropdown-meta">
                     <span class="nav-dropdown-title">Blog &amp; Articles</span>
                     <span class="nav-dropdown-desc">Practical insights on AI, CBC &amp; Kenyan classrooms</span>
                   </span>
                 </a>
+
                 <div class="nav-dropdown-has-sub">
                   <div class="nav-dropdown-sub-row">
                     <a href="podcast.html" class="nav-dropdown-item nav-dropdown-sub-link" role="menuitem">
-                      <span class="nav-dropdown-icon" aria-hidden="true">🎙️</span>
+                      <span class="nav-dropdown-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/></svg>
+                      </span>
                       <span class="nav-dropdown-meta">
                         <span class="nav-dropdown-title">Podcast <span class="nav-badge-new">New</span></span>
                         <span class="nav-dropdown-desc">Digital literacy, safe internet, data privacy &amp; citizenship</span>
@@ -231,42 +339,54 @@
                   <div id="nav-submenu-podcast" class="nav-submenu-panel" role="menu" aria-label="Podcast Focus Areas">
                     <div class="nav-submenu-header">Podcast Focus Areas</div>
                     <a href="podcast.html" class="nav-dropdown-item" role="menuitem">
-                      <span class="nav-dropdown-icon" aria-hidden="true">🎧</span>
+                      <span class="nav-dropdown-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/></svg>
+                      </span>
                       <span class="nav-dropdown-meta">
                         <span class="nav-dropdown-title">All Podcast Episodes</span>
                         <span class="nav-dropdown-desc">Full Digital Literacy &amp; Online Safety series</span>
                       </span>
                     </a>
                     <a href="podcast.html?category=Digital%20Literacy#episode-library" class="nav-dropdown-item" role="menuitem">
-                      <span class="nav-dropdown-icon" aria-hidden="true">💡</span>
+                      <span class="nav-dropdown-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                      </span>
                       <span class="nav-dropdown-meta">
                         <span class="nav-dropdown-title">Digital Literacy Skills</span>
                         <span class="nav-dropdown-desc">Core digital fluency, cloud skills &amp; CBC readiness</span>
                       </span>
                     </a>
                     <a href="podcast.html?category=Safe%20Internet#episode-library" class="nav-dropdown-item" role="menuitem">
-                      <span class="nav-dropdown-icon" aria-hidden="true">🛡️</span>
+                      <span class="nav-dropdown-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+                      </span>
                       <span class="nav-dropdown-meta">
                         <span class="nav-dropdown-title">Safe Internet Use</span>
-                        <span class="nav-dropdown-desc">Child online protection, scams &amp; cyberbullying defense</span>
+                        <span class="nav-dropdown-desc">Child online protection, scams &amp; cyberbullying defence</span>
                       </span>
                     </a>
                     <a href="podcast.html?category=Data%20Privacy#episode-library" class="nav-dropdown-item" role="menuitem">
-                      <span class="nav-dropdown-icon" aria-hidden="true">🔐</span>
+                      <span class="nav-dropdown-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                      </span>
                       <span class="nav-dropdown-meta">
                         <span class="nav-dropdown-title">Data Privacy &amp; Protection</span>
                         <span class="nav-dropdown-desc">ODPC compliance, learner records &amp; password hygiene</span>
                       </span>
                     </a>
                     <a href="podcast.html?category=Digital%20Citizenship#episode-library" class="nav-dropdown-item" role="menuitem">
-                      <span class="nav-dropdown-icon" aria-hidden="true">🌍</span>
+                      <span class="nav-dropdown-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                      </span>
                       <span class="nav-dropdown-meta">
                         <span class="nav-dropdown-title">Digital Citizenship</span>
                         <span class="nav-dropdown-desc">Online ethics, empathy &amp; positive digital footprints</span>
                       </span>
                     </a>
                     <a href="podcast.html?category=Media%20Literacy#episode-library" class="nav-dropdown-item" role="menuitem">
-                      <span class="nav-dropdown-icon" aria-hidden="true">🔍</span>
+                      <span class="nav-dropdown-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                      </span>
                       <span class="nav-dropdown-meta">
                         <span class="nav-dropdown-title">Media Literacy &amp; AI Safety</span>
                         <span class="nav-dropdown-desc">Fact-checking, misinformation &amp; deepfake awareness</span>
@@ -274,65 +394,94 @@
                     </a>
                   </div>
                 </div>
+
                 <a href="resources.html#guides" class="nav-dropdown-item" role="menuitem">
-                  <span class="nav-dropdown-icon" aria-hidden="true">📘</span>
+                  <span class="nav-dropdown-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                  </span>
                   <span class="nav-dropdown-meta">
-                    <span class="nav-dropdown-title">Teaching Guides</span>
-                    <span class="nav-dropdown-desc">Structured CBC lesson planning &amp; smart classroom toolkits</span>
+                    <span class="nav-dropdown-title">Teaching Guides &amp; Downloads</span>
+                    <span class="nav-dropdown-desc">CBC lesson templates, rubrics &amp; educator toolkits</span>
                   </span>
                 </a>
-                <a href="resources.html#downloads" class="nav-dropdown-item" role="menuitem">
-                  <span class="nav-dropdown-icon" aria-hidden="true">⬇️</span>
-                  <span class="nav-dropdown-meta">
-                    <span class="nav-dropdown-title">Downloads</span>
-                    <span class="nav-dropdown-desc">Classroom rubrics, templates &amp; offline handouts</span>
+                <a href="verify.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dropdown-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m9 12 2 2 4-4"/></svg>
                   </span>
-                </a>
-                <a href="resources.html" class="nav-dropdown-item" role="menuitem">
-                  <span class="nav-dropdown-icon" aria-hidden="true">🛠️</span>
                   <span class="nav-dropdown-meta">
-                    <span class="nav-dropdown-title">Digital Tools Hub</span>
-                    <span class="nav-dropdown-desc">Curated EdTech tools and educator resource library</span>
-                  </span>
-                </a>
-                <a href="coding-bootcamp" class="nav-dropdown-item" role="menuitem">
-                  <span class="nav-dropdown-icon" aria-hidden="true">🚀</span>
-                  <span class="nav-dropdown-meta">
-                    <span class="nav-dropdown-title">Coding Boot Camp <span class="nav-badge-new">New</span></span>
-                    <span class="nav-dropdown-desc">Hands-on coding and digital creativity intake</span>
+                    <span class="nav-dropdown-title">Verify Certificate</span>
+                    <span class="nav-dropdown-desc">Check official Instructify CPD credential codes</span>
                   </span>
                 </a>
               </div>
             </li>
-            <li class="header-nav-item"><a href="contact.html" class="header-nav-link">Contact</a></li>
+
+            <li class="header-nav-item">
+              <a href="contact.html" class="header-nav-link">Contact</a>
+            </li>
           </ul>
         </nav>
 
-        <!-- Header Actions -->
+        <!-- Header Right Actions (Auth-aware via js/auth.js) -->
         <div class="header-actions">
-          <a href="tel:+254143024416" class="header-phone-link" aria-label="Call Instructify Kenya">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
-            </svg>
-            <span>+254 143 024 416</span>
+          <a href="login.html" id="nav-login-btn" class="nav-login-btn">Log In</a>
+
+          <div id="nav-user-menu" class="nav-user-menu nav-has-dropdown">
+            <button type="button" class="nav-user-trigger" aria-expanded="false" aria-haspopup="true"
+              aria-controls="nav-user-dropdown">
+              <span id="nav-user-avatar" class="nav-user-avatar">IK</span>
+              <span id="nav-user-name">Account</span>
+              <svg class="nav-dropdown-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
+                aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div id="nav-user-dropdown" class="nav-dropdown-panel align-right" role="menu">
+              <a href="courses.html?tab=my-learning" class="nav-dropdown-item" role="menuitem">
+                <span class="nav-dropdown-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                </span>
+                <span class="nav-dropdown-meta">
+                  <span class="nav-dropdown-title">My Courses &amp; Dashboard</span>
+                  <span class="nav-dropdown-desc">Continue enrolled courses &amp; progress</span>
+                </span>
+              </a>
+              <a href="verify.html" class="nav-dropdown-item" role="menuitem">
+                <span class="nav-dropdown-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m9 12 2 2 4-4"/></svg>
+                </span>
+                <span class="nav-dropdown-meta">
+                  <span class="nav-dropdown-title">Verify Certificate</span>
+                  <span class="nav-dropdown-desc">Check CPD credential codes</span>
+                </span>
+              </a>
+              <div class="nav-dropdown-divider"></div>
+              <button type="button" class="nav-dropdown-item" role="menuitem"
+                onclick="if(window.logout) window.logout();"
+                style="width:100%; border:none; background:transparent; cursor:pointer; text-align:left;">
+                <span class="nav-dropdown-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="#C93636" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+                </span>
+                <span class="nav-dropdown-meta">
+                  <span class="nav-dropdown-title" style="color:#C93636;">Log Out</span>
+                </span>
+              </button>
+            </div>
+          </div>
+
+          <a href="courses.html" class="btn-primary-orange">
+            <span>Explore Courses</span>
           </a>
 
-          <a href="index.html#training-request" class="btn-primary-orange">
-            <span>Book School Training</span>
-          </a>
-
-          <!-- Mobile Hamburger Toggle Button -->
-          <button
-            type="button"
-            class="mobile-nav-toggle"
-            aria-label="Open navigation menu"
-            aria-expanded="false"
-            aria-controls="mobile-nav-drawer"
-          >
-            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <line x1="3" y1="6" x2="21" y2="6"/>
-              <line x1="3" y1="12" x2="21" y2="12"/>
-              <line x1="3" y1="18" x2="21" y2="18"/>
+          <!-- Mobile Hamburger Toggle (< 900px) -->
+          <button type="button" class="mobile-nav-toggle" aria-label="Open navigation menu" aria-expanded="false"
+            aria-controls="mobile-nav-drawer">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="18" x2="21" y2="18" />
             </svg>
           </button>
         </div>
@@ -345,14 +494,15 @@
   <div id="mobile-nav-drawer" class="mobile-drawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
     <div class="mobile-drawer-top">
       <a href="index.html" class="brand-link" aria-label="Instructify Kenya Homepage">
-        <img src="assets/images/instructify-kenya-logo.png" alt="Instructify Kenya Logo" class="brand-logo-img" width="144" height="34">
+        <img src="assets/images/instructify-kenya-logo.png" alt="Instructify Kenya Logo" class="brand-logo-img"
+          width="152" height="36">
       </a>
       <button type="button" class="mobile-drawer-close" aria-label="Close navigation menu">&times;</button>
     </div>
 
     <nav class="mobile-drawer-links" aria-label="Mobile Drawer Navigation">
       <a href="index.html" class="mobile-drawer-link">Home</a>
-      <a href="about.html" class="mobile-drawer-link">About Us</a>
+      <a href="about.html" class="mobile-drawer-link">About</a>
 
       <div class="mobile-accordion-group">
         <button type="button" class="mobile-accordion-trigger" aria-expanded="false" aria-controls="mobile-acc-courses">
@@ -362,17 +512,30 @@
         <div id="mobile-acc-courses" class="mobile-accordion-panel">
           <a href="courses.html" class="mobile-sub-link">All Courses Catalogue</a>
           <a href="courses.html?category=AI" class="mobile-sub-link">AI for Educators</a>
-          <a href="courses.html?category=Digital" class="mobile-sub-link">Digital Skills</a>
+          <a href="courses.html?category=Digital" class="mobile-sub-link">Digital Skills &amp; Microsoft 365</a>
           <a href="courses.html?category=ICT" class="mobile-sub-link">ICT Integration</a>
-          <a href="cpd-registration.html" class="mobile-sub-link">CPD Programmes</a>
+          <a href="courses.html?category=Curriculum" class="mobile-sub-link">CBC &amp; Assessment</a>
           <a href="courses.html?category=Leadership" class="mobile-sub-link">School Leadership</a>
         </div>
       </div>
 
-      <a href="jumuishi-learning-hub.html" class="mobile-drawer-link active" aria-current="page">Jumuishi Hub</a>
+      <div class="mobile-accordion-group">
+        <button type="button" class="mobile-accordion-trigger" aria-expanded="false" aria-controls="mobile-acc-training">
+          <span>Training Programmes</span>
+          <span aria-hidden="true">+</span>
+        </button>
+        <div id="mobile-acc-training" class="mobile-accordion-panel">
+          <a href="schools.html" class="mobile-sub-link">On-Site School Workshops</a>
+          <a href="consultancy.html" class="mobile-sub-link">Institutional Consultancy</a>
+          <a href="jumuishi-learning-hub.html" class="mobile-sub-link">Jumuishi Learning Hub</a>
+          <a href="cpd-registration.html" class="mobile-sub-link">CPD Programmes</a>
+          <a href="coding-bootcamp.html" class="mobile-sub-link">Coding Boot Camp</a>
+        </div>
+      </div>
 
       <div class="mobile-accordion-group">
-        <button type="button" class="mobile-accordion-trigger" aria-expanded="false" aria-controls="mobile-acc-resources">
+        <button type="button" class="mobile-accordion-trigger" aria-expanded="false"
+          aria-controls="mobile-acc-resources">
           <span>Resources</span>
           <span aria-hidden="true">+</span>
         </button>
@@ -381,7 +544,7 @@
           <div class="mobile-sub-accordion-group">
             <button type="button" class="mobile-accordion-trigger mobile-sub-accordion-trigger" aria-expanded="false"
               aria-controls="mobile-acc-podcast">
-              <span>🎙️ Podcast</span>
+              <span>Podcast</span>
               <span aria-hidden="true">+</span>
             </button>
             <div id="mobile-acc-podcast" class="mobile-accordion-panel mobile-sub-accordion-panel">
@@ -393,20 +556,19 @@
               <a href="podcast.html?category=Media%20Literacy#episode-library" class="mobile-sub-link">Media Literacy &amp; AI Safety</a>
             </div>
           </div>
-          <a href="resources.html#guides" class="mobile-sub-link">Teaching Guides</a>
-          <a href="resources.html#downloads" class="mobile-sub-link">Downloads &amp; Templates</a>
+          <a href="resources.html#guides" class="mobile-sub-link">Teaching Guides &amp; Downloads</a>
           <a href="resources.html" class="mobile-sub-link">Digital Tools Hub</a>
-          <a href="coding-bootcamp" class="mobile-sub-link">Coding Boot Camp (New)</a>
+          <a href="verify.html" class="mobile-sub-link">Verify Certificate</a>
         </div>
       </div>
 
-      <a href="contact.html" class="mobile-drawer-link">Contact Us</a>
+      <a href="contact.html" class="mobile-drawer-link">Contact</a>
     </nav>
 
     <div class="mobile-drawer-cta">
       <a href="courses.html" class="btn-primary-orange">Explore Courses</a>
-      <a href="index.html#training-request" class="btn-outline-navy">Book School Training</a>
-      <a href="tel:+254143024416" class="btn-outline-navy">Call +254 143 024 416</a>
+      <a href="index.html#training-request" class="btn-secondary-blue">Book School Training</a>
+      <a href="login.html" class="btn-outline-navy">Log In / Create Account</a>
     </div>
   </div>
 
@@ -1805,7 +1967,7 @@
             <div class="jum-course-lessons-viewer" id="jum-course-lessons-viewer">
               <div class="jum-viewer-header">
                 <div class="jum-viewer-title-box">
-                  <span class="jum-course-grade-badge" id="jum-viewer-course-grade" style="background:var(--color-primary, #2563EB);color:#fff;margin-bottom:8px;display:inline-flex;align-items:center;gap:6px;">Grade 3</span>
+                  <span class="jum-course-grade-badge" id="jum-viewer-course-grade" style="background:var(--color-primary, #1652B8);color:#fff;margin-bottom:8px;display:inline-flex;align-items:center;gap:6px;">Grade 3</span>
                   <h3 id="jum-viewer-course-title">CBC Grade 3: Inclusive Mathematics &amp; Numeracy</h3>
                   <p id="jum-viewer-course-desc">Foundational numeracy emphasizing concrete manipulatives and multisensory representations.</p>
                 </div>
@@ -1900,12 +2062,12 @@
 
             <div class="jum-studio-body">
               <!-- Templates Informational Header -->
-              <div style="background:linear-gradient(135deg, #F0FDFA 0%, #FFFDF7 100%);border:1.5px solid #99F6E4;border-radius:16px;padding:18px 24px;margin-bottom:24px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;">
+              <div style="background:linear-gradient(135deg, #F0FDFA 0%, #F6F8FC 100%);border:1.5px solid #99F6E4;border-radius:16px;padding:18px 24px;margin-bottom:24px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;">
                 <div>
                   <h4 style="font-family:var(--font-heading);font-size:16px;font-weight:800;color:#0F766E;margin-bottom:4px;display:flex;align-items:center;gap:6px;">
                     <span>🌟</span> Evidence-Based Inclusive Lesson Adaptation Templates
                   </h4>
-                  <p style="font-size:13.5px;color:#433F6B;margin:0;max-width:760px;line-height:1.5;">
+                  <p style="font-size:13.5px;color:#586174;margin:0;max-width:760px;line-height:1.5;">
                     Empowering special education teachers and regular classroom educators across Kenya. Select <strong>"Use in Lesson"</strong> to pre-fill AAC pointing boards, visual schedules, physical sorting trays, and UDL accommodations directly into your courses.
                   </p>
                 </div>
@@ -2024,7 +2186,7 @@
 
             <!-- Panel 1: Concrete -->
             <div class="jum-sample-tab-panel active" id="sample-panel-concrete">
-              <div class="jum-sample-block" style="background:#F0FDF4;border-color:#86EFAC;">
+              <div class="jum-sample-block" style="background:#DDF7EA;border-color:#86EFAC;">
                 <div class="jum-sample-block-title" style="color:#16A34A;">Participation Pathway: Tactile &amp; Concrete Learners</div>
                 <div class="jum-sample-block-body">
                   <p><strong>Method:</strong> The learner receives 3 chalk circles on their desk. The teacher says: <em>"Put 4 bottle tops in each circle."</em> The learner counts 4, 4, and 4 physically. To find the total, they slide all bottle tops together into the center and count 1 to 12. No pencil or abstract notation required to demonstrate concept mastery.</p>
@@ -2054,7 +2216,7 @@
 
             <!-- Panel 3: Dyslexia -->
             <div class="jum-sample-tab-panel" id="sample-panel-dyslexia" hidden>
-              <div class="jum-sample-block" style="background:#FEF9C3;border-color:#FCD34D;">
+              <div class="jum-sample-block" style="background:#FFF2B8;border-color:#FCD34D;">
                 <div class="jum-sample-block-title" style="color:#B45309;">Participation Pathway: Dyslexia &amp; Reading Scaffolds</div>
                 <div class="jum-sample-block-body">
                   <p><strong>Method:</strong> Instead of dense paragraph word problems, the task is presented with colour-coded boxes and icon labels: <strong>3 baskets &times; 4 mangoes</strong>. The teacher reads the question aloud, and the learner records the answer using a stamp or sticker rather than writing out long sentences.</p>
@@ -3441,133 +3603,148 @@
        FOOTER (INSTRUCTIFY CANONICAL EXTENDED)
        ══════════════════════════════════════════════════════════ -->
   <footer class="site-footer" id="site-footer" role="contentinfo">
-  <div class="site-footer-container">
-    <div class="footer-top-grid">
+    <div class="site-footer-container">
+      <div class="footer-top-grid">
 
-      <!-- Column 1: Brand, Purpose & Socials -->
-      <div>
-        <a href="index.html" class="footer-brand-link" aria-label="Instructify Kenya Homepage">
-          <img
-            src="assets/images/instructify-kenya-logo.png"
-            alt="Instructify Kenya Logo"
-            class="footer-brand-img"
-            width="160"
-            height="38"
-          >
-        </a>
-        <p class="footer-brand-tagline">
-          We Don’t Just Deliver Content. We Transform. We Awaken. We Ignite Purpose.
-        </p>
-        <p class="footer-brand-summary">
-          Practical digital skills, artificial intelligence training, coding boot camps, and CBC-aligned professional development for educators, schools, and learners across all 47 Kenyan counties.
-        </p>
-        <div class="footer-social-row" aria-label="Social media channels">
-          <a href="https://www.linkedin.com/company/instructifykenya" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="LinkedIn">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 8.76a1.64 1.64 0 1 0 0-3.28 1.64 1.64 0 0 0 0 3.28M7.86 18.5V10.13H5.07V18.5h2.79z"/></svg>
+        <!-- Column 1: White Logo, Mission & Socials -->
+        <div>
+          <a href="index.html" class="footer-brand-link" aria-label="Instructify Kenya Homepage">
+            <img src="assets/images/instructify-kenya-logo.png" alt="Instructify Kenya Logo" class="footer-brand-img"
+              width="168" height="40" loading="lazy">
           </a>
-          <a href="https://www.youtube.com/@instructifykenya" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="YouTube">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 15l5.19-3L10 9v6m11.56-7.83c.13.47.22 1.1.28 1.9.07.8.1 1.49.1 2.09L22 12c0 2.19-.16 3.8-.44 4.83-.25.9-.83 1.48-1.73 1.73-.47.13-1.33.22-2.65.28-1.3.07-2.49.1-3.59.1L12 22c-4.19 0-6.8-.16-7.83-.44-.9-.25-1.48-.83-1.73-1.73-.13-.47-.22-1.1-.28-1.9-.07-.8-.1-1.49-.1-2.09L2 12c0-2.19.16-3.8.44-4.83.25-.9.83-1.48 1.73-1.73.47-.13 1.33-.22 2.65-.28 1.3-.07 2.49-.1 3.59-.1L12 2c4.19 0 6.8.16 7.83.44.9.25 1.48.83 1.73 1.73z"/></svg>
-          </a>
-          <a id="footer-wa-link" href="https://wa.me/254143024416?text=Hello%20Instructify%20Kenya,%20I%20would%20like%20to%20connect." target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="WhatsApp">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
-          </a>
-          <a href="https://www.facebook.com/instructifykenya" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="Facebook">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.04c-5.5 0-10 4.49-10 10.02 0 5 3.66 9.15 8.44 9.9v-7H7.9v-2.9h2.54V9.85c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.23.19 2.23.19v2.47h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.45 2.9h-2.33v7a10 10 0 0 0 8.44-9.9c0-5.53-4.5-10.02-10-10.02Z"/></svg>
-          </a>
-          <a href="https://x.com/instructifykenya" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="X (Twitter)">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-          </a>
-          <a href="https://www.instagram.com/instructifykenya" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="Instagram">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-          </a>
-        </div>
-        <a href="contact.html" class="footer-partner-cta">Partner With Us &rarr;</a>
-      </div>
-
-      <!-- Column 2: Programmes -->
-      <div>
-        <h3 class="footer-col-title">Programmes</h3>
-        <ul class="footer-nav-list">
-          <li><a href="index.html#training-request" data-select-programme="AI for Educators">AI for Educators</a></li>
-          <li><a href="index.html#training-request" data-select-programme="Microsoft 365 for Education">Microsoft 365 for Education</a></li>
-          <li><a href="index.html#training-request" data-select-programme="Digital Teaching Skills">Digital Teaching Skills</a></li>
-          <li><a href="index.html#training-request" data-select-programme="Competency-Based Teaching and Assessment">Competency-Based Assessment</a></li>
-          <li><a href="index.html#training-request" data-select-programme="Coding and Digital Creativity">Coding &amp; STEM Creativity</a></li>
-          <li><a href="index.html#training-request" data-select-programme="School Leadership and Digital Transformation">School Leadership Track</a></li>
-          <li><a href="coding-bootcamp" class="footer-link-highlight">Coding Boot Camp <span class="footer-badge-new">NEW</span></a></li>
-        </ul>
-      </div>
-
-      <!-- Column 3: Quick Links -->
-      <div>
-        <h3 class="footer-col-title">Quick Links</h3>
-        <ul class="footer-nav-list">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About Us</a></li>
-          <li><a href="courses.html">Courses &amp; LMS</a></li>
-          <li><a href="jumuishi-learning-hub.html">Jumuishi Learning Hub</a></li>
-          <li><a href="schools.html">Schools &amp; Institutions</a></li>
-          <li><a href="resources.html">Teaching Resources</a></li>
-          <li><a href="blog.html">Knowledge Hub &amp; Blog</a></li>
-          <li><a href="podcast.html">Podcast &amp; Insights</a></li>
-          <li><a href="events.html">Events &amp; Workshops</a></li>
-          <li><a href="index.html#faq">FAQ</a></li>
-          <li><a href="contact.html">Contact Us</a></li>
-        </ul>
-      </div>
-
-      <!-- Column 4: Contact & Newsletter -->
-      <div>
-        <h3 class="footer-col-title">Contact &amp; Updates</h3>
-        <div class="footer-contact-details">
-          <div class="footer-contact-item">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
-              <circle cx="12" cy="10" r="3"/>
-            </svg>
-            <span>Nairobi, Kenya — Serving all 47 counties</span>
+          <p class="footer-brand-tagline">
+            Practical digital skills, AI and CBC professional development for Kenyan education.
+          </p>
+          <p class="footer-brand-summary">
+            Empowering teachers, school leaders, teacher trainees and organisations across all 47 Kenyan counties through hands-on courses and on-site training.
+          </p>
+          <div class="footer-social-row" aria-label="Social media channels">
+            <a href="https://www.linkedin.com/company/instructifykenya" target="_blank" rel="noopener noreferrer"
+              class="footer-social-btn" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 8.76a1.64 1.64 0 1 0 0-3.28 1.64 1.64 0 0 0 0 3.28M7.86 18.5V10.13H5.07V18.5h2.79z" />
+              </svg>
+            </a>
+            <a href="https://www.youtube.com/@instructifykenya" target="_blank" rel="noopener noreferrer"
+              class="footer-social-btn" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M10 15l5.19-3L10 9v6m11.56-7.83c.13.47.22 1.1.28 1.9.07.8.1 1.49.1 2.09L22 12c0 2.19-.16 3.8-.44 4.83-.25.9-.83 1.48-1.73 1.73-.47.13-1.33.22-2.65.28-1.3.07-2.49.1-3.59.1L12 22c-4.19 0-6.8-.16-7.83-.44-.9-.25-1.48-.83-1.73-1.73-.13-.47-.22-1.1-.28-1.9-.07-.8-.1-1.49-.1-2.09L2 12c0-2.19.16-3.8.44-4.83.25-.9.83-1.48 1.73-1.73.47-.13 1.33-.22 2.65-.28 1.3-.07 2.49-.1 3.59-.1L12 2c4.19 0 6.8.16 7.83.44.9.25 1.48.83 1.73 1.73z" />
+              </svg>
+            </a>
+            <a id="footer-wa-link"
+              href="https://wa.me/254143024416?text=Hello%20Instructify%20Kenya,%20I%20would%20like%20to%20connect."
+              target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+              </svg>
+            </a>
+            <a href="https://www.facebook.com/instructifykenya" target="_blank" rel="noopener noreferrer"
+              class="footer-social-btn" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 2.04c-5.5 0-10 4.49-10 10.02 0 5 3.66 9.15 8.44 9.9v-7H7.9v-2.9h2.54V9.85c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.23.19 2.23.19v2.47h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.45 2.9h-2.33v7a10 10 0 0 0 8.44-9.9c0-5.53-4.5-10.02-10-10.02Z" />
+              </svg>
+            </a>
+            <a href="https://x.com/instructifykenya" target="_blank" rel="noopener noreferrer" class="footer-social-btn"
+              aria-label="X (Twitter)">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+              </svg>
+            </a>
+            <a href="https://www.instagram.com/instructifykenya" target="_blank" rel="noopener noreferrer"
+              class="footer-social-btn" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+              </svg>
+            </a>
           </div>
-          <div class="footer-contact-item">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
-            </svg>
-            <a href="tel:+254143024416">+254 143 024 416</a>
-          </div>
-          <div class="footer-contact-item">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
-              <polyline points="22,6 12,13 2,6"/>
-            </svg>
-            <a href="mailto:info@instructify.co.ke">info@instructify.co.ke</a>
-          </div>
+          <a href="index.html#training-request" class="footer-partner-cta">Book School Training &rarr;</a>
         </div>
 
-        <div class="footer-newsletter-box">
-          <h4 class="footer-newsletter-title">Newsletter Signup</h4>
-          <p class="footer-newsletter-desc">Get the latest insights on educational innovation in Kenya.</p>
-          <form class="footer-newsletter-form" novalidate>
-            <input type="email" class="footer-newsletter-input" placeholder="Your email" aria-label="Your email address" required autocomplete="email">
-            <button type="submit" class="footer-newsletter-btn">Subscribe</button>
-          </form>
-          <p class="footer-newsletter-msg" role="status" aria-live="polite"></p>
+        <!-- Column 2: Courses & Training Programmes -->
+        <div>
+          <h4 class="footer-col-title">Courses &amp; Programmes</h4>
+          <ul class="footer-nav-list">
+            <li><a href="courses.html?category=AI">AI for Educators</a></li>
+            <li><a href="courses.html?category=Digital">Digital Skills &amp; Microsoft 365</a></li>
+            <li><a href="courses.html?category=ICT">ICT Integration</a></li>
+            <li><a href="courses.html?category=Curriculum">CBC &amp; Assessment</a></li>
+            <li><a href="courses.html?category=Leadership">School Leadership</a></li>
+            <li><a href="schools.html">On-Site School Training</a></li>
+            <li><a href="consultancy.html">Institutional Consultancy</a></li>
+            <li><a href="coding-bootcamp.html" class="footer-link-highlight">Coding Boot Camp <span class="footer-badge-new">New</span></a></li>
+          </ul>
         </div>
+
+        <!-- Column 3: Resources & Company -->
+        <div>
+          <h4 class="footer-col-title">Resources &amp; Company</h4>
+          <ul class="footer-nav-list">
+            <li><a href="about.html">About Instructify</a></li>
+            <li><a href="jumuishi-learning-hub.html">Jumuishi Learning Hub</a></li>
+            <li><a href="resources.html">Teaching Guides &amp; Downloads</a></li>
+            <li><a href="podcast.html">Digital Literacy Podcast</a></li>
+            <li><a href="blog.html">Blog &amp; Insights</a></li>
+            <li><a href="certification.html">CPD Certification</a></li>
+            <li><a href="verify.html">Verify Certificate</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 4: Contact & Newsletter -->
+        <div>
+          <h4 class="footer-col-title">Contact &amp; Updates</h4>
+          <div class="footer-contact-details">
+            <div class="footer-contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              <span>Nairobi, Kenya &mdash; Serving all 47 counties</span>
+            </div>
+            <div class="footer-contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+              <a href="tel:+254143024416">+254 143 024 416</a>
+            </div>
+            <div class="footer-contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+              <a href="mailto:info@instructify.co.ke">info@instructify.co.ke</a>
+            </div>
+          </div>
+
+          <div class="footer-newsletter-box">
+            <h5 class="footer-newsletter-title">Educator Briefing</h5>
+            <p class="footer-newsletter-desc">Receive practical AI prompts, CBC rubrics and workshop updates.</p>
+            <form class="footer-newsletter-form" novalidate>
+              <input type="email" class="footer-newsletter-input" placeholder="Your email"
+                aria-label="Your email address" required autocomplete="email">
+              <button type="submit" class="footer-newsletter-btn">Subscribe</button>
+            </form>
+            <p class="footer-newsletter-msg" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+
       </div>
 
+      <!-- Bottom Legal Bar -->
+      <div class="footer-bottom-bar">
+        <div>&copy; 2026 Instructify Kenya Ltd. All rights reserved.</div>
+        <div class="footer-bottom-links">
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms and Conditions</a>
+          <a href="terms.html#refund">Refund &amp; Cancellation Policy</a>
+          <a href="accessibility.html">Accessibility</a>
+        </div>
+      </div>
     </div>
-
-    <!-- Bottom Legal Bar -->
-    <div class="footer-bottom-bar">
-      <div>&copy; 2026 Instructify Kenya Ltd. All rights reserved.</div>
-      <div class="footer-bottom-links">
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms of Service</a>
-        <a href="accessibility.html">Accessibility</a>
-        <a href="verify.html">Verify Certificate</a>
-        <a href="index.html#training-request">Book School Training</a>
-      </div>
-    </div>
-  </div>
-</footer>
+  </footer>
 
   <!-- ══════════════════════════════════════════════════════════
        COURSE & LESSON STUDIO MODALS
@@ -3576,7 +3753,7 @@
   <!-- Modal 1: Choose a Template or Blank Course -->
   <div class="jum-modal-overlay" id="jum-modal-choose-template" role="dialog" aria-modal="true" aria-labelledby="jum-modal-choose-template-title">
     <div class="jum-modal" style="max-width:960px;width:95vw;">
-      <div class="jum-modal-header" style="background:linear-gradient(135deg, #0A1F6E 0%, #2563EB 50%, #0D9488 100%);color:#fff;">
+      <div class="jum-modal-header" style="background:linear-gradient(135deg, #0A1F6E 0%, #1652B8 50%, #0D9488 100%);color:#fff;">
         <div>
           <span style="font-size:11px;letter-spacing:0.08em;text-transform:uppercase;font-weight:700;color:#99F6E4;display:block;margin-bottom:2px;">Course Creation Studio</span>
           <h3 class="jum-modal-title" id="jum-modal-choose-template-title" style="color:#fff;margin:0;">
@@ -3956,13 +4133,13 @@
           </div>
 
           <!-- Lesson Selector & Quick Info Banner (Compact & Prominent) -->
-          <div style="background:linear-gradient(135deg, #F0FDF9 0%, #EFF6FF 100%);border:1.5px solid #CBD5E1;border-radius:12px;padding:14px 18px;margin-bottom:14px;">
+          <div style="background:linear-gradient(135deg, #F0FDF9 0%, #F1F6FF 100%);border:1.5px solid #CBD5E1;border-radius:12px;padding:14px 18px;margin-bottom:14px;">
             <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:10px;">
               <div style="display:flex;align-items:center;gap:10px;flex:1;min-width:280px;">
-                <label for="jum-wiz-content-lesson-select" style="font-weight:800;font-size:13.5px;color:#1E1B4B;white-space:nowrap;display:flex;align-items:center;gap:6px;">
+                <label for="jum-wiz-content-lesson-select" style="font-weight:800;font-size:13.5px;color:#172033;white-space:nowrap;display:flex;align-items:center;gap:6px;">
                   <span>📝</span> Select Lesson to Edit:
                 </label>
-                <select id="jum-wiz-content-lesson-select" class="jum-form-select" style="font-weight:700;font-size:13.5px;color:#1E1B4B;background:#FFFFFF;border:1.5px solid #94A3B8;border-radius:8px;padding:7px 12px;flex:1;">
+                <select id="jum-wiz-content-lesson-select" class="jum-form-select" style="font-weight:700;font-size:13.5px;color:#172033;background:#FFFFFF;border:1.5px solid #94A3B8;border-radius:8px;padding:7px 12px;flex:1;">
                   <!-- Populated dynamically -->
                 </select>
               </div>
@@ -3971,15 +4148,15 @@
             <!-- Lesson Quick Details Strip -->
             <div style="display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px;">
               <div>
-                <label for="jum-wiz-cur-lesson-title" style="font-size:11.5px;font-weight:700;color:#433F6B;display:block;margin-bottom:3px;">Lesson Title</label>
+                <label for="jum-wiz-cur-lesson-title" style="font-size:11.5px;font-weight:700;color:#586174;display:block;margin-bottom:3px;">Lesson Title</label>
                 <input type="text" id="jum-wiz-cur-lesson-title" class="jum-form-input" placeholder="e.g. Lesson 1: Introduction with Concrete Materials" style="font-size:13px;padding:6px 10px;background:#FFFFFF;">
               </div>
               <div>
-                <label for="jum-wiz-cur-lesson-duration" style="font-size:11.5px;font-weight:700;color:#433F6B;display:block;margin-bottom:3px;">Estimated Duration</label>
+                <label for="jum-wiz-cur-lesson-duration" style="font-size:11.5px;font-weight:700;color:#586174;display:block;margin-bottom:3px;">Estimated Duration</label>
                 <input type="text" id="jum-wiz-cur-lesson-duration" class="jum-form-input" placeholder="e.g. 35 mins" style="font-size:13px;padding:6px 10px;background:#FFFFFF;">
               </div>
               <div>
-                <label for="jum-wiz-cur-lesson-date" style="font-size:11.5px;font-weight:700;color:#433F6B;display:block;margin-bottom:3px;">Scheduled Date</label>
+                <label for="jum-wiz-cur-lesson-date" style="font-size:11.5px;font-weight:700;color:#586174;display:block;margin-bottom:3px;">Scheduled Date</label>
                 <input type="date" id="jum-wiz-cur-lesson-date" class="jum-form-input" style="font-size:13px;padding:6px 10px;background:#FFFFFF;">
               </div>
             </div>
@@ -4457,7 +4634,7 @@
   <!-- Modal 4: Course Learner Preview -->
   <div class="jum-modal-overlay" id="jum-modal-course-preview" role="dialog" aria-modal="true" aria-labelledby="jum-prev-modal-title">
     <div class="jum-modal" style="max-width:960px;width:95vw;max-height:92vh;display:flex;flex-direction:column;">
-      <div class="jum-modal-header" style="background:linear-gradient(135deg, #0A1F6E 0%, #2563EB 100%);color:#fff;">
+      <div class="jum-modal-header" style="background:linear-gradient(135deg, #0A1F6E 0%, #1652B8 100%);color:#fff;">
         <div>
           <span style="font-size:11px;letter-spacing:0.08em;text-transform:uppercase;font-weight:700;color:#99F6E4;display:block;margin-bottom:2px;">Learner-Facing Preview Mode</span>
           <h3 class="jum-modal-title" id="jum-prev-modal-title" style="color:#fff;margin:0;">
@@ -4831,15 +5008,15 @@
               <input type="radio" name="jum-pw-plan" value="single" checked style="margin-top:2px;">
               <div style="flex:1;">
                 <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:2px;">
-                  <span style="font-weight:800;font-size:14px;color:#1E1B4B;">Single Course Live License</span>
+                  <span style="font-weight:800;font-size:14px;color:#172033;">Single Course Live License</span>
                   <span class="jum-paywall-discount-badge">60% OFF GRANT</span>
                 </div>
                 <div style="display:flex;align-items:baseline;gap:8px;margin-bottom:6px;">
                   <span style="font-size:22px;font-weight:900;color:#0D9488;">KES 999</span>
                   <span style="font-size:13px;text-decoration:line-through;color:#94A3B8;">KES 2,500</span>
-                  <span style="font-size:11.5px;color:#5B5882;">one-time fee</span>
+                  <span style="font-size:11.5px;color:#586174;">one-time fee</span>
                 </div>
-                <p style="font-size:12px;color:#433F6B;margin:0;line-height:1.4;">
+                <p style="font-size:12px;color:#586174;margin:0;line-height:1.4;">
                   Lifetime hosting and verified learner access for this specific curriculum course.
                 </p>
               </div>
@@ -4850,15 +5027,15 @@
               <input type="radio" name="jum-pw-plan" value="annual" style="margin-top:2px;">
               <div style="flex:1;">
                 <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:2px;">
-                  <span style="font-weight:800;font-size:14px;color:#1E1B4B;">Annual Educator Creator Pass</span>
-                  <span style="font-size:10px;font-weight:800;background:#E0E7FF;color:#1D4ED8;padding:2px 7px;border-radius:999px;">BEST VALUE</span>
+                  <span style="font-weight:800;font-size:14px;color:#172033;">Annual Educator Creator Pass</span>
+                  <span style="font-size:10px;font-weight:800;background:#E0E7FF;color:#123F91;padding:2px 7px;border-radius:999px;">BEST VALUE</span>
                 </div>
                 <div style="display:flex;align-items:baseline;gap:8px;margin-bottom:6px;">
-                  <span style="font-size:22px;font-weight:900;color:#2563EB;">KES 2,999</span>
+                  <span style="font-size:22px;font-weight:900;color:#1652B8;">KES 2,999</span>
                   <span style="font-size:13px;text-decoration:line-through;color:#94A3B8;">KES 7,500</span>
-                  <span style="font-size:11.5px;color:#5B5882;">/ full year</span>
+                  <span style="font-size:11.5px;color:#586174;">/ full year</span>
                 </div>
-                <p style="font-size:12px;color:#433F6B;margin:0;line-height:1.4;">
+                <p style="font-size:12px;color:#586174;margin:0;line-height:1.4;">
                   Publish unlimited courses, units, and interactive quizzes across all terms.
                 </p>
               </div>
@@ -4898,11 +5075,11 @@
 
             <!-- TAB 1: M-Pesa STK Push -->
             <div class="jum-pw-tab-content active" id="jum-pw-content-mpesa">
-              <div style="background:#F0FDF4;border:1.5px solid #BBF7D0;border-radius:12px;padding:14px 16px;margin-bottom:14px;">
+              <div style="background:#DDF7EA;border:1.5px solid #BBF7D0;border-radius:12px;padding:14px 16px;margin-bottom:14px;">
                 <div style="display:flex;align-items:center;gap:8px;color:#166534;font-weight:800;font-size:13.5px;margin-bottom:4px;">
                   <span>🟢</span> Instant Daraja M-Pesa STK Prompt
                 </div>
-                <p style="font-size:12px;color:#15803D;margin:0;line-height:1.4;">
+                <p style="font-size:12px;color:#16875B;margin:0;line-height:1.4;">
                   Enter your Safaricom phone number. A pop-up prompt will appear on your phone asking for your M-Pesa PIN.
                 </p>
               </div>
@@ -4912,10 +5089,10 @@
                   Safaricom M-Pesa Phone Number <span class="required" style="color:#EF4444;">*</span>
                 </label>
                 <div style="position:relative;">
-                  <span style="position:absolute;left:12px;top:50%;transform:translateY(-50%);font-weight:700;color:#5B5882;font-size:13.5px;">+254</span>
+                  <span style="position:absolute;left:12px;top:50%;transform:translateY(-50%);font-weight:700;color:#586174;font-size:13.5px;">+254</span>
                   <input type="tel" id="jum-pw-mpesa-phone" class="jum-form-input" placeholder="712345678" style="padding-left:54px;font-weight:700;font-size:15px;letter-spacing:0.5px;" maxlength="10">
                 </div>
-                <small style="font-size:11.5px;color:#5B5882;display:block;margin-top:4px;">Format: 07XXXXXXXX or 01XXXXXXXX</small>
+                <small style="font-size:11.5px;color:#586174;display:block;margin-top:4px;">Format: 07XXXXXXXX or 01XXXXXXXX</small>
               </div>
 
               <div class="jum-form-group">
@@ -4932,7 +5109,7 @@
                   <div style="font-weight:800;font-size:13px;color:#166534;" id="jum-pw-stk-status-text">
                     Prompt sent to phone! Please enter your PIN...
                   </div>
-                  <div style="font-size:11.5px;color:#15803D;" id="jum-pw-stk-status-sub">
+                  <div style="font-size:11.5px;color:#16875B;" id="jum-pw-stk-status-sub">
                     Waiting for M-Pesa confirmation (expires in 60s)
                   </div>
                 </div>
@@ -4945,15 +5122,15 @@
 
             <!-- TAB 2: Manual Paybill / Till -->
             <div class="jum-pw-tab-content" id="jum-pw-content-manual" style="display:none;">
-              <div style="background:#FFFDF7;border:1.5px solid #CBD5E1;border-radius:12px;padding:14px 16px;margin-bottom:14px;">
-                <div style="font-weight:800;font-size:13px;color:#1E1B4B;margin-bottom:8px;">
+              <div style="background:#F6F8FC;border:1.5px solid #CBD5E1;border-radius:12px;padding:14px 16px;margin-bottom:14px;">
+                <div style="font-weight:800;font-size:13px;color:#172033;margin-bottom:8px;">
                   Instructions for Lipa na M-Pesa:
                 </div>
-                <ol style="margin:0;padding-left:18px;font-size:12.5px;color:#433F6B;line-height:1.6;">
+                <ol style="margin:0;padding-left:18px;font-size:12.5px;color:#586174;line-height:1.6;">
                   <li>Go to <strong>M-Pesa</strong> &gt; <strong>Lipa na M-Pesa</strong> &gt; <strong>Paybill</strong></li>
                   <li>Business Number: <strong style="color:#00A859;font-size:14px;">400200</strong></li>
                   <li>Account Number: <strong style="color:#0D9488;font-size:13.5px;" id="jum-pw-manual-acc">JUM-COURSE</strong></li>
-                  <li>Amount: <strong class="jum-pw-pay-amount-label" style="color:#1E1B4B;">KES 999</strong></li>
+                  <li>Amount: <strong class="jum-pw-pay-amount-label" style="color:#172033;">KES 999</strong></li>
                   <li>Enter your PIN and press Send</li>
                 </ol>
               </div>
@@ -4963,7 +5140,7 @@
                   Enter 10-Character M-Pesa Confirmation Code <span class="required" style="color:#EF4444;">*</span>
                 </label>
                 <input type="text" id="jum-pw-manual-code" class="jum-form-input" placeholder="e.g. SLK89XZ90Q" maxlength="12" style="text-transform:uppercase;font-weight:800;font-size:15px;letter-spacing:1px;">
-                <small style="font-size:11.5px;color:#5B5882;display:block;margin-top:4px;">Received in your Safaricom SMS receipt</small>
+                <small style="font-size:11.5px;color:#586174;display:block;margin-top:4px;">Received in your Safaricom SMS receipt</small>
               </div>
 
               <button type="button" class="btn-jum-primary-sm" id="jum-btn-pw-verify-manual" style="width:100%;height:44px;font-size:14.5px;margin-top:8px;">
@@ -4973,11 +5150,11 @@
 
             <!-- TAB 3: Credit / Debit Card (Paystack) -->
             <div class="jum-pw-tab-content" id="jum-pw-content-card" style="display:none;">
-              <div style="background:#EFF6FF;border:1.5px solid #BFDBFE;border-radius:12px;padding:14px 16px;margin-bottom:14px;">
-                <div style="display:flex;align-items:center;gap:8px;color:#1E40AF;font-weight:800;font-size:13px;margin-bottom:4px;">
+              <div style="background:#F1F6FF;border:1.5px solid #C2DAFF;border-radius:12px;padding:14px 16px;margin-bottom:14px;">
+                <div style="display:flex;align-items:center;gap:8px;color:#123F91;font-weight:800;font-size:13px;margin-bottom:4px;">
                   <span>💳</span> Secured by Paystack Card Gateway
                 </div>
-                <p style="font-size:12px;color:#1D4ED8;margin:0;line-height:1.4;">
+                <p style="font-size:12px;color:#123F91;margin:0;line-height:1.4;">
                   Pay securely with your Visa, Mastercard, or Bank Debit card with instant activation.
                 </p>
               </div>
@@ -4989,13 +5166,13 @@
                 <input type="email" id="jum-pw-card-email" class="jum-form-input" placeholder="educator@school.com" style="font-size:13.5px;">
               </div>
 
-              <button type="button" class="btn-jum-primary-sm" id="jum-btn-pw-trigger-card" style="width:100%;height:44px;font-size:14.5px;background:#2563EB;border-color:#2563EB;margin-top:8px;">
+              <button type="button" class="btn-jum-primary-sm" id="jum-btn-pw-trigger-card" style="width:100%;height:44px;font-size:14.5px;background:#1652B8;border-color:#1652B8;margin-top:8px;">
                 <span aria-hidden="true">🔒</span> Pay <span class="jum-pw-pay-amount-label">KES 999</span> with Card
               </button>
             </div>
 
             <!-- Security & Guarantee Badge -->
-            <div style="display:flex;align-items:center;justify-content:center;gap:12px;margin-top:14px;font-size:11.5px;color:#5B5882;">
+            <div style="display:flex;align-items:center;justify-content:center;gap:12px;margin-top:14px;font-size:11.5px;color:#586174;">
               <span>🔒 256-Bit SSL Encrypted</span>
               <span>&bull;</span>
               <span>🛡️ Official Kenyan CBC Verified</span>
@@ -5007,11 +5184,11 @@
       </div>
 
       <!-- Paywall Footer -->
-      <div class="jum-modal-footer" style="background:#FFFDF7;border-top:1px solid #E8E3D5;padding:14px 28px;display:flex;align-items:center;justify-content:space-between;">
+      <div class="jum-modal-footer" style="background:#F6F8FC;border-top:1px solid #DCE2EC;padding:14px 28px;display:flex;align-items:center;justify-content:space-between;">
         <button type="button" class="btn-jum-outline-sm" id="jum-btn-pw-keep-draft">
           Keep as Draft &amp; Pay Later
         </button>
-        <span style="font-size:12px;color:#5B5882;">
+        <span style="font-size:12px;color:#586174;">
           Course will remain saved in your drafts until published.
         </span>
       </div>
@@ -5040,14 +5217,14 @@
       <div style="padding:24px 28px;">
         
         <!-- Live Course Details Summary -->
-        <div style="background:#F0FDF4;border:1.5px solid #BBF7D0;border-radius:12px;padding:14px 18px;margin-bottom:20px;text-align:left;">
+        <div style="background:#DDF7EA;border:1.5px solid #BBF7D0;border-radius:12px;padding:14px 18px;margin-bottom:20px;text-align:left;">
           <div style="font-size:11px;font-weight:800;color:#166534;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:4px;">
             Live Course Listing
           </div>
-          <div style="font-weight:800;font-size:15px;color:#1E1B4B;" id="jum-success-course-title">
+          <div style="font-weight:800;font-size:15px;color:#172033;" id="jum-success-course-title">
             Grade 3 Mathematics: Inclusive Numeracy
           </div>
-          <div style="font-size:12px;color:#433F6B;margin-top:2px;" id="jum-success-course-receipt">
+          <div style="font-size:12px;color:#586174;margin-top:2px;" id="jum-success-course-receipt">
             Receipt: #JUM-PAY-98234 &bull; Lifetime Verified License
           </div>
         </div>
@@ -5056,7 +5233,7 @@
         <div class="jum-form-group" style="text-align:left;margin-bottom:20px;">
           <label class="jum-form-label" style="font-weight:700;">Shareable Public Course Link</label>
           <div style="display:flex;gap:8px;">
-            <input type="text" id="jum-success-course-link" class="jum-form-input" readonly style="font-size:13px;background:#FFFDF7;font-family:monospace;color:#1E1B4B;">
+            <input type="text" id="jum-success-course-link" class="jum-form-input" readonly style="font-size:13px;background:#F6F8FC;font-family:monospace;color:#172033;">
             <button type="button" class="btn-jum-primary-sm" id="jum-btn-copy-public-link" style="white-space:nowrap;">
               <span>📋</span> Copy Link
             </button>
@@ -5088,7 +5265,7 @@
   <script src="js/form-validator.js?v=19.0"></script>
   <script src="js/main.js?v=19.0"></script>
   <script src="js/auth.js?v=19.0"></script>
-  <script src="js/courses.js?v=19.0"></script>
+  <script src="js/courses.js?v=2026.35"></script>
   
   <script>
     // Navbar scroll behavior
@@ -5129,6 +5306,6 @@
   <script src="js/chat-config.js?v=19.0"></script>
   <script src="js/live-chat.js?v=19.0"></script>
 
-  <script src="js/site-header.js?v=2026.31" defer></script>
+  <script src="js/site-header.js?v=2026.35" defer></script>
 </body>
 </html>

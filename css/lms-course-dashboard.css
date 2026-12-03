@@ -1,32 +1,32 @@
 /* ============================================================
    INSTRUCTIFY KENYA — COURSE / LMS DASHBOARD STYLESHEET
    Scoped specifically to the Course & LMS Dashboard (courses.html).
-   Brand: #2563EB (Primary Blue) · #FACC15 (Action Orange) · #1E1B4B (Navy)
+   Brand: #1652B8 (Primary Blue) · #FFC928 (Action Orange) · #172033 (Navy)
    ============================================================ */
 
 /* ── LMS CSS Variables Scoped ──────────────────────────────── */
 :root {
-  --lms-primary: #1E1B4B;
+  --lms-primary: #172033;
   --lms-primary-hover: #0D1629;
-  --lms-primary-light: #EFF6FF;
-  --lms-accent: #2563EB;
-  --lms-accent-hover: #1D4ED8;
-  --lms-accent-light: rgba(37, 99, 235, 0.10);
-  --lms-navy: #1E1B4B;
-  --lms-navy-card: #1E1B4B;
-  --lms-text-main: #1E1B4B;
-  --lms-text-muted: #433F6B;
-  --lms-text-light: #5B5882;
-  --lms-border: #E8E3D5;
-  --lms-border-focus: #2563EB;
-  --lms-bg: #FFFDF7;
+  --lms-primary-light: #F1F6FF;
+  --lms-accent: #1652B8;
+  --lms-accent-hover: #123F91;
+  --lms-accent-light: rgba(22, 82, 184, 0.10);
+  --lms-navy: #172033;
+  --lms-navy-card: #172033;
+  --lms-text-main: #172033;
+  --lms-text-muted: #586174;
+  --lms-text-light: #586174;
+  --lms-border: #DCE2EC;
+  --lms-border-focus: #1652B8;
+  --lms-bg: #F6F8FC;
   --lms-card: #FFFFFF;
-  --lms-success: #2563EB;
-  --lms-warning: #FACC15;
-  --lms-purple: #2563EB;
-  --lms-shadow-sm: 0 1px 3px rgba(30, 27, 75, 0.05);
-  --lms-shadow-md: 0 4px 16px -2px rgba(30, 27, 75, 0.08);
-  --lms-shadow-lg: 0 10px 25px -3px rgba(30, 27, 75, 0.10);
+  --lms-success: #1652B8;
+  --lms-warning: #FFC928;
+  --lms-purple: #1652B8;
+  --lms-shadow-sm: 0 1px 3px rgba(20, 45, 80, 0.05);
+  --lms-shadow-md: 0 4px 16px -2px rgba(20, 45, 80, 0.08);
+  --lms-shadow-lg: 0 10px 25px -3px rgba(20, 45, 80, 0.10);
   --lms-radius-sm: 8px;
   --lms-radius-md: 12px;
   --lms-radius-lg: 16px;
@@ -40,7 +40,7 @@
   position: sticky;
   top: var(--nav-height, 72px);
   z-index: 90;
-  box-shadow: 0 2px 8px rgba(30, 27, 75, 0.03);
+  box-shadow: 0 2px 8px rgba(20, 45, 80, 0.03);
 }
 
 .lms-subnav-container {
@@ -113,7 +113,7 @@
 .lms-subnav-link.active {
   color: var(--lms-primary);
   background: var(--lms-primary-light);
-  border-color: rgba(37, 99, 235, 0.2);
+  border-color: rgba(22, 82, 184, 0.2);
 }
 
 .lms-subnav-link .badge-counter {
@@ -161,7 +161,7 @@
   width: 26px;
   height: 26px;
   border-radius: 50%;
-  background: linear-gradient(135deg, var(--lms-primary), #2563EB);
+  background: linear-gradient(135deg, var(--lms-primary), #1652B8);
   color: #FFFFFF;
   display: inline-flex;
   align-items: center;
@@ -181,7 +181,7 @@
 
 /* ── 2. Personalised Welcome Area ─────────────────────────── */
 .lms-welcome-hero {
-  background: linear-gradient(180deg, #FFFFFF 0%, #FFFDF7 100%);
+  background: linear-gradient(180deg, #FFFFFF 0%, #F6F8FC 100%);
   padding: 36px 0 36px;
   border-bottom: 1px solid var(--lms-border);
 }
@@ -281,7 +281,7 @@
 
 .lms-search-box-container:focus-within {
   border-color: var(--lms-primary);
-  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12);
+  box-shadow: 0 0 0 4px rgba(22, 82, 184, 0.12);
 }
 
 .lms-search-input-field {
@@ -297,14 +297,14 @@
 }
 
 .lms-search-input-field::placeholder {
-  color: #5B5882;
+  color: #586174;
   font-weight: 400;
 }
 
 .lms-search-clear-btn {
   background: none;
   border: none;
-  color: #5B5882;
+  color: #586174;
   font-size: 16px;
   cursor: pointer;
   padding: 4px 8px;
@@ -430,8 +430,8 @@
 .lms-quick-panel-pill {
   font-size: 11px;
   font-weight: 700;
-  color: #2563EB;
-  background: #EFF6FF;
+  color: #1652B8;
+  background: #F1F6FF;
   padding: 4px 10px;
   border-radius: 999px;
   white-space: nowrap !important;
@@ -462,14 +462,14 @@
 
 .lms-qa-button:hover {
   border-color: var(--lms-primary);
-  background: #FFFDF7;
+  background: #F6F8FC;
   transform: translateX(3px);
   box-shadow: var(--lms-shadow-sm);
 }
 
 .lms-qa-button.active {
   background: var(--lms-primary-light);
-  border-color: rgba(37, 99, 235, 0.3);
+  border-color: rgba(22, 82, 184, 0.3);
 }
 
 .lms-qa-icon-wrap {
@@ -483,8 +483,8 @@
   font-size: 18px;
 }
 
-.lms-qa-icon-orange { background: #FFF1EB; color: #FACC15; }
-.lms-qa-icon-blue   { background: #EFF6FF; color: #2563EB; }
+.lms-qa-icon-orange { background: #FFF1EB; color: #FFC928; }
+.lms-qa-icon-blue   { background: #F1F6FF; color: #1652B8; }
 .lms-qa-icon-purple { background: #F5F3FF; color: #7C3AED; }
 .lms-qa-icon-green  { background: #ECFDF5; color: #059669; }
 
@@ -512,7 +512,7 @@
   font-weight: 700;
   padding: 2px 7px;
   border-radius: 999px;
-  background: #F7F3E6;
+  background: #F1F6FF;
   color: var(--lms-text-muted);
 }
 .lms-qa-button:hover .lms-qa-badge {
@@ -528,7 +528,7 @@
 }
 
 .lms-qa-arrow {
-  color: #E8E3D5;
+  color: #DCE2EC;
   font-size: 16px;
   font-weight: 700;
   transition: transform 0.2s ease, color 0.2s ease;
@@ -542,7 +542,7 @@
 .lms-quick-resume-box {
   margin-top: 18px;
   padding: 14px 16px;
-  background: linear-gradient(135deg, #1E1B4B 0%, #1E1B4B 100%);
+  background: linear-gradient(135deg, #172033 0%, #172033 100%);
   border-radius: var(--lms-radius-md);
   color: #FFFFFF;
 }
@@ -583,7 +583,7 @@
 }
 .lms-qr-percent {
   font-size: 11px;
-  color: #5B5882;
+  color: #586174;
   font-weight: 600;
 }
 .lms-qr-btn {
@@ -591,8 +591,8 @@
   align-items: center;
   gap: 4px;
   padding: 4px 10px;
-  background: #FACC15;
-  color: #1E1B4B;
+  background: #FFC928;
+  color: #172033;
   border-radius: 6px;
   font-size: 11px;
   font-weight: 700;
@@ -685,7 +685,7 @@ section.lms-featured-card {
   position: relative;
   min-height: 340px;
   height: 100%;
-  background: #1E1B4B;
+  background: #172033;
 }
 
 section#lms-mylearning-section {
@@ -706,7 +706,7 @@ section#lms-mylearning-section {
   position: absolute;
   top: 16px;
   right: 16px;
-  background: rgba(30, 27, 75, 0.85);
+  background: rgba(20, 45, 80, 0.85);
   color: #FFFFFF;
   backdrop-filter: blur(8px);
   padding: 6px 14px;
@@ -718,7 +718,7 @@ section#lms-mylearning-section {
 /* ── 5. Academies & Learning Areas Grid ──────────────────── */
 .lms-academies-section {
   padding: 44px 0;
-  background: #FFFDF7;
+  background: #F6F8FC;
   border-top: 1px solid var(--lms-border);
   border-bottom: 1px solid var(--lms-border);
   margin-bottom: 0;
@@ -739,8 +739,8 @@ section#lms-mylearning-section {
   letter-spacing: 0.08em;
   margin-bottom: 8px;
 }
-.lms-section-tag.blue { background: #EFF6FF; color: #2563EB; }
-.lms-section-tag.orange { background: #FFF1EB; color: #FACC15; }
+.lms-section-tag.blue { background: #F1F6FF; color: #1652B8; }
+.lms-section-tag.orange { background: #FFF1EB; color: #FFC928; }
 
 .lms-section-h2 {
   font-family: var(--font-heading) !important;
@@ -766,7 +766,7 @@ section#lms-mylearning-section {
 
 .lms-academy-card {
   background: linear-gradient(180deg, #FFFFFF 0%, #FFFDF9 100%);
-  border: 1.5px solid rgba(30, 27, 75, 0.09);
+  border: 1.5px solid rgba(20, 45, 80, 0.09);
   border-radius: 20px;
   padding: 24px 20px;
   display: flex;
@@ -775,7 +775,7 @@ section#lms-mylearning-section {
   text-align: center;
   justify-content: space-between;
   cursor: pointer;
-  box-shadow: 0 4px 16px -4px rgba(30, 27, 75, 0.05), 0 10px 24px -8px rgba(37, 99, 235, 0.06);
+  box-shadow: 0 4px 16px -4px rgba(20, 45, 80, 0.05), 0 10px 24px -8px rgba(22, 82, 184, 0.06);
   transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
   position: relative;
   overflow: hidden;
@@ -787,7 +787,7 @@ section#lms-mylearning-section {
   left: 0;
   right: 0;
   height: 4px;
-  background: linear-gradient(90deg, #2563EB 0%, #60A5FA 65%, #FACC15 100%);
+  background: linear-gradient(90deg, #1652B8 0%, #60A5FA 65%, #FFC928 100%);
 }
 
 .lms-academy-card:hover {
@@ -810,7 +810,7 @@ section#lms-mylearning-section {
   justify-content: center;
   font-size: 24px;
   margin: 4px auto 14px auto;
-  box-shadow: 0 8px 18px -6px rgba(37, 99, 235, 0.22), 0 0 0 5px #EFF6FF;
+  box-shadow: 0 8px 18px -6px rgba(22, 82, 184, 0.22), 0 0 0 5px #F1F6FF;
 }
 
 .lms-academy-h3 {
@@ -835,7 +835,7 @@ section#lms-mylearning-section {
   align-items: center;
   justify-content: space-between;
   padding-top: 10px;
-  border-top: 1px solid #F7F3E6;
+  border-top: 1px solid #F1F6FF;
   font-size: 12px;
   font-weight: 600;
   color: var(--lms-primary);
@@ -888,26 +888,26 @@ section#lms-mylearning-section {
 /* ── Formal & Colourful LMS Course Card Architecture ────────── */
 .lms-course-card {
   background: #FFFFFF;
-  border: 1px solid #E8E3D5;
+  border: 1px solid #DCE2EC;
   border-radius: 18px;
   overflow: hidden;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.22s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.2s ease;
-  box-shadow: 0 4px 18px rgba(30, 27, 75, 0.05);
+  box-shadow: 0 4px 18px rgba(20, 45, 80, 0.05);
   position: relative;
   height: 100%;
 }
 
 .lms-course-card:hover {
   transform: translateY(-5px) !important;
-  box-shadow: 0 16px 36px -4px rgba(30, 27, 75, 0.12) !important;
-  border-color: #E8E3D5;
+  box-shadow: 0 16px 36px -4px rgba(20, 45, 80, 0.12) !important;
+  border-color: #DCE2EC;
 }
 
 .lms-course-card:focus-within {
-  border-color: #2563EB;
+  border-color: #1652B8;
   box-shadow: 0 0 0 3px rgba(6, 79, 193, 0.15);
 }
 
@@ -926,7 +926,7 @@ section#lms-mylearning-section {
   position: relative;
   width: 100%;
   height: 200px;
-  background: #1E1B4B;
+  background: #172033;
   overflow: hidden;
 }
 
@@ -964,7 +964,7 @@ section#lms-mylearning-section {
   position: absolute;
   bottom: 12px;
   right: 12px;
-  background: rgba(30, 27, 75, 0.88);
+  background: rgba(20, 45, 80, 0.88);
   color: #FFFFFF;
   padding: 4px 10px;
   border-radius: 999px;
@@ -1006,21 +1006,21 @@ section#lms-mylearning-section {
   align-items: center;
   justify-content: center;
   cursor: pointer;
-  color: #5B5882;
+  color: #586174;
   transition: all 0.2s ease;
   backdrop-filter: blur(6px);
   z-index: 2;
 }
 .lms-bookmark-btn:hover {
   background: #FFFFFF;
-  color: #2563EB;
+  color: #1652B8;
   transform: scale(1.1);
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
 }
 .lms-bookmark-btn.active {
-  background: #FACC15;
-  color: #1E1B4B;
-  border-color: #FACC15;
+  background: #FFC928;
+  color: #172033;
+  border-color: #FFC928;
 }
 
 /* Card Body */
@@ -1045,11 +1045,11 @@ section#lms-mylearning-section {
   align-items: center;
   gap: 4px;
   padding: 3px 8px;
-  background: #F7F3E6;
+  background: #F1F6FF;
   border-radius: 6px;
   font-size: 11.5px;
   font-weight: 600;
-  color: #433F6B;
+  color: #586174;
 }
 
 .lms-rating-badge {
@@ -1058,11 +1058,11 @@ section#lms-mylearning-section {
   gap: 4px;
   font-size: 12px;
   font-weight: 750;
-  color: #2563EB;
+  color: #1652B8;
   margin-left: auto;
 }
 .lms-rating-badge .review-count {
-  color: #5B5882;
+  color: #586174;
   font-weight: 500;
   font-size: 11.5px;
 }
@@ -1072,18 +1072,18 @@ section#lms-mylearning-section {
   font-family: var(--font-heading) !important;
   font-size: 18px !important;
   font-weight: 750 !important;
-  color: #1E1B4B !important;
+  color: #172033 !important;
   line-height: 1.35 !important;
   margin: 0 0 8px 0 !important;
 }
 
 .lms-course-title a {
-  color: #1E1B4B;
+  color: #172033;
   text-decoration: none;
   transition: color 0.15s ease;
 }
 .lms-course-title a:hover {
-  color: #2563EB;
+  color: #1652B8;
 }
 
 /* Target Audience Tag */
@@ -1092,9 +1092,9 @@ section#lms-mylearning-section {
   align-items: center;
   gap: 6px;
   font-size: 12px;
-  color: #433F6B;
-  background: #FFFDF7;
-  border: 1px solid #E8E3D5;
+  color: #586174;
+  background: #F6F8FC;
+  border: 1px solid #DCE2EC;
   border-radius: 6px;
   padding: 3px 9px;
   margin-bottom: 12px;
@@ -1102,10 +1102,10 @@ section#lms-mylearning-section {
 }
 .lms-audience-tag .audience-label {
   font-weight: 700;
-  color: #1E1B4B;
+  color: #172033;
 }
 .lms-audience-tag .audience-value {
-  color: #433F6B;
+  color: #586174;
   font-weight: 500;
 }
 
@@ -1113,15 +1113,15 @@ section#lms-mylearning-section {
 .lms-course-desc {
   font-family: var(--font-body) !important;
   font-size: 13.5px !important;
-  color: #433F6B !important;
+  color: #586174 !important;
   line-height: 1.55 !important;
   margin: 0 0 12px 0 !important;
 }
 
 /* What You Will Learn (Outline Block) */
 .lms-outline-block {
-  background: #FFFDF7;
-  border: 1px solid #E8E3D5;
+  background: #F6F8FC;
+  border: 1px solid #DCE2EC;
   border-radius: 12px;
   padding: 12px 14px;
   margin-bottom: 14px;
@@ -1134,7 +1134,7 @@ section#lms-mylearning-section {
   font-family: var(--font-heading);
   font-size: 12px;
   font-weight: 750;
-  color: #1E1B4B;
+  color: #172033;
   text-transform: uppercase;
   letter-spacing: 0.04em;
   margin-bottom: 8px;
@@ -1152,7 +1152,7 @@ section#lms-mylearning-section {
 .lms-outline-list li {
   font-family: var(--font-body);
   font-size: 12.5px;
-  color: #433F6B;
+  color: #586174;
   line-height: 1.4;
   display: flex;
   align-items: flex-start;
@@ -1174,12 +1174,12 @@ section#lms-mylearning-section {
   font-family: var(--font-heading);
   font-size: 12px;
   font-weight: 700;
-  color: #2563EB;
+  color: #1652B8;
   text-decoration: none;
   transition: all 0.15s ease;
 }
 .lms-outline-link:hover {
-  color: #2563EB;
+  color: #1652B8;
   text-decoration: underline;
   transform: translateX(2px);
 }
@@ -1207,15 +1207,15 @@ section#lms-mylearning-section {
   align-items: center;
   gap: 10px;
   padding-top: 10px;
-  border-top: 1px solid #F7F3E6;
+  border-top: 1px solid #F1F6FF;
   margin-top: auto;
 }
 .lms-inst-avatar {
   width: 32px;
   height: 32px;
   border-radius: 50%;
-  background: #EFF6FF;
-  color: #2563EB;
+  background: #F1F6FF;
+  color: #1652B8;
   font-family: var(--font-heading);
   font-size: 12px;
   font-weight: 800;
@@ -1231,18 +1231,18 @@ section#lms-mylearning-section {
 .lms-inst-info .inst-name {
   font-size: 12.5px;
   font-weight: 700;
-  color: #1E1B4B;
+  color: #172033;
   line-height: 1.25;
 }
 .lms-inst-info .inst-role {
   font-size: 11px;
-  color: #5B5882;
+  color: #586174;
 }
 
 /* Card Footer */
 .lms-course-footer {
   padding: 16px 20px;
-  border-top: 1px solid #F7F3E6;
+  border-top: 1px solid #F1F6FF;
   background: #FAFAFC;
   display: flex;
   align-items: center;
@@ -1260,7 +1260,7 @@ section#lms-mylearning-section {
   text-transform: uppercase;
   letter-spacing: 0.05em;
   font-weight: 700;
-  color: #5B5882;
+  color: #586174;
 }
 .lms-course-price-box .price-wrap {
   display: flex;
@@ -1271,7 +1271,7 @@ section#lms-mylearning-section {
   font-family: var(--font-heading);
   font-size: 17.5px;
   font-weight: 800;
-  color: #1E1B4B;
+  color: #172033;
   letter-spacing: -0.01em;
 }
 .lms-course-price-box .price-current.free {
@@ -1279,7 +1279,7 @@ section#lms-mylearning-section {
 }
 .lms-course-price-box .price-original {
   font-size: 12px;
-  color: #5B5882;
+  color: #586174;
   text-decoration: line-through;
   font-weight: 500;
 }
@@ -1299,9 +1299,9 @@ section#lms-mylearning-section {
   font-family: var(--font-heading);
   font-size: 13px;
   font-weight: 700;
-  color: #1E1B4B;
+  color: #172033;
   background: #FFFFFF;
-  border: 1.5px solid #E8E3D5;
+  border: 1.5px solid #DCE2EC;
   border-radius: 10px;
   text-decoration: none;
   transition: all 0.18s ease;
@@ -1309,19 +1309,19 @@ section#lms-mylearning-section {
   white-space: nowrap;
 }
 .btn-lms-view:hover {
-  border-color: #2563EB;
-  color: #2563EB;
-  background: #FFFDF7;
+  border-color: #1652B8;
+  color: #1652B8;
+  background: #F6F8FC;
   transform: translateY(-1px);
   box-shadow: 0 2px 8px rgba(6, 79, 193, 0.08);
 }
 .btn-lms-view:focus-visible {
-  outline: 2px solid #2563EB;
+  outline: 2px solid #1652B8;
   outline-offset: 2px;
 }
 .btn-lms-view:active {
   transform: translateY(1px);
-  background: #EFF6FF;
+  background: #F1F6FF;
 }
 
 .btn-lms-enrol {
@@ -1333,28 +1333,28 @@ section#lms-mylearning-section {
   font-family: var(--font-heading);
   font-size: 13px;
   font-weight: 750;
-  color: #1E1B4B !important;
-  background: linear-gradient(135deg, #FACC15 0%, #FACC15 100%);
+  color: #172033 !important;
+  background: linear-gradient(135deg, #FFC928 0%, #FFC928 100%);
   border: none;
   border-radius: 10px;
   text-decoration: none;
   transition: all 0.18s ease;
-  box-shadow: 0 3px 12px rgba(250, 204, 21, 0.28);
+  box-shadow: 0 3px 12px rgba(255, 201, 40, 0.28);
   min-height: 42px;
   white-space: nowrap;
 }
 .btn-lms-enrol:hover {
-  background: #1D4ED8;
+  background: #123F91;
   transform: translateY(-1px);
-  box-shadow: 0 6px 18px rgba(250, 204, 21, 0.36);
+  box-shadow: 0 6px 18px rgba(255, 201, 40, 0.36);
 }
 .btn-lms-enrol:focus-visible {
-  outline: 2px solid #FACC15;
+  outline: 2px solid #FFC928;
   outline-offset: 2px;
 }
 .btn-lms-enrol:active {
   transform: translateY(1px);
-  box-shadow: 0 2px 6px rgba(250, 204, 21, 0.2);
+  box-shadow: 0 2px 6px rgba(255, 201, 40, 0.2);
 }
 
 /* ── Active Filter Indicators Bar ────────────────────────── */
@@ -1364,16 +1364,16 @@ section#lms-mylearning-section {
   gap: 10px;
   flex-wrap: wrap;
   padding: 12px 16px;
-  background: #F7F3E6;
+  background: #F1F6FF;
   border-radius: 10px;
   margin-top: 14px;
-  border: 1px dashed #E8E3D5;
+  border: 1px dashed #DCE2EC;
 }
 
 .active-filters-label {
   font-size: 12px;
   font-weight: 750;
-  color: #433F6B;
+  color: #586174;
   text-transform: uppercase;
   letter-spacing: 0.04em;
 }
@@ -1391,18 +1391,18 @@ section#lms-mylearning-section {
   gap: 6px;
   padding: 4px 10px;
   background: #FFFFFF;
-  border: 1px solid #E8E3D5;
+  border: 1px solid #DCE2EC;
   border-radius: 999px;
   font-size: 12px;
   font-weight: 600;
-  color: #1E1B4B;
+  color: #172033;
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
 }
 
 .lms-active-chip .chip-remove-btn {
   background: transparent;
   border: none;
-  color: #5B5882;
+  color: #586174;
   cursor: pointer;
   font-size: 11px;
   font-weight: 800;
@@ -1419,7 +1419,7 @@ section#lms-mylearning-section {
 .btn-clear-all-chips {
   background: transparent;
   border: none;
-  color: #2563EB;
+  color: #1652B8;
   font-size: 12px;
   font-weight: 750;
   cursor: pointer;
@@ -1428,7 +1428,7 @@ section#lms-mylearning-section {
   text-decoration: underline;
 }
 .btn-clear-all-chips:hover {
-  color: #2563EB;
+  color: #1652B8;
 }
 
 /* ── 7. My Learning Tab Panels ────────────────────────────── */
@@ -1478,12 +1478,12 @@ section#lms-mylearning-section {
 .lms-ml-tab-btn.active {
   color: var(--lms-primary);
   background: var(--lms-primary-light);
-  border-color: rgba(37, 99, 235, 0.25);
+  border-color: rgba(22, 82, 184, 0.25);
   font-weight: 700;
 }
 
 .lms-ml-tab-btn .tab-badge {
-  background: #E8E3D5;
+  background: #DCE2EC;
   color: var(--lms-navy);
   font-size: 11px;
   font-weight: 700;
@@ -1524,8 +1524,8 @@ section#lms-mylearning-section {
   grid-column: 1 / -1;
   text-align: center;
   padding: 56px 24px;
-  background: #FFFDF7;
-  border: 2px dashed #E8E3D5;
+  background: #F6F8FC;
+  border: 2px dashed #DCE2EC;
   border-radius: var(--lms-radius-xl);
 }
 .lms-empty-icon { font-size: 44px; margin-bottom: 12px; }
@@ -1546,7 +1546,7 @@ section#lms-mylearning-section {
 
 /* ── 8. Educator / Admin Studio Drawer ────────────────────── */
 .lms-admin-banner {
-  background: linear-gradient(135deg, #1E1B4B 0%, #312E81 100%);
+  background: linear-gradient(135deg, #172033 0%, #312E81 100%);
   border-radius: var(--lms-radius-xl);
   padding: 24px 30px;
   color: #FFFFFF;
@@ -1746,7 +1746,7 @@ main h5 { font-size: 14px !important; font-weight: 600 !important; line-height: 
 
 .lms-academy-card {
   background: linear-gradient(180deg, #FFFFFF 0%, #FFFDF9 100%);
-  border: 1.5px solid rgba(30, 27, 75, 0.08);
+  border: 1.5px solid rgba(20, 45, 80, 0.08);
   border-radius: 22px;
   padding: 28px 22px 22px;
   display: flex;
@@ -1755,7 +1755,7 @@ main h5 { font-size: 14px !important; font-weight: 600 !important; line-height: 
   text-align: center;
   justify-content: space-between;
   cursor: pointer;
-  box-shadow: 0 4px 14px -4px rgba(30, 27, 75, 0.06), 0 12px 28px -12px rgba(30, 27, 75, 0.08);
+  box-shadow: 0 4px 14px -4px rgba(20, 45, 80, 0.06), 0 12px 28px -12px rgba(20, 45, 80, 0.08);
   transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.28s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.22s ease;
   position: relative;
   overflow: hidden;
@@ -1770,7 +1770,7 @@ main h5 { font-size: 14px !important; font-weight: 600 !important; line-height: 
   left: 0;
   right: 0;
   height: 4px;
-  background: var(--acad-bar, linear-gradient(90deg, #2563EB 0%, #38BDF8 100%));
+  background: var(--acad-bar, linear-gradient(90deg, #1652B8 0%, #38BDF8 100%));
 }
 
 .lms-academy-card::after {
@@ -1781,7 +1781,7 @@ main h5 { font-size: 14px !important; font-weight: 600 !important; line-height: 
   transform: translateX(-50%);
   width: 170px;
   height: 110px;
-  background: radial-gradient(ellipse at center, var(--acad-glow, rgba(37, 99, 235, 0.16)) 0%, transparent 72%);
+  background: radial-gradient(ellipse at center, var(--acad-glow, rgba(22, 82, 184, 0.16)) 0%, transparent 72%);
   opacity: 0.45;
   pointer-events: none;
   transition: opacity 0.28s ease;
@@ -1789,8 +1789,8 @@ main h5 { font-size: 14px !important; font-weight: 600 !important; line-height: 
 
 .lms-academy-card:hover {
   transform: translateY(-6px);
-  border-color: var(--acad-accent, #2563EB);
-  box-shadow: 0 18px 38px -12px var(--acad-glow, rgba(37, 99, 235, 0.28)), 0 6px 16px -6px rgba(30, 27, 75, 0.08);
+  border-color: var(--acad-accent, #1652B8);
+  box-shadow: 0 18px 38px -12px var(--acad-glow, rgba(22, 82, 184, 0.28)), 0 6px 16px -6px rgba(20, 45, 80, 0.08);
 }
 
 .lms-academy-card:hover::after {
@@ -1798,15 +1798,15 @@ main h5 { font-size: 14px !important; font-weight: 600 !important; line-height: 
 }
 
 .lms-academy-card:focus-visible {
-  outline: 3px solid #2563EB !important;
+  outline: 3px solid #1652B8 !important;
   outline-offset: 3px !important;
-  border-color: var(--acad-accent, #2563EB);
+  border-color: var(--acad-accent, #1652B8);
 }
 
 .lms-academy-card.active {
-  border-color: var(--acad-accent, #2563EB);
-  background: linear-gradient(180deg, var(--acad-soft, #EFF6FF) 0%, #FFFFFF 100%);
-  box-shadow: 0 0 0 3px var(--acad-ring, #DBEAFE), 0 14px 30px -10px var(--acad-glow, rgba(37, 99, 235, 0.26));
+  border-color: var(--acad-accent, #1652B8);
+  background: linear-gradient(180deg, var(--acad-soft, #F1F6FF) 0%, #FFFFFF 100%);
+  box-shadow: 0 0 0 3px var(--acad-ring, #DCEAFF), 0 14px 30px -10px var(--acad-glow, rgba(22, 82, 184, 0.26));
 }
 
 .lms-academy-body {
@@ -1823,34 +1823,34 @@ main h5 { font-size: 14px !important; font-weight: 600 !important; line-height: 
   width: 76px;
   height: 76px;
   border-radius: 22px;
-  background: var(--acad-pedestal, linear-gradient(145deg, #EFF6FF 0%, #DBEAFE 100%));
+  background: var(--acad-pedestal, linear-gradient(145deg, #F1F6FF 0%, #DCEAFF 100%));
   border: 1.5px solid rgba(255, 255, 255, 0.92);
   display: flex;
   align-items: center;
   justify-content: center;
   margin: 0 auto 14px auto;
   box-shadow:
-    0 12px 24px -8px var(--acad-glow, rgba(37, 99, 235, 0.30)),
-    0 0 0 5px var(--acad-soft, #EFF6FF),
+    0 12px 24px -8px var(--acad-glow, rgba(22, 82, 184, 0.30)),
+    0 0 0 5px var(--acad-soft, #F1F6FF),
     inset 0 2px 3px rgba(255, 255, 255, 0.95),
-    inset 0 -3px 6px rgba(30, 27, 75, 0.07);
+    inset 0 -3px 6px rgba(20, 45, 80, 0.07);
   transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease;
 }
 
 .lms-academy-card:hover .lms-academy-icon-box {
   transform: translateY(-4px) scale(1.06);
   box-shadow:
-    0 16px 28px -8px var(--acad-glow, rgba(37, 99, 235, 0.38)),
-    0 0 0 6px var(--acad-ring, #DBEAFE),
+    0 16px 28px -8px var(--acad-glow, rgba(22, 82, 184, 0.38)),
+    0 0 0 6px var(--acad-ring, #DCEAFF),
     inset 0 2px 4px rgba(255, 255, 255, 0.98),
-    inset 0 -3px 6px rgba(30, 27, 75, 0.08);
+    inset 0 -3px 6px rgba(20, 45, 80, 0.08);
 }
 
 .lms-3d-svg {
   width: 52px;
   height: 52px;
   display: block;
-  filter: drop-shadow(0 5px 7px rgba(30, 27, 75, 0.16));
+  filter: drop-shadow(0 5px 7px rgba(20, 45, 80, 0.16));
 }
 
 .lms-academy-badge {
@@ -1860,10 +1860,10 @@ main h5 { font-size: 14px !important; font-weight: 600 !important; line-height: 
   gap: 4px;
   padding: 3px 10px;
   border-radius: 999px;
-  background: var(--acad-soft, #EFF6FF);
-  color: var(--acad-accent-dark, #1D4ED8);
-  border: 1px solid var(--acad-ring, #DBEAFE);
-  font-family: Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background: var(--acad-soft, #F1F6FF);
+  color: var(--acad-accent-dark, #123F91);
+  border: 1px solid var(--acad-ring, #DCEAFF);
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.03em;
@@ -1871,12 +1871,12 @@ main h5 { font-size: 14px !important; font-weight: 600 !important; line-height: 
 }
 
 .lms-academy-card .lms-academy-h3 {
-  font-family: "Plus Jakarta Sans", Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif !important;
   font-size: 17px !important;
   font-weight: 700 !important;
   line-height: 1.32 !important;
   letter-spacing: -0.015em !important;
-  color: #1E1B4B !important;
+  color: #172033 !important;
   margin: 0 0 10px 0 !important;
   min-height: 2.64em;
   display: flex;
@@ -1886,11 +1886,11 @@ main h5 { font-size: 14px !important; font-weight: 600 !important; line-height: 
 }
 
 .lms-academy-card .lms-academy-desc {
-  font-family: Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif !important;
   font-size: 14px !important;
   font-weight: 400 !important;
   line-height: 1.58 !important;
-  color: #433F6B !important;
+  color: #586174 !important;
   margin: 0 0 18px 0 !important;
   max-width: 28ch;
 }
@@ -1903,7 +1903,7 @@ main h5 { font-size: 14px !important; font-weight: 600 !important; line-height: 
   align-items: center;
   justify-content: center;
   padding-top: 14px;
-  border-top: 1px solid rgba(30, 27, 75, 0.07);
+  border-top: 1px solid rgba(20, 45, 80, 0.07);
 }
 
 .lms-academy-cta {
@@ -1913,10 +1913,10 @@ main h5 { font-size: 14px !important; font-weight: 600 !important; line-height: 
   gap: 6px;
   padding: 8px 18px;
   border-radius: 999px;
-  background: var(--acad-soft, #EFF6FF);
-  color: var(--acad-accent-dark, #1D4ED8);
-  border: 1px solid var(--acad-ring, #DBEAFE);
-  font-family: "Plus Jakarta Sans", Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background: var(--acad-soft, #F1F6FF);
+  color: var(--acad-accent-dark, #123F91);
+  border: 1px solid var(--acad-ring, #DCEAFF);
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
   font-size: 13px;
   font-weight: 600;
   letter-spacing: -0.005em;
@@ -1930,9 +1930,9 @@ main h5 { font-size: 14px !important; font-weight: 600 !important; line-height: 
 
 .lms-academy-card:hover .lms-academy-cta,
 .lms-academy-card.active .lms-academy-cta {
-  background: var(--acad-accent, #2563EB);
+  background: var(--acad-accent, #1652B8);
   color: #FFFFFF;
-  border-color: var(--acad-accent, #2563EB);
+  border-color: var(--acad-accent, #1652B8);
 }
 
 .lms-academy-card:hover .lms-academy-arrow {
@@ -1961,16 +1961,16 @@ main h5 { font-size: 14px !important; font-weight: 600 !important; line-height: 
 
 /* ── Balanced, Catchy Editorial Photo Course Cards (Courses Catalog) ── */
 .lms-course-card {
-  border: 1.5px solid rgba(30, 27, 75, 0.09);
+  border: 1.5px solid rgba(20, 45, 80, 0.09);
   border-radius: 20px;
-  box-shadow: 0 4px 16px -4px rgba(30, 27, 75, 0.06), 0 12px 28px -12px rgba(30, 27, 75, 0.08);
+  box-shadow: 0 4px 16px -4px rgba(20, 45, 80, 0.06), 0 12px 28px -12px rgba(20, 45, 80, 0.08);
   transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.28s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.22s ease;
 }
 
 .lms-course-card:hover {
   transform: translateY(-6px) !important;
-  border-color: rgba(37, 99, 235, 0.32) !important;
-  box-shadow: 0 20px 40px -14px rgba(30, 27, 75, 0.18), 0 8px 18px -8px rgba(37, 99, 235, 0.14) !important;
+  border-color: rgba(22, 82, 184, 0.32) !important;
+  box-shadow: 0 20px 40px -14px rgba(20, 45, 80, 0.18), 0 8px 18px -8px rgba(22, 82, 184, 0.14) !important;
 }
 
 .lms-card-top-accent {
@@ -1980,7 +1980,7 @@ main h5 { font-size: 14px !important; font-weight: 600 !important; line-height: 
 .lms-course-thumb-box {
   aspect-ratio: 16 / 10;
   height: auto !important;
-  background: #1E1B4B;
+  background: #172033;
   overflow: hidden;
   position: relative;
 }
@@ -2016,13 +2016,13 @@ main h5 { font-size: 14px !important; font-weight: 600 !important; line-height: 
   top: 12px;
   left: 12px;
   padding: 5px 11px;
-  font-family: "Plus Jakarta Sans", Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
   font-size: 11.5px;
   font-weight: 700;
   letter-spacing: 0.015em;
   background: rgba(255, 255, 255, 0.95) !important;
-  color: #1E1B4B !important;
-  border: 1px solid rgba(30, 27, 75, 0.10) !important;
+  color: #172033 !important;
+  border: 1px solid rgba(20, 45, 80, 0.10) !important;
   box-shadow: 0 4px 12px rgba(20, 17, 54, 0.18);
   z-index: 2;
 }
@@ -2055,7 +2055,7 @@ main h5 { font-size: 14px !important; font-weight: 600 !important; line-height: 
   background: rgba(21, 128, 61, 0.94);
   color: #FFFFFF;
   padding: 4px 10px;
-  font-family: "Plus Jakarta Sans", Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.02em;
@@ -2070,7 +2070,7 @@ main h5 { font-size: 14px !important; font-weight: 600 !important; line-height: 
   background: rgba(20, 17, 54, 0.84);
   color: #FFFFFF;
   padding: 4px 10px;
-  font-family: Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
   font-size: 11px;
   font-weight: 600;
   border: 1px solid rgba(255, 255, 255, 0.22);
@@ -2096,10 +2096,10 @@ main h5 { font-size: 14px !important; font-weight: 600 !important; line-height: 
 }
 
 .lms-meta-inline {
-  font-family: Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
   font-size: 12.5px;
   font-weight: 500;
-  color: #5B5882;
+  color: #586174;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -2109,10 +2109,10 @@ main h5 { font-size: 14px !important; font-weight: 600 !important; line-height: 
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  font-family: "Plus Jakarta Sans", Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
   font-size: 12.5px;
   font-weight: 700;
-  color: #1E1B4B;
+  color: #172033;
   white-space: nowrap;
   flex-shrink: 0;
   margin-left: auto;
@@ -2124,12 +2124,12 @@ main h5 { font-size: 14px !important; font-weight: 600 !important; line-height: 
 }
 
 .lms-course-card .lms-course-title {
-  font-family: "Plus Jakarta Sans", Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif !important;
   font-size: 18px !important;
   font-weight: 700 !important;
   line-height: 1.32 !important;
   letter-spacing: -0.015em !important;
-  color: #1E1B4B !important;
+  color: #172033 !important;
   margin: 0 0 10px 0 !important;
   display: -webkit-box;
   -webkit-line-clamp: 2;
@@ -2145,10 +2145,10 @@ main h5 { font-size: 14px !important; font-weight: 600 !important; line-height: 
   max-width: 100%;
   padding: 4px 10px;
   margin-bottom: 10px;
-  background: #F7F3E6;
-  border: 1px solid #E8E3D5;
+  background: #F1F6FF;
+  border: 1px solid #DCE2EC;
   border-radius: 8px;
-  font-family: Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
   font-size: 12px;
   line-height: 1.3;
   white-space: nowrap;
@@ -2157,12 +2157,12 @@ main h5 { font-size: 14px !important; font-weight: 600 !important; line-height: 
 
 .lms-audience-tag .audience-label {
   font-weight: 700;
-  color: #1E1B4B;
+  color: #172033;
   flex-shrink: 0;
 }
 
 .lms-audience-tag .audience-value {
-  color: #433F6B;
+  color: #586174;
   font-weight: 500;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -2171,11 +2171,11 @@ main h5 { font-size: 14px !important; font-weight: 600 !important; line-height: 
 }
 
 .lms-course-card .lms-course-desc {
-  font-family: Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif !important;
   font-size: 14px !important;
   font-weight: 400 !important;
   line-height: 1.54 !important;
-  color: #433F6B !important;
+  color: #586174 !important;
   margin: 0 0 14px 0 !important;
   display: -webkit-box;
   -webkit-line-clamp: 2;
@@ -2185,8 +2185,8 @@ main h5 { font-size: 14px !important; font-weight: 600 !important; line-height: 
 }
 
 .lms-outline-block {
-  background: #FFFDF7;
-  border: 1px solid #E8E3D5;
+  background: #F6F8FC;
+  border: 1px solid #DCE2EC;
   border-radius: 12px;
   padding: 12px 14px;
   margin-bottom: 12px;
@@ -2196,7 +2196,7 @@ main h5 { font-size: 14px !important; font-weight: 600 !important; line-height: 
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.06em;
-  color: #1E1B4B;
+  color: #172033;
   margin-bottom: 7px;
 }
 
@@ -2246,13 +2246,13 @@ main h5 { font-size: 14px !important; font-weight: 600 !important; line-height: 
 .lms-instructor-row {
   padding-top: 10px;
   margin-top: auto;
-  border-top: 1px solid rgba(30, 27, 75, 0.07);
+  border-top: 1px solid rgba(20, 45, 80, 0.07);
 }
 
 .lms-course-footer {
   padding: 14px 20px;
-  border-top: 1px solid rgba(30, 27, 75, 0.08);
-  background: #FFFDF7;
+  border-top: 1px solid rgba(20, 45, 80, 0.08);
+  background: #F6F8FC;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -2263,24 +2263,24 @@ main h5 { font-size: 14px !important; font-weight: 600 !important; line-height: 
 .lms-course-price-box .price-label {
   font-size: 10px;
   letter-spacing: 0.06em;
-  color: #5B5882;
+  color: #586174;
 }
 
 .lms-course-price-box .price-current {
-  font-family: "Plus Jakarta Sans", Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
   font-size: 17px;
   font-weight: 800;
-  color: #1E1B4B;
+  color: #172033;
   white-space: nowrap;
 }
 
 .lms-course-price-box .price-current.free {
-  color: #15803D;
+  color: #16875B;
 }
 
 .btn-lms-view {
   padding: 8px 13px;
-  font-family: "Plus Jakarta Sans", Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
   font-size: 13px;
   font-weight: 600;
   border-radius: 10px;
@@ -2289,27 +2289,27 @@ main h5 { font-size: 14px !important; font-weight: 600 !important; line-height: 
 
 .btn-lms-enrol {
   padding: 8px 15px;
-  font-family: "Plus Jakarta Sans", Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
   font-size: 13px;
   font-weight: 600;
   color: #FFFFFF !important;
-  background: #2563EB !important;
-  border: 1.5px solid #2563EB;
+  background: #1652B8 !important;
+  border: 1.5px solid #1652B8;
   border-radius: 10px;
-  box-shadow: 0 6px 16px -6px rgba(37, 99, 235, 0.45);
+  box-shadow: 0 6px 16px -6px rgba(22, 82, 184, 0.45);
   min-height: 40px;
 }
 
 .btn-lms-enrol:hover {
-  background: #1D4ED8 !important;
-  border-color: #1D4ED8;
+  background: #123F91 !important;
+  border-color: #123F91;
   color: #FFFFFF !important;
   transform: translateY(-1px);
   box-shadow: 0 10px 22px -6px rgba(29, 78, 216, 0.50);
 }
 
 .btn-lms-enrol:focus-visible {
-  outline: 3px solid #2563EB;
+  outline: 3px solid #1652B8;
   outline-offset: 2px;
 }
 
@@ -2331,8 +2331,8 @@ main h5 { font-size: 14px !important; font-weight: 600 !important; line-height: 
 /* Featured LMS Banner Card Editorial Photo Polish */
 .lms-featured-card {
   border-radius: 20px;
-  border: 1.5px solid rgba(30, 27, 75, 0.09);
-  box-shadow: 0 6px 22px -6px rgba(30, 27, 75, 0.08), 0 14px 32px -14px rgba(30, 27, 75, 0.08);
+  border: 1.5px solid rgba(20, 45, 80, 0.09);
+  box-shadow: 0 6px 22px -6px rgba(20, 45, 80, 0.08), 0 14px 32px -14px rgba(20, 45, 80, 0.08);
 }
 .lms-featured-image-box {
   overflow: hidden;
@@ -2363,7 +2363,7 @@ main h5 { font-size: 14px !important; font-weight: 600 !important; line-height: 
 .student-nav-item,
 .lms-sidebar-section-label,
 .student-nav-label {
-  font-family: var(--font-menu, "Montserrat", "Plus Jakarta Sans", Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif) !important;
+  font-family: var(--font-menu, "Montserrat", "Inter", "Segoe UI", Arial, sans-serif) !important;
   letter-spacing: 0.015em;
 }
 /* ── End Logo-Matched Montserrat Menu Headings ── */

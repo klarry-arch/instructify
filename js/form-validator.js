@@ -21,7 +21,7 @@
     style.textContent = `
       /* Error state for inputs */
       .fv-error {
-        border-color: #DC2626 !important;
+        border-color: #C93636 !important;
         box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.12) !important;
         animation: fv-shake 0.35s ease-in-out;
       }
@@ -35,7 +35,7 @@
         display: flex;
         align-items: flex-start;
         gap: 5px;
-        color: #DC2626;
+        color: #C93636;
         font-size: 12.5px;
         font-weight: 600;
         margin-top: 5px;
@@ -60,7 +60,7 @@
       }
       /* Error summary banner */
       .fv-error-banner {
-        background: #FEF2F2;
+        background: #FDE8E8;
         border: 1.5px solid #FECACA;
         border-radius: 12px;
         padding: 14px 18px;
@@ -87,7 +87,7 @@
     document.head.appendChild(style);
   }
 
-  const ERROR_ICON = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#DC2626" stroke-width="2.5" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>';
+  const ERROR_ICON = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#C93636" stroke-width="2.5" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>';
 
   // ── Rule definitions ────────────────────────────────────────
   const RULES = {

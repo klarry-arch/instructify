@@ -6,9 +6,9 @@
   <title>Educator Dashboard | Instructify Kenya LMS</title>
   <meta name="description" content="Manage your courses, students, assessments, and reports on the Instructify Kenya Educator Portal.">
   <link rel="icon" href="assets/images/instructify-logo.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/global.css?v=2026.30">
-  <link rel="stylesheet" href="css/components.css?v=2026.26">
-  <link rel="stylesheet" href="css/lms-portal.css?v=2026.30">
+  <link rel="stylesheet" href="css/global.css?v=2026.35">
+  <link rel="stylesheet" href="css/components.css?v=2026.35">
+  <link rel="stylesheet" href="css/lms-portal.css?v=2026.35">
   <link rel="stylesheet" href="css/live-chat.css?v=2026.17">
 </head>
 <body class="lms-page">
@@ -19,8 +19,8 @@
     <a href="index.html" class="nav-brand" aria-label="Instructify Kenya Home">
       <img src="assets/images/instructify-kenya-logo.png" alt="Instructify Kenya Logo" class="nav-brand-logo">
       <div class="nav-brand-text-box" style="display: none !important;">
-        <span class="nav-brand-title" style="font-family: var(--font-heading) !important; font-weight: 800 !important; font-size: 1.25rem !important; color: #1E1B4B !important; letter-spacing: -0.02em !important; line-height: 1 !important; display: block !important;">Instruct<span class="brand-accent" style="color: #2563EB !important; font-weight: 900 !important;">ify</span></span>
-        <span class="nav-brand-subtitle" style="font-family: var(--font-heading) !important; font-size: 0.62rem !important; font-weight: 850 !important; color: #2563EB !important; text-transform: uppercase !important; letter-spacing: 2.2px !important; line-height: 1 !important; display: block !important;">KENYA</span>
+        <span class="nav-brand-title" style="font-family: var(--font-heading) !important; font-weight: 800 !important; font-size: 1.25rem !important; color: #172033 !important; letter-spacing: -0.02em !important; line-height: 1 !important; display: block !important;">Instruct<span class="brand-accent" style="color: #1652B8 !important; font-weight: 900 !important;">ify</span></span>
+        <span class="nav-brand-subtitle" style="font-family: var(--font-heading) !important; font-size: 0.62rem !important; font-weight: 850 !important; color: #1652B8 !important; text-transform: uppercase !important; letter-spacing: 2.2px !important; line-height: 1 !important; display: block !important;">KENYA</span>
       </div>
     </a>
     <ul class="nav-links" role="list">
@@ -47,12 +47,12 @@
         <span style="font-size:20px;">🔔</span>
         <span class="lms-notification-count" style="display:none;">0</span>
       </div>
-      <div id="nav-user-area" style="display:inline-flex; align-items:center; gap:8px; background:#FFFDF7; border:1px solid #E8E3D5; padding:4px 12px 4px 6px; border-radius:999px;">
+      <div id="nav-user-area" style="display:inline-flex; align-items:center; gap:8px; background:#F6F8FC; border:1px solid #DCE2EC; padding:4px 12px 4px 6px; border-radius:999px;">
         <div id="nav-avatar" class="lms-avatar avatar-sm">WK</div>
-        <span id="nav-user-name" style="font-size:13px; font-weight:700; color:#1E1B4B;">Dr. Wanjiku</span>
+        <span id="nav-user-name" style="font-size:13px; font-weight:700; color:#172033;">Dr. Wanjiku</span>
         <span class="lms-badge lms-badge-published" style="font-size:10px; padding:2px 6px;">Educator</span>
       </div>
-      <button onclick="logout()" class="btn btn-outline btn-sm" style="color:#DC2626; border-color:#DC2626;" aria-label="Log Out">Log Out</button>
+      <button onclick="logout()" class="btn btn-outline btn-sm" style="color:#C93636; border-color:#C93636;" aria-label="Log Out">Log Out</button>
     </div>
 
     <button class="nav-hamburger" id="nav-hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="nav-mobile">
@@ -81,16 +81,16 @@
   </div>
   <div class="nav-mobile-actions">
     <a href="dashboard-trainer.html" class="btn btn-primary btn-md">Educator Portal</a>
-    <button onclick="logout()" class="btn btn-outline btn-md" style="color:#DC2626 !important; border-color:#DC2626;">Log Out</button>
+    <button onclick="logout()" class="btn btn-outline btn-md" style="color:#C93636 !important; border-color:#C93636;">Log Out</button>
   </div>
 </div>
 
 <div class="sidebar-overlay" id="sidebar-overlay" onclick="toggleSidebar()"></div>
 
 <!-- ── Notification Panel (hidden) ── -->
-<div id="notification-panel" style="display:none;position:fixed;top:var(--nav-height,72px);right:16px;width:380px;max-height:480px;background:#FFF;border:1px solid #E8E3D5;border-radius:16px;box-shadow:0 20px 50px rgba(30, 27, 75,0.12);z-index:200;overflow:hidden;">
-  <div style="display:flex;align-items:center;justify-content:space-between;padding:16px 18px;border-bottom:1px solid #E8E3D5;">
-    <span style="font-size:15px;font-weight:800;color:#1E1B4B;">Notifications</span>
+<div id="notification-panel" style="display:none;position:fixed;top:var(--nav-height,72px);right:16px;width:380px;max-height:480px;background:#FFF;border:1px solid #DCE2EC;border-radius:16px;box-shadow:0 20px 50px rgba(20, 45, 80,0.12);z-index:200;overflow:hidden;">
+  <div style="display:flex;align-items:center;justify-content:space-between;padding:16px 18px;border-bottom:1px solid #DCE2EC;">
+    <span style="font-size:15px;font-weight:800;color:#172033;">Notifications</span>
     <button onclick="markAllNotificationsRead()" class="lms-btn lms-btn-ghost lms-btn-sm">Mark all read</button>
   </div>
   <div id="notification-list" style="max-height:380px;overflow-y:auto;padding:8px;"></div>
@@ -150,7 +150,7 @@
       <a href="index.html" class="lms-nav-item" style="color:#94A3B8;">
         <span class="lms-nav-icon">🌐</span> View Website
       </a>
-      <a href="#" onclick="logout();return false;" class="lms-nav-item" style="color:#DC2626;">
+      <a href="#" onclick="logout();return false;" class="lms-nav-item" style="color:#C93636;">
         <span class="lms-nav-icon">🚪</span> Sign Out
       </a>
     </div>
@@ -230,7 +230,7 @@
     </div>
 
     <!-- Quick Actions -->
-    <h2 style="font-size:18px;font-weight:800;color:#1E1B4B;margin-bottom:16px;">Quick Actions</h2>
+    <h2 style="font-size:18px;font-weight:800;color:#172033;margin-bottom:16px;">Quick Actions</h2>
     <div class="lms-quick-actions">
       <a href="educator-curriculum.html" class="lms-quick-btn">
         <div class="icon">📑</div>
@@ -294,14 +294,14 @@
               <span class="lms-activity-time">2h ago</span>
             </li>
             <li class="lms-activity-item">
-              <div class="lms-activity-icon" style="background:#EFF6FF;">📝</div>
+              <div class="lms-activity-icon" style="background:#F1F6FF;">📝</div>
               <div class="lms-activity-text">
                 <strong>James Mwangi</strong> submitted Assignment 2.1: CBC Lesson Plan
               </div>
               <span class="lms-activity-time">3h ago</span>
             </li>
             <li class="lms-activity-item">
-              <div class="lms-activity-icon" style="background:#FEF9C3;">📊</div>
+              <div class="lms-activity-icon" style="background:#FFF2B8;">📊</div>
               <div class="lms-activity-text">
                 <strong>Kevin Omondi</strong> completed Quiz 1.1 with a score of 85%
               </div>
@@ -353,26 +353,26 @@
         <div class="lms-card-body">
           <ul class="lms-activity-list" id="dashboard-deadlines">
             <li class="lms-activity-item">
-              <div class="lms-activity-icon" style="background:#FEF9C3;">📅</div>
+              <div class="lms-activity-icon" style="background:#FFF2B8;">📅</div>
               <div>
-                <div style="font-size:13px;font-weight:700;color:#1E1B4B;">Assignment 2.1: CBC Lesson Plan</div>
-                <div style="font-size:12px;color:#5B5882;">ICT Integration in Education</div>
+                <div style="font-size:13px;font-weight:700;color:#172033;">Assignment 2.1: CBC Lesson Plan</div>
+                <div style="font-size:12px;color:#586174;">ICT Integration in Education</div>
               </div>
               <span class="lms-badge lms-badge-review">Due in 3 days</span>
             </li>
             <li class="lms-activity-item">
-              <div class="lms-activity-icon" style="background:#EFF6FF;">📅</div>
+              <div class="lms-activity-icon" style="background:#F1F6FF;">📅</div>
               <div>
-                <div style="font-size:13px;font-weight:700;color:#1E1B4B;">Final Assessment: Rubric Portfolio</div>
-                <div style="font-size:12px;color:#5B5882;">ICT Integration in Education</div>
+                <div style="font-size:13px;font-weight:700;color:#172033;">Final Assessment: Rubric Portfolio</div>
+                <div style="font-size:12px;color:#586174;">ICT Integration in Education</div>
               </div>
               <span class="lms-badge lms-badge-scheduled">Due in 1 week</span>
             </li>
             <li class="lms-activity-item">
               <div class="lms-activity-icon" style="background:#ECFDF5;">📅</div>
               <div>
-                <div style="font-size:13px;font-weight:700;color:#1E1B4B;">Course Publication</div>
-                <div style="font-size:12px;color:#5B5882;">Advanced CBC Assessment Methods</div>
+                <div style="font-size:13px;font-weight:700;color:#172033;">Course Publication</div>
+                <div style="font-size:12px;color:#586174;">Advanced CBC Assessment Methods</div>
               </div>
               <span class="lms-badge lms-badge-draft">Scheduled Oct 1</span>
             </li>
@@ -418,7 +418,7 @@
 <script src="js/main.js?v=19.0"></script>
 <script src="js/auth.js?v=19.0"></script>
 <script src="js/lms-auth-guard.js?v=19.0"></script>
-<script src="js/courses.js?v=19.0"></script>
+<script src="js/courses.js?v=2026.35"></script>
 <script src="js/lms-engine.js?v=19.0"></script>
 <script src="js/lms-notifications.js?v=19.0"></script>
 <script src="js/live-chat.js?v=19.0"></script>
@@ -508,13 +508,13 @@
           const statusLabel = (c.status || 'draft').replace(/_/g, ' ').replace(/\b\w/g, l => l.toUpperCase());
           const safeTitle = (c.title || 'Untitled Course').replace(/'/g, "\\'");
           return `
-            <div id="trainer-course-row-${c.id}" style="display:flex;align-items:center;gap:14px;padding:14px 20px;border-bottom:1px solid #F7F3E6;transition:all 0.28s ease;">
-              <div style="width:56px;height:42px;border-radius:8px;background:linear-gradient(135deg,#1E3A8A,#2563EB);overflow:hidden;flex-shrink:0;">
+            <div id="trainer-course-row-${c.id}" style="display:flex;align-items:center;gap:14px;padding:14px 20px;border-bottom:1px solid #F1F6FF;transition:all 0.28s ease;">
+              <div style="width:56px;height:42px;border-radius:8px;background:linear-gradient(135deg,#1E3A8A,#1652B8);overflow:hidden;flex-shrink:0;">
                 ${c.image ? `<img src="${c.image}" alt="" style="width:100%;height:100%;object-fit:cover;" onerror="this.style.display='none'">` : ''}
               </div>
               <div style="flex:1;min-width:0;">
-                <div style="font-size:13.5px;font-weight:700;color:#1E1B4B;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${c.title}</div>
-                <div style="font-size:11.5px;color:#5B5882;margin-top:2px;">${enrollCount || c.enrolledStudents || 120} students • ${c.modules || 0} modules</div>
+                <div style="font-size:13.5px;font-weight:700;color:#172033;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${c.title}</div>
+                <div style="font-size:11.5px;color:#586174;margin-top:2px;">${enrollCount || c.enrolledStudents || 120} students • ${c.modules || 0} modules</div>
               </div>
               <span class="lms-badge ${statusClass}">${statusLabel}</span>
               <div class="action-btn-group">
@@ -536,7 +536,7 @@
       }).slice(0, 5);
 
       if (atRiskStudents.length === 0) {
-        atRiskTbody.innerHTML = '<tr><td colspan="6" style="text-align:center;padding:24px;color:#5B5882;font-size:13px;">✅ No at-risk students detected. Great work!</td></tr>';
+        atRiskTbody.innerHTML = '<tr><td colspan="6" style="text-align:center;padding:24px;color:#586174;font-size:13px;">✅ No at-risk students detected. Great work!</td></tr>';
       } else {
         atRiskTbody.innerHTML = atRiskStudents.map(e => {
           const student = students.find(s => s.id === e.studentId) || { name: 'Unknown', email: '' };
@@ -558,7 +558,7 @@
                 <div class="lms-progress lms-progress-sm" style="width:80px;">
                   <div class="lms-progress-fill progress-warning" style="width:${e.progressPercent}%;"></div>
                 </div>
-                <span style="font-size:11px;color:#5B5882;margin-left:6px;">${e.progressPercent}%</span>
+                <span style="font-size:11px;color:#586174;margin-left:6px;">${e.progressPercent}%</span>
               </td>
               <td><span class="lms-badge lms-badge-at-risk">${daysSince}d ago</span></td>
               <td><span class="lms-badge lms-badge-at-risk">At Risk</span></td>
@@ -576,12 +576,12 @@
       if (announcements.length > 0) {
         announcementsEl.innerHTML = '<ul class="lms-activity-list">' + announcements.map(a => `
           <li class="lms-activity-item">
-            <div class="lms-activity-icon" style="background:${a.priority === 'high' ? '#FEF9C3' : '#EFF6FF'};">
+            <div class="lms-activity-icon" style="background:${a.priority === 'high' ? '#FFF2B8' : '#F1F6FF'};">
               ${a.priority === 'high' ? '🔴' : '📢'}
             </div>
             <div style="flex:1;">
-              <div style="font-size:13px;font-weight:700;color:#1E1B4B;">${a.title}</div>
-              <div style="font-size:12px;color:#5B5882;margin-top:2px;">${a.cohort} • ${a.date}</div>
+              <div style="font-size:13px;font-weight:700;color:#172033;">${a.title}</div>
+              <div style="font-size:12px;color:#586174;margin-top:2px;">${a.cohort} • ${a.date}</div>
             </div>
           </li>
         `).join('') + '</ul>';

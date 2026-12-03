@@ -52,35 +52,35 @@
       title: 'Digital Literacy & ICT Integration',
       desc: 'Smart boards, LMS, digital devices, and safe internet delivery for 21st-century teaching.',
       theme: 'cobalt',
-      accent: '#2563EB',
-      accentDark: '#1D4ED8',
-      accentSoft: '#EFF6FF',
-      accentRing: '#DBEAFE',
-      glow: 'rgba(37, 99, 235, 0.28)',
-      barGradient: 'linear-gradient(90deg, #2563EB 0%, #38BDF8 100%)',
-      pedestalGradient: 'linear-gradient(145deg, #EFF6FF 0%, #DBEAFE 100%)',
+      accent: '#1652B8',
+      accentDark: '#123F91',
+      accentSoft: '#F1F6FF',
+      accentRing: '#DCEAFF',
+      glow: 'rgba(22, 82, 184, 0.28)',
+      barGradient: 'linear-gradient(90deg, #1652B8 0%, #38BDF8 100%)',
+      pedestalGradient: 'linear-gradient(145deg, #F1F6FF 0%, #DCEAFF 100%)',
       filterKeyword: 'Digital',
       iconSvg: `<svg class="lms-3d-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
         <defs>
           <linearGradient id="acad1-body" x1="10" y1="12" x2="54" y2="48" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stop-color="#60A5FA"/><stop offset="55%" stop-color="#2563EB"/><stop offset="100%" stop-color="#1D4ED8"/>
+            <stop offset="0%" stop-color="#60A5FA"/><stop offset="55%" stop-color="#1652B8"/><stop offset="100%" stop-color="#123F91"/>
           </linearGradient>
           <linearGradient id="acad1-screen" x1="15" y1="16" x2="49" y2="40" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stop-color="#E0F2FE"/><stop offset="55%" stop-color="#93C5FD"/><stop offset="100%" stop-color="#3B82F6"/>
+            <stop offset="0%" stop-color="#E0F2FE"/><stop offset="55%" stop-color="#93C5FD"/><stop offset="100%" stop-color="#246BCE"/>
           </linearGradient>
           <linearGradient id="acad1-base" x1="6" y1="45" x2="58" y2="54" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stop-color="#BFDBFE"/><stop offset="50%" stop-color="#60A5FA"/><stop offset="100%" stop-color="#1D4ED8"/>
+            <stop offset="0%" stop-color="#C2DAFF"/><stop offset="50%" stop-color="#60A5FA"/><stop offset="100%" stop-color="#123F91"/>
           </linearGradient>
         </defs>
-        <ellipse cx="32" cy="55" rx="22" ry="4.5" fill="#2563EB" opacity="0.18"/>
+        <ellipse cx="32" cy="55" rx="22" ry="4.5" fill="#1652B8" opacity="0.18"/>
         <rect x="11" y="13" width="42" height="31" rx="6" fill="url(#acad1-body)"/>
         <rect x="14.5" y="16.5" width="35" height="23.5" rx="3.5" fill="url(#acad1-screen)"/>
         <path d="M15 17.5C15 16.95 15.45 16.5 16 16.5H48C48.55 16.5 49 16.95 49 17.5V22C38 20.5 24 22.5 15 26V17.5Z" fill="#FFFFFF" opacity="0.45"/>
         <rect x="19" y="22" width="14" height="4" rx="2" fill="#FFFFFF" opacity="0.92"/>
-        <rect x="19" y="29" width="24" height="3" rx="1.5" fill="#1D4ED8" opacity="0.45"/>
-        <rect x="19" y="34" width="16" height="3" rx="1.5" fill="#1D4ED8" opacity="0.32"/>
-        <circle cx="43.5" cy="24" r="4" fill="#FACC15"/>
-        <path d="M42.2 24L43.2 25L45.2 22.8" stroke="#1E1B4B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="19" y="29" width="24" height="3" rx="1.5" fill="#123F91" opacity="0.45"/>
+        <rect x="19" y="34" width="16" height="3" rx="1.5" fill="#123F91" opacity="0.32"/>
+        <circle cx="43.5" cy="24" r="4" fill="#FFC928"/>
+        <path d="M42.2 24L43.2 25L45.2 22.8" stroke="#172033" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
         <path d="M6.5 45.5C6.5 44.12 7.62 43 9 43H55C56.38 43 57.5 44.12 57.5 45.5L55.2 49.6C54.62 50.65 53.52 51.3 52.32 51.3H11.68C10.48 51.3 9.38 50.65 8.8 49.6L6.5 45.5Z" fill="url(#acad1-base)"/>
         <rect x="26" y="45.2" width="12" height="2.4" rx="1.2" fill="#FFFFFF" opacity="0.8"/>
       </svg>`
@@ -95,7 +95,7 @@
       accentSoft: '#FFF7ED',
       accentRing: '#FFEDD5',
       glow: 'rgba(234, 88, 12, 0.26)',
-      barGradient: 'linear-gradient(90deg, #EA580C 0%, #FACC15 100%)',
+      barGradient: 'linear-gradient(90deg, #EA580C 0%, #FFC928 100%)',
       pedestalGradient: 'linear-gradient(145deg, #FFF7ED 0%, #FFEDD5 100%)',
       filterKeyword: 'Curriculum',
       iconSvg: `<svg class="lms-3d-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -120,9 +120,9 @@
         <rect x="16" y="33.5" width="9" height="2.4" rx="1.2" fill="#C2410C" opacity="0.25"/>
         <rect x="36.5" y="23" width="11" height="2.6" rx="1.3" fill="#EA580C" opacity="0.55"/>
         <rect x="36.5" y="28.5" width="10" height="2.4" rx="1.2" fill="#C2410C" opacity="0.30"/>
-        <path d="M41 11H48V24.5L44.5 21.5L41 24.5V11Z" fill="#FACC15"/>
+        <path d="M41 11H48V24.5L44.5 21.5L41 24.5V11Z" fill="#FFC928"/>
         <path d="M41 11H48V15H41V11Z" fill="#FEF08A" opacity="0.8"/>
-        <circle cx="21" cy="12.5" r="4.5" fill="#FACC15"/>
+        <circle cx="21" cy="12.5" r="4.5" fill="#FFC928"/>
         <path d="M21 9.5L21.9 11.4L24 11.7L22.5 13.1L22.9 15.1L21 14.1L19.1 15.1L19.5 13.1L18 11.7L20.1 11.4L21 9.5Z" fill="#FFFFFF"/>
       </svg>`
     },
@@ -145,7 +145,7 @@
             <stop offset="0%" stop-color="#C4B5FD"/><stop offset="45%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#5B21B6"/>
           </linearGradient>
           <linearGradient id="acad3-visor" x1="13" y1="22" x2="51" y2="43" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stop-color="#22D3EE"/><stop offset="50%" stop-color="#3B82F6"/><stop offset="100%" stop-color="#1E1B4B"/>
+            <stop offset="0%" stop-color="#22D3EE"/><stop offset="50%" stop-color="#246BCE"/><stop offset="100%" stop-color="#172033"/>
           </linearGradient>
           <radialGradient id="acad3-orb" cx="0.35" cy="0.35" r="0.7">
             <stop offset="0%" stop-color="#FFFFFF"/><stop offset="45%" stop-color="#38BDF8"/><stop offset="100%" stop-color="#7C3AED"/>
@@ -158,7 +158,7 @@
         <path d="M16 26C16 24.9 16.9 24 18 24H37C31 27.5 23 30 16 31.5V26Z" fill="#FFFFFF" opacity="0.42"/>
         <circle cx="43" cy="31" r="3" fill="#FFFFFF" opacity="0.65"/>
         <circle cx="48" cy="13" r="5.5" fill="url(#acad3-orb)"/>
-        <circle cx="15" cy="13.5" r="2.8" fill="#FACC15"/>
+        <circle cx="15" cy="13.5" r="2.8" fill="#FFC928"/>
       </svg>`
     },
     {
@@ -195,7 +195,7 @@
         <rect x="17" y="34.5" width="30" height="6.5" rx="3.2" fill="#FB923C"/>
         <rect x="19" y="35.6" width="16" height="2" rx="1" fill="#FFFFFF" opacity="0.45"/>
         <path d="M20 40.5H44L41.2 51.2C40.75 52.85 39.25 54 37.54 54H26.46C24.75 54 23.25 52.85 22.8 51.2L20 40.5Z" fill="url(#acad4-pot)"/>
-        <circle cx="48" cy="27" r="3.5" fill="#FACC15"/>
+        <circle cx="48" cy="27" r="3.5" fill="#FFC928"/>
         <circle cx="16" cy="28" r="2.2" fill="#34D399"/>
       </svg>`
     },
@@ -209,7 +209,7 @@
       accentSoft: '#FEFCE8',
       accentRing: '#FEF3C7',
       glow: 'rgba(217, 119, 6, 0.26)',
-      barGradient: 'linear-gradient(90deg, #D97706 0%, #FACC15 100%)',
+      barGradient: 'linear-gradient(90deg, #D97706 0%, #FFC928 100%)',
       pedestalGradient: 'linear-gradient(145deg, #FEFCE8 0%, #FEF3C7 100%)',
       filterKeyword: 'Assessment',
       iconSvg: `<svg class="lms-3d-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -231,10 +231,10 @@
         <rect x="28.5" y="25" width="3" height="20" rx="1.5" fill="#FFFFFF" opacity="0.4"/>
         <rect x="42" y="15" width="11" height="36" rx="4" fill="url(#acad5-b3)"/>
         <rect x="44" y="17" width="3" height="26" rx="1.5" fill="#FFFFFF" opacity="0.42"/>
-        <rect x="8" y="48.5" width="48" height="4.5" rx="2.25" fill="#1E1B4B" opacity="0.82"/>
-        <circle cx="20" cy="16" r="8" fill="#FACC15"/>
+        <rect x="8" y="48.5" width="48" height="4.5" rx="2.25" fill="#172033" opacity="0.82"/>
+        <circle cx="20" cy="16" r="8" fill="#FFC928"/>
         <circle cx="20" cy="16" r="6" fill="#D97706" opacity="0.22"/>
-        <path d="M16.8 16.2L19 18.4L23.5 13.6" stroke="#1E1B4B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M16.8 16.2L19 18.4L23.5 13.6" stroke="#172033" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
       </svg>`
     },
     {
@@ -256,7 +256,7 @@
             <stop offset="0%" stop-color="#FBCFE8"/><stop offset="40%" stop-color="#EC4899"/><stop offset="100%" stop-color="#BE185D"/>
           </linearGradient>
           <linearGradient id="acad6-gold" x1="20" y1="38" x2="44" y2="54" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stop-color="#FDE047"/><stop offset="60%" stop-color="#FACC15"/><stop offset="100%" stop-color="#D97706"/>
+            <stop offset="0%" stop-color="#FDE047"/><stop offset="60%" stop-color="#FFC928"/><stop offset="100%" stop-color="#D97706"/>
           </linearGradient>
         </defs>
         <ellipse cx="32" cy="55.5" rx="18" ry="4" fill="#DB2777" opacity="0.18"/>
@@ -264,7 +264,7 @@
         <path d="M45 17H51C52.66 17 54 18.34 54 20V22C54 27.5 50 31.5 44.5 32" stroke="#DB2777" stroke-width="3.6" stroke-linecap="round"/>
         <path d="M17 13.5C17 12.12 18.12 11 19.5 11H44.5C45.88 11 47 12.12 47 13.5V24C47 32.28 40.28 39 32 39C23.72 39 17 32.28 17 24V13.5Z" fill="url(#acad6-cup)"/>
         <path d="M21 15V23.5C21 28 23.5 31.5 27 33.2" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" opacity="0.45"/>
-        <path d="M32 16.5L33.9 20.4L38.2 21L35.1 24L35.8 28.2L32 26.2L28.2 28.2L28.9 24L25.8 21L30.1 20.4L32 16.5Z" fill="#FACC15"/>
+        <path d="M32 16.5L33.9 20.4L38.2 21L35.1 24L35.8 28.2L32 26.2L28.2 28.2L28.9 24L25.8 21L30.1 20.4L32 16.5Z" fill="#FFC928"/>
         <rect x="28.5" y="38" width="7" height="8" rx="2" fill="url(#acad6-gold)"/>
         <rect x="19" y="45" width="26" height="7.5" rx="3.75" fill="url(#acad6-gold)"/>
         <rect x="22" y="46.6" width="12" height="2" rx="1" fill="#FFFFFF" opacity="0.55"/>
@@ -294,7 +294,7 @@
         </defs>
         <ellipse cx="32" cy="55.5" rx="23" ry="4" fill="#0D9488" opacity="0.18"/>
         <path d="M30.4 10.6C31.38 10 32.62 10 33.6 10.6L53.8 22.8C55.4 23.77 54.72 26.2 52.85 26.2H11.15C9.28 26.2 8.6 23.77 10.2 22.8L30.4 10.6Z" fill="url(#acad7-roof)"/>
-        <circle cx="32" cy="19.5" r="3.2" fill="#FACC15"/>
+        <circle cx="32" cy="19.5" r="3.2" fill="#FFC928"/>
         <rect x="13" y="26" width="38" height="21" rx="2" fill="#0F766E" opacity="0.16"/>
         <rect x="15.5" y="27" width="6.5" height="19" rx="2.5" fill="url(#acad7-col)"/>
         <rect x="28.75" y="27" width="6.5" height="19" rx="2.5" fill="url(#acad7-col)"/>
@@ -323,7 +323,7 @@
             <stop offset="0%" stop-color="#A5B4FC"/><stop offset="45%" stop-color="#6366F1"/><stop offset="100%" stop-color="#3730A3"/>
           </linearGradient>
           <linearGradient id="acad8-face" x1="18" y1="24" x2="46" y2="44" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stop-color="#1E1B4B"/><stop offset="100%" stop-color="#312E81"/>
+            <stop offset="0%" stop-color="#172033"/><stop offset="100%" stop-color="#312E81"/>
           </linearGradient>
         </defs>
         <ellipse cx="32" cy="55.5" rx="20" ry="4" fill="#4338CA" opacity="0.20"/>
@@ -339,7 +339,7 @@
         <circle cx="25.5" cy="32.4" r="1.2" fill="#FFFFFF"/>
         <circle cx="37.5" cy="33.5" r="3.4" fill="#38BDF8"/>
         <circle cx="36.5" cy="32.4" r="1.2" fill="#FFFFFF"/>
-        <path d="M27.5 39.2C29 40.6 35 40.6 36.5 39.2" stroke="#FACC15" stroke-width="2" stroke-linecap="round"/>
+        <path d="M27.5 39.2C29 40.6 35 40.6 36.5 39.2" stroke="#FFC928" stroke-width="2" stroke-linecap="round"/>
       </svg>`
     }
   ];
@@ -625,7 +625,7 @@
         <div class="lms-qr-header">Ready to Learn?</div>
         <div class="lms-qr-course-title">Explore CBC Accredited Tracks</div>
         <p style="font-size:11.5px; color:#94A3B8; margin:0 0 10px; line-height:1.4;">Pick a course from our catalog to begin earning CPD credit hours.</p>
-        <button onclick="scrollToLmsCatalog()" class="lms-qr-btn" style="background:#2563EB;">Browse Catalog &rarr;</button>
+        <button onclick="scrollToLmsCatalog()" class="lms-qr-btn" style="background:#1652B8;">Browse Catalog &rarr;</button>
       `;
       return;
     }
@@ -699,9 +699,9 @@
   const CATEGORY_CONFIG = {
     'EdTech & Smart Learning': {
       theme: 'edtech',
-      color: '#1D4ED8',
-      bg: '#EFF6FF',
-      border: '#BFDBFE',
+      color: '#123F91',
+      bg: '#F1F6FF',
+      border: '#C2DAFF',
       icon: '🎒'
     },
     'ICT': {
@@ -720,8 +720,8 @@
     },
     'Curriculum': {
       theme: 'curriculum',
-      color: '#15803D',
-      bg: '#F0FDF4',
+      color: '#16875B',
+      bg: '#DDF7EA',
       border: '#BBF7D0',
       icon: '📗'
     },
@@ -878,9 +878,9 @@
 
     const cat = CATEGORY_CONFIG[c.category] || {
       theme: 'default',
-      color: '#1D4ED8',
-      bg: '#EFF6FF',
-      border: '#BFDBFE',
+      color: '#123F91',
+      bg: '#F1F6FF',
+      border: '#C2DAFF',
       icon: '📚'
     };
 
@@ -959,7 +959,7 @@
                   </div>
                 ` : ''}
               </div>
-              <div class="lms-course-footer" style="padding:16px 0 0 0; margin-top:16px; border-top:1px solid #E8E3D5; background:transparent;">
+              <div class="lms-course-footer" style="padding:16px 0 0 0; margin-top:16px; border-top:1px solid #DCE2EC; background:transparent;">
                 <div class="lms-course-price-box">
                   <span class="price-label">Tuition / Investment</span>
                   <div class="price-wrap">
@@ -1281,14 +1281,14 @@
               <span style="font-size:12px; color:var(--lms-text-muted);">Last active: ${enr.lastActiveAt ? 'Recent' : 'Today'}</span>
             </div>
             <h3 class="lms-course-title" style="font-size:17.5px; margin-bottom:6px;">${course.title}</h3>
-            <div style="font-size:12.5px; color:#2563EB; font-weight:600; margin-bottom:14px;">
+            <div style="font-size:12.5px; color:#1652B8; font-weight:600; margin-bottom:14px;">
               📖 ${lessonTitle}
             </div>
 
             <div class="lms-card-progress-wrap" style="margin-bottom:16px;">
               <div class="lms-card-progress-labels">
                 <span>Course Completion</span>
-                <span style="color:#2563EB;">${percent}%</span>
+                <span style="color:#1652B8;">${percent}%</span>
               </div>
               <div class="lms-card-progress-bar-bg">
                 <div class="lms-card-progress-bar-fill" style="width: ${percent}%;"></div>
@@ -1296,7 +1296,7 @@
             </div>
           </div>
 
-          <div style="display:flex; gap:10px; align-items:center; justify-content:space-between; border-top:1px solid #F7F3E6; padding-top:14px;">
+          <div style="display:flex; gap:10px; align-items:center; justify-content:space-between; border-top:1px solid #F1F6FF; padding-top:14px;">
             <a href="course-player.html?courseId=${enr.courseId}" class="btn ${isComplete ? 'btn-outline' : 'btn-primary'} btn-sm" style="flex:1; text-align:center;">
               ${isComplete ? 'Review Course ↻' : 'Continue Lesson →'}
             </a>
@@ -1318,15 +1318,15 @@
         <div>
           <div style="display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:10px;">
             <span class="lms-badge badge-green">✓ Verified TSC &amp; KICD CPD</span>
-            <span style="font-family:monospace; font-size:11px; color:#5B5882;">${cert.id}</span>
+            <span style="font-family:monospace; font-size:11px; color:#586174;">${cert.id}</span>
           </div>
           <h3 class="lms-course-title" style="font-size:18px; margin-bottom:6px;">${cert.courseTitle}</h3>
-          <p style="font-size:13px; color:#433F6B; margin-bottom:12px;">Issued on <strong>${cert.issueDate}</strong> with grade <strong>${cert.grade}</strong>.</p>
+          <p style="font-size:13px; color:#586174; margin-bottom:12px;">Issued on <strong>${cert.issueDate}</strong> with grade <strong>${cert.grade}</strong>.</p>
           <div style="font-size:12px; color:#059669; font-weight:600; margin-bottom:16px;">
             🏅 ${cert.accreditation}
           </div>
         </div>
-        <div style="display:flex; gap:10px; border-top:1px solid #F7F3E6; padding-top:14px;">
+        <div style="display:flex; gap:10px; border-top:1px solid #F1F6FF; padding-top:14px;">
           <a href="student-certificates.html" class="btn btn-primary btn-sm" style="flex:1; text-align:center;">View Certificate &rarr;</a>
           <button onclick="window.print()" class="btn btn-outline btn-sm">Print</button>
         </div>

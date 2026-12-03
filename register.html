@@ -8,11 +8,11 @@
   <link rel="icon" href="assets/images/instructify-logo.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/brand-tokens.css?v=2026.30">
-  <link rel="stylesheet" href="css/global.css?v=2026.30">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/brand-tokens.css?v=2026.35">
+  <link rel="stylesheet" href="css/global.css?v=2026.35">
   <link rel="stylesheet" href="css/animations.css?v=2026.17">
-  <link rel="stylesheet" href="css/components.css?v=2026.26">
+  <link rel="stylesheet" href="css/components.css?v=2026.35">
   <style>
     /* ── Page shell ── */
     * { box-sizing: border-box; }
@@ -27,7 +27,7 @@
        LEFT PANEL
     ══════════════════════════════════ */
     .auth-panel-left {
-      background: linear-gradient(150deg, #1E1B4B 0%, #2563EB 65%, #1D4ED8 100%);
+      background: linear-gradient(150deg, #172033 0%, #1652B8 65%, #123F91 100%);
       display: flex;
       flex-direction: column;
       padding: 44px 48px;
@@ -52,7 +52,7 @@
       bottom: -15%; left: -8%;
       width: 350px; height: 350px;
       border-radius: 50%;
-      background: rgba(37, 99, 235,0.12);
+      background: rgba(22, 82, 184,0.12);
       filter: blur(60px);
       pointer-events: none;
     }
@@ -146,7 +146,7 @@
       align-items: center;
       justify-content: center;
       padding: 48px 52px;
-      background: var(--background, #FFFDF7);
+      background: var(--background, #F6F8FC);
       overflow-y: auto;
       min-height: 100vh;
     }
@@ -159,12 +159,12 @@
       justify-content: space-between;
       margin-bottom: 24px;
       padding-bottom: 16px;
-      border-bottom: 1px solid #E8E3D5;
+      border-bottom: 1px solid #DCE2EC;
     }
 
     /* Tab group */
     .tab-group {
-      background: #E8E3D5;
+      background: #DCE2EC;
       padding: 4px; border-radius: 999px;
       display: flex; gap: 4px;
       margin-bottom: 24px;
@@ -172,28 +172,28 @@
     .tab-btn {
       flex: 1; border: none; background: transparent;
       padding: 9px 18px; font-size: 13.5px; font-weight: 700;
-      color: var(--text-muted, #433F6B);
+      color: var(--text-muted, #586174);
       border-radius: 999px; cursor: pointer;
       transition: all 0.2s ease;
       font-family: var(--font-heading);
     }
     .tab-btn.active {
-      background: #2563EB !important;
+      background: #1652B8 !important;
       color: #FFFFFF !important;
-      box-shadow: 0 4px 14px rgba(37, 99, 235,0.30);
+      box-shadow: 0 4px 14px rgba(22, 82, 184,0.30);
     }
 
     /* Headings */
     .auth-heading {
       font-family: var(--font-heading) !important;
       font-size: 24px; font-weight: 700; line-height: 1.2;
-      color: #1E1B4B !important; /* deep charcoal slate: blends with the website, zero purple shade */
+      color: #172033 !important; /* deep charcoal slate: blends with the website, zero purple shade */
       margin: 0 0 6px;
       letter-spacing: -0.02em;
     }
     .auth-subheading {
       font-size: 13.5px;
-      color: #433F6B !important;
+      color: #586174 !important;
       margin: 0 0 22px;
     }
 
@@ -201,20 +201,20 @@
     .form-label {
       display: block; margin-bottom: 5px;
       font-size: 13.5px; font-weight: 700;
-      color: #1E1B4B;
+      color: #172033;
     }
     .form-input {
       width: 100%; padding: 11px 15px;
-      border: 1.5px solid #E8E3D5;
+      border: 1.5px solid #DCE2EC;
       border-radius: 10px;
-      background: #fff; color: #1E1B4B;
+      background: #fff; color: #172033;
       font-size: 14px; font-weight: 500;
       outline: none;
       transition: border-color 0.2s, box-shadow 0.2s;
     }
     .form-input:focus {
-      border-color: #2563EB;
-      box-shadow: 0 0 0 3px rgba(37, 99, 235,0.15);
+      border-color: #1652B8;
+      box-shadow: 0 0 0 3px rgba(22, 82, 184,0.15);
     }
     .form-row-2 {
       display: grid;
@@ -231,31 +231,31 @@
     /* Role selector */
     .role-selector { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; margin-bottom: 18px; }
     .role-card {
-      border: 2px solid #E8E3D5; border-radius: 12px;
+      border: 2px solid #DCE2EC; border-radius: 12px;
       padding: 12px 8px; text-align: center;
       cursor: pointer; background: #fff;
       transition: all 0.2s ease;
     }
-    .role-card:hover, .role-card.selected { border-color: #2563EB; background: #EEF4FF; }
+    .role-card:hover, .role-card.selected { border-color: #1652B8; background: #EEF4FF; }
     .role-card-icon { font-size: 1.4rem; margin-bottom: 4px; }
-    .role-card-name { font-size: 11.5px; font-weight: 700; color: #1E1B4B; }
-    .role-card-desc { font-size: 0.62rem; color: var(--text-muted, #433F6B); margin-top: 2px; }
+    .role-card-name { font-size: 11.5px; font-weight: 700; color: #172033; }
+    .role-card-desc { font-size: 0.62rem; color: var(--text-muted, #586174); margin-top: 2px; }
 
     /* Divider */
     .divider-text {
       display: flex; align-items: center; gap: 14px;
       margin: 20px 0;
       font-size: 12.5px; font-weight: 600;
-      color: var(--text-muted, #433F6B);
+      color: var(--text-muted, #586174);
     }
     .divider-text::before, .divider-text::after {
-      content: ''; flex: 1; height: 1px; background: #E8E3D5;
+      content: ''; flex: 1; height: 1px; background: #DCE2EC;
     }
 
     /* Buttons */
     .btn-outline {
-      border: 1.5px solid #2563EB !important;
-      color: #2563EB !important;
+      border: 1.5px solid #1652B8 !important;
+      color: #1652B8 !important;
       background: #fff !important;
       font-weight: 700 !important;
     }
@@ -364,12 +364,12 @@
     <!-- Mobile Brand Header (visible on ≤960px) -->
     <div class="auth-mobile-header">
       <a href="index.html" aria-label="Instructify Kenya Home" style="text-decoration:none;">
-        <span style="font-family: var(--font-heading); font-weight:800; font-size:1.4rem; color:#2563EB;">
-          Instruct<span style="color:#2563EB;">ify</span>
+        <span style="font-family: var(--font-heading); font-weight:800; font-size:1.4rem; color:#1652B8;">
+          Instruct<span style="color:#1652B8;">ify</span>
         </span>
-        <span style="font-family: var(--font-heading); font-size:0.75rem; font-weight:800; color:#2563EB; letter-spacing:2px; margin-left:4px;">KENYA</span>
+        <span style="font-family: var(--font-heading); font-size:0.75rem; font-weight:800; color:#1652B8; letter-spacing:2px; margin-left:4px;">KENYA</span>
       </a>
-      <a href="index.html" class="auth-back-link" style="color:#2563EB; font-size:13px; font-weight:700; text-decoration:none; display:inline-flex; align-items:center; gap:4px;">← Back to Home</a>
+      <a href="index.html" class="auth-back-link" style="color:#1652B8; font-size:13px; font-weight:700; text-decoration:none; display:inline-flex; align-items:center; gap:4px;">← Back to Home</a>
     </div>
 
     <div class="auth-form-container animate-fade-in">
@@ -400,7 +400,7 @@
           <div class="form-group" style="margin-bottom:22px;">
             <div style="display:flex;justify-content:space-between;margin-bottom:5px;">
               <label class="form-label" for="signin-password">Password</label>
-              <a href="forgot-password.html" style="font-size:13px;color:#2563EB;background:none;border:none;cursor:pointer;font-weight:700;padding:0;text-decoration:none;">Forgot password?</a>
+              <a href="forgot-password.html" style="font-size:13px;color:#1652B8;background:none;border:none;cursor:pointer;font-weight:700;padding:0;text-decoration:none;">Forgot password?</a>
             </div>
             <div class="ik-password-wrapper">
               <input type="password" id="signin-password" class="form-input" placeholder="Your password" required autocomplete="current-password">
@@ -408,14 +408,14 @@
             </div>
           </div>
 
-          <button type="submit" id="signin-btn" style="width:100%;background:#FACC15;color:#1E1B4B;font-family: var(--font-heading);font-size:15px;font-weight:700;padding:13px;border-radius:9px;border:none;cursor:pointer;box-shadow:0 4px 16px rgba(250, 204, 21, 0.35);transition:opacity 0.2s;margin-top:8px;margin-bottom:24px;">
+          <button type="submit" id="signin-btn" style="width:100%;background:#FFC928;color:#172033;font-family: var(--font-heading);font-size:15px;font-weight:700;padding:13px;border-radius:9px;border:none;cursor:pointer;box-shadow:0 4px 16px rgba(255, 201, 40, 0.35);transition:opacity 0.2s;margin-top:8px;margin-bottom:24px;">
             Sign In to Instructify
           </button>
         </form>
 
-        <p style="text-align:center;font-size:13.5px;color:var(--text-muted,#433F6B);margin:0;">
+        <p style="text-align:center;font-size:13.5px;color:var(--text-muted,#586174);margin:0;">
           Don't have an account?
-          <button onclick="switchTab('signup')" style="color:#2563EB;background:none;border:none;cursor:pointer;font-weight:700;font-size:13.5px;">Create one free ↗</button>
+          <button onclick="switchTab('signup')" style="color:#1652B8;background:none;border:none;cursor:pointer;font-weight:700;font-size:13.5px;">Create one free ↗</button>
         </p>
       </div>
 
@@ -449,13 +449,13 @@
           <input type="hidden" id="selected-role" value="learner">
 
           <!-- Role Guidance Notices -->
-          <div id="role-notice-learner" class="role-notice" style="margin-top:12px; padding:10px 14px; background:#F0FDF4; border:1px solid #BBF7D0; border-radius:8px; font-size:12.5px; color:#166534; display:block; line-height:1.5;">
+          <div id="role-notice-learner" class="role-notice" style="margin-top:12px; padding:10px 14px; background:#DDF7EA; border:1px solid #BBF7D0; border-radius:8px; font-size:12.5px; color:#166534; display:block; line-height:1.5;">
             <span>ℹ️</span> <strong>Learner Account:</strong> Browse and enrol in CPD programmes, self-paced skills courses, and earn verifiable certificates.
           </div>
-          <div id="role-notice-trainer" class="role-notice" style="margin-top:12px; padding:10px 14px; background:#EFF6FF; border:1px solid #BFDBFE; border-radius:8px; font-size:12.5px; color:#1E40AF; display:none; line-height:1.5;">
-            <span>🛡️</span> <strong>Educator Approval Notice:</strong> Course creation and publishing access is subject to pedagogical review and verification. You can draft courses in the <a href="educator-studio.html" style="color:#1D4ED8; font-weight:700; text-decoration:underline;">Educator Studio</a> while your credentials are authenticated.
+          <div id="role-notice-trainer" class="role-notice" style="margin-top:12px; padding:10px 14px; background:#F1F6FF; border:1px solid #C2DAFF; border-radius:8px; font-size:12.5px; color:#123F91; display:none; line-height:1.5;">
+            <span>🛡️</span> <strong>Educator Approval Notice:</strong> Course creation and publishing access is subject to pedagogical review and verification. You can draft courses in the <a href="educator-studio.html" style="color:#123F91; font-weight:700; text-decoration:underline;">Educator Studio</a> while your credentials are authenticated.
           </div>
-          <div id="role-notice-institution" class="role-notice" style="margin-top:12px; padding:10px 14px; background:#FEF9C3; border:1px solid #FDE68A; border-radius:8px; font-size:12.5px; color:#92400E; display:none; line-height:1.5;">
+          <div id="role-notice-institution" class="role-notice" style="margin-top:12px; padding:10px 14px; background:#FFF2B8; border:1px solid #FDE68A; border-radius:8px; font-size:12.5px; color:#92400E; display:none; line-height:1.5;">
             <span>🏫</span> <strong>Institution Portal:</strong> For institutional staff training, cohort progress, or ICT transformation: you can register here or <a href="contact.html#consultation-form" style="color:#B45309; font-weight:700; text-decoration:underline;">book an institutional consultation directly →</a>
           </div>
         </div>
@@ -499,14 +499,14 @@
             </div>
           </div>
 
-          <button type="submit" id="signup-btn" style="width:100%;background:#FACC15;color:#1E1B4B;font-family: var(--font-heading);font-size:15px;font-weight:700;padding:13px;border-radius:9px;border:none;cursor:pointer;box-shadow:0 4px 16px rgba(250, 204, 21, 0.35);transition:opacity 0.2s;">
+          <button type="submit" id="signup-btn" style="width:100%;background:#FFC928;color:#172033;font-family: var(--font-heading);font-size:15px;font-weight:700;padding:13px;border-radius:9px;border:none;cursor:pointer;box-shadow:0 4px 16px rgba(255, 201, 40, 0.35);transition:opacity 0.2s;">
             Create Free Account
           </button>
         </form>
 
-        <p style="text-align:center;font-size:13.5px;color:var(--text-muted,#433F6B);margin-top:18px;">
+        <p style="text-align:center;font-size:13.5px;color:var(--text-muted,#586174);margin-top:18px;">
           Already have an account?
-          <button onclick="switchTab('signin')" style="color:#2563EB;background:none;border:none;cursor:pointer;font-weight:700;font-size:13.5px;">Sign in here ↗</button>
+          <button onclick="switchTab('signin')" style="color:#1652B8;background:none;border:none;cursor:pointer;font-weight:700;font-size:13.5px;">Sign in here ↗</button>
         </p>
       </div>
 
