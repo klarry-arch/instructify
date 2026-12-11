@@ -376,7 +376,7 @@
           '<button type="button" class="wa-follow-pop-close" aria-label="Close Follow Channel card">&times;</button>' +
         '</div>' +
         '<div class="wa-follow-pop-qr">' +
-          '<img src="' + prefix + 'assets/images/whatsapp-channel-qr.svg?v=2026.38" alt="Scan to follow Instructify Kenya on WhatsApp" width="132" height="132" loading="lazy">' +
+          '<img src="' + prefix + 'assets/images/whatsapp-channel-qr.svg?v=2026.39" alt="Scan to follow Instructify Kenya on WhatsApp" width="132" height="132" loading="lazy">' +
         '</div>' +
         '<p class="wa-follow-pop-desc">Get weekly CBC resources, AI teaching tips &amp; school-tech updates — free and private.</p>' +
         '<a href="' + CHANNEL_URL + '" target="_blank" rel="noopener noreferrer" class="wa-follow-pop-cta">Follow on WhatsApp &rarr;</a>' +

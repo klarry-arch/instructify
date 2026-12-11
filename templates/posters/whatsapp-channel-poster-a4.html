@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scan to Follow Instructify Kenya on WhatsApp — Printable A4 &amp; Social QR Poster</title>
+  <link rel="icon" href="../../assets/images/instructify-logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    body {
+      font-family: "Inter", "Segoe UI", Arial, sans-serif;
+      background: #F6F8FC;
+      color: #172033;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 24px 16px 48px;
+      gap: 20px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    /* Non-printing Controls Bar */
+    .poster-controls {
+      width: 100%;
+      max-width: 1240px;
+      background: #FFFFFF;
+      border: 1px solid #DCE2EC;
+      border-radius: 16px;
+      padding: 18px 22px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      box-shadow: 0 8px 28px rgba(20, 45, 80, 0.07);
+    }
+
+    .poster-controls h1 {
+      font-size: 16px;
+      font-weight: 800;
+      color: #172033;
+      margin-bottom: 3px;
+    }
+
+    .poster-controls p {
+      font-size: 13.5px;
+      color: #586174;
+    }
+
+    .ctrl-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .ctrl-btn {
+      min-height: 44px;
+      padding: 9px 16px;
+      border-radius: 10px;
+      border: 1.5px solid #DCE2EC;
+      background: #FFFFFF;
+      color: #172033;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .ctrl-btn.active {
+      background: #1652B8;
+      border-color: #1652B8;
+      color: #FFFFFF;
+    }
+
+    .ctrl-btn--primary {
+      background: #FFC928;
+      border-color: #FFC928;
+      color: #172033;
+    }
+
+    .ctrl-btn--primary:hover {
+      background: #E5AE00;
+      border-color: #E5AE00;
+    }
+
+    .poster-stage {
+      width: 100%;
+      max-width: 1240px;
+      overflow-x: auto;
+      display: flex;
+      justify-content: center;
+    }
+
+    /* ============================================================
+       A4 PRINTABLE POSTER CANVAS (1240 x 1754 — exact A4 ratio)
+       ============================================================ */
+    .poster-canvas {
+      width: 1240px;
+      height: 1754px;
+      background: #FFFFFF;
+      border-radius: 24px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 24px 60px rgba(18, 63, 145, 0.16);
+      position: relative;
+      flex-shrink: 0;
+    }
+
+    /* Social 4:5 Mode (1080 x 1350) */
+    .poster-canvas.mode-social {
+      width: 1080px;
+      height: 1350px;
+    }
+
+    /* Top Hero Band */
+    .poster-top {
+      background: linear-gradient(140deg, #123F91 0%, #1652B8 65%, #246BCE 100%);
+      color: #FFFFFF;
+      padding: 58px 72px 92px;
+      position: relative;
+    }
+
+    .poster-canvas.mode-social .poster-top {
+      padding: 42px 58px 70px;
+    }
+
+    .poster-top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 42px;
+    }
+
+    .poster-canvas.mode-social .poster-top-bar {
+      margin-bottom: 26px;
+    }
+
+    .poster-logo-pill {
+      display: inline-flex;
+      align-items: center;
+      background: #FFFFFF;
+      padding: 14px 26px;
+      border-radius: 18px;
+      box-shadow: 0 8px 24px rgba(13, 48, 111, 0.18);
+    }
+
+    .poster-logo-pill img {
+      height: 46px;
+      width: auto;
+      display: block;
+    }
+
+    .poster-canvas.mode-social .poster-logo-pill {
+      padding: 11px 20px;
+    }
+
+    .poster-canvas.mode-social .poster-logo-pill img {
+      height: 38px;
+    }
+
+    .poster-channel-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 24px;
+      border-radius: 999px;
+      background: #FFC928;
+      color: #172033;
+      font-size: 18px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .poster-canvas.mode-social .poster-channel-pill {
+      font-size: 15px;
+      padding: 10px 18px;
+    }
+
+    .poster-headline {
+      font-size: 66px;
+      font-weight: 800;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      color: #FFFFFF;
+      margin-bottom: 18px;
+      max-width: 980px;
+    }
+
+    .poster-canvas.mode-social .poster-headline {
+      font-size: 52px;
+      margin-bottom: 14px;
+    }
+
+    .poster-sub {
+      font-size: 25px;
+      line-height: 1.5;
+      color: #DCE8FF;
+      max-width: 920px;
+    }
+
+    .poster-canvas.mode-social .poster-sub {
+      font-size: 20px;
+    }
+
+    /* Centerpiece QR Card */
+    .poster-main {
+      flex: 1;
+      padding: 0 72px 44px;
+      margin-top: -54px;
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      gap: 32px;
+    }
+
+    .poster-canvas.mode-social .poster-main {
+      padding: 0 58px 28px;
+      margin-top: -42px;
+      gap: 20px;
+    }
+
+    .qr-showcase {
+      width: 100%;
+      background: #FFFFFF;
+      border: 2px solid #DCEAFF;
+      border-radius: 32px;
+      padding: 46px 48px 40px;
+      box-shadow: 0 22px 54px rgba(18, 63, 145, 0.14);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .poster-canvas.mode-social .qr-showcase {
+      padding: 30px 36px 26px;
+      border-radius: 26px;
+    }
+
+    .qr-channel-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 20px;
+      border-radius: 999px;
+      background: #DDF7EA;
+      border: 1.5px solid #A7E4C8;
+      color: #126A49;
+      font-size: 19px;
+      font-weight: 800;
+      margin-bottom: 26px;
+    }
+
+    .poster-canvas.mode-social .qr-channel-tag {
+      font-size: 16px;
+      margin-bottom: 18px;
+    }
+
+    .qr-frame-xl {
+      padding: 24px;
+      border-radius: 28px;
+      background: #FFFFFF;
+      border: 3px solid #1652B8;
+      box-shadow: 0 12px 32px rgba(22, 82, 184, 0.1);
+      margin-bottom: 24px;
+    }
+
+    .poster-canvas.mode-social .qr-frame-xl {
+      padding: 16px;
+      border-radius: 22px;
+      margin-bottom: 18px;
+    }
+
+    .qr-frame-xl img {
+      width: 470px;
+      height: 470px;
+      display: block;
+    }
+
+    .poster-canvas.mode-social .qr-frame-xl img {
+      width: 340px;
+      height: 340px;
+    }
+
+    .qr-url-pill {
+      display: inline-block;
+      padding: 10px 26px;
+      border-radius: 12px;
+      background: #F1F6FF;
+      border: 1.5px solid #DCEAFF;
+      color: #123F91;
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      margin-bottom: 26px;
+    }
+
+    .poster-canvas.mode-social .qr-url-pill {
+      font-size: 20px;
+      padding: 8px 20px;
+      margin-bottom: 18px;
+    }
+
+    .qr-steps-row {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .qr-step {
+      background: #F6F8FC;
+      border: 1px solid #E2E7EF;
+      border-radius: 16px;
+      padding: 18px 16px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      text-align: left;
+    }
+
+    .poster-canvas.mode-social .qr-step {
+      padding: 13px 14px;
+      gap: 10px;
+    }
+
+    .qr-step-num {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: #1652B8;
+      color: #FFFFFF;
+      font-size: 18px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .poster-canvas.mode-social .qr-step-num {
+      width: 32px;
+      height: 32px;
+      font-size: 15px;
+    }
+
+    .qr-step-text {
+      font-size: 18px;
+      font-weight: 700;
+      line-height: 1.3;
+      color: #172033;
+    }
+
+    .poster-canvas.mode-social .qr-step-text {
+      font-size: 15px;
+    }
+
+    /* Topics Strip */
+    .pillars-strip {
+      width: 100%;
+      text-align: center;
+    }
+
+    .pillars-label {
+      font-size: 17px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #1652B8;
+      margin-bottom: 14px;
+    }
+
+    .poster-canvas.mode-social .pillars-label {
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+
+    .pillars-pills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .pillars-pills span {
+      padding: 10px 20px;
+      border-radius: 999px;
+      background: #F1F6FF;
+      border: 1.5px solid #DCEAFF;
+      color: #123F91;
+      font-size: 18px;
+      font-weight: 700;
+    }
+
+    .poster-canvas.mode-social .pillars-pills span {
+      padding: 8px 16px;
+      font-size: 15px;
+    }
+
+    /* Bottom Footer Strip */
+    .poster-footer {
+      background: #0D306F;
+      color: #FFFFFF;
+      padding: 32px 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      border-top: 5px solid #FFC928;
+    }
+
+    .poster-canvas.mode-social .poster-footer {
+      padding: 24px 58px;
+    }
+
+    .poster-footer-privacy {
+      font-size: 18px;
+      font-weight: 600;
+      color: #DCE8FF;
+      line-height: 1.45;
+    }
+
+    .poster-canvas.mode-social .poster-footer-privacy {
+      font-size: 15px;
+    }
+
+    .poster-footer-contact {
+      text-align: right;
+      font-size: 19px;
+      font-weight: 700;
+      color: #FFFFFF;
+      line-height: 1.45;
+      white-space: nowrap;
+    }
+
+    .poster-canvas.mode-social .poster-footer-contact {
+      font-size: 16px;
+    }
+
+    @media print {
+      body {
+        background: #FFFFFF;
+        padding: 0;
+        gap: 0;
+      }
+
+      .poster-controls {
+        display: none !important;
+      }
+
+      .poster-stage {
+        max-width: none;
+        overflow: visible;
+      }
+
+      .poster-canvas {
+        width: 210mm !important;
+        height: 297mm !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="poster-controls">
+    <div>
+      <h1>Instructify Kenya — Branded WhatsApp Channel QR Poster</h1>
+      <p>Ready for A4 school noticeboards, workshop slides, brochures, or social sharing. Click Print to export A4 PDF.</p>
+    </div>
+    <div class="ctrl-actions">
+      <button type="button" class="ctrl-btn active" id="btn-mode-a4">A4 Printable (1240 &times; 1754)</button>
+      <button type="button" class="ctrl-btn" id="btn-mode-social">Social Card (1080 &times; 1350)</button>
+      <a href="../../downloads/whatsapp-channel-poster-a4.png" download="instructify-whatsapp-poster-a4.png"
+        class="ctrl-btn">Download A4 PNG</a>
+      <a href="../../downloads/whatsapp-channel-poster-social-1080x1350.png"
+        download="instructify-whatsapp-poster-social.png" class="ctrl-btn">Download Social PNG</a>
+      <button type="button" class="ctrl-btn ctrl-btn--primary" onclick="window.print()">Print / Save A4 PDF</button>
+      <a href="../../whatsapp.html" class="ctrl-btn">Back to Channel</a>
+    </div>
+  </div>
+
+  <div class="poster-stage">
+    <section id="poster-canvas" class="poster-canvas" aria-label="Scan to Follow Instructify Kenya on WhatsApp Poster">
+      <header class="poster-top">
+        <div class="poster-top-bar">
+          <div class="poster-logo-pill">
+            <img src="../../assets/images/instructify-kenya-logo.png" alt="Instructify Kenya Logo">
+          </div>
+          <span class="poster-channel-pill">Official WhatsApp Channel</span>
+        </div>
+
+        <h2 class="poster-headline">Scan to Follow Instructify Kenya on WhatsApp</h2>
+        <p class="poster-sub">
+          Practical CBC resources, AI teaching tips, Microsoft 365 workflows, and digital-learning updates for Kenyan
+          teachers, school leaders, and parents.
+        </p>
+      </header>
+
+      <div class="poster-main">
+        <div class="qr-showcase">
+          <span class="qr-channel-tag">Instructify Kenya | Education &amp; Technology</span>
+          <div class="qr-frame-xl">
+            <img src="../../assets/images/whatsapp-channel-qr.svg?v=2026.39"
+              alt="Branded QR code to follow Instructify Kenya Education and Technology on WhatsApp" width="470"
+              height="470">
+          </div>
+          <span class="qr-url-pill">instructify.co.ke/whatsapp</span>
+
+          <div class="qr-steps-row">
+            <div class="qr-step">
+              <span class="qr-step-num">1</span>
+              <span class="qr-step-text">Open your phone camera or WhatsApp</span>
+            </div>
+            <div class="qr-step">
+              <span class="qr-step-num">2</span>
+              <span class="qr-step-text">Point at the QR code above</span>
+            </div>
+            <div class="qr-step">
+              <span class="qr-step-num">3</span>
+              <span class="qr-step-text">Tap Follow &amp; turn on notifications</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="pillars-strip">
+          <div class="pillars-label">What Followers Receive Weekly</div>
+          <div class="pillars-pills">
+            <span>Teaching Practice</span>
+            <span>CBC Resources</span>
+            <span>Education Tech &amp; AI</span>
+            <span>School Management</span>
+            <span>Parent Support</span>
+          </div>
+        </div>
+      </div>
+
+      <footer class="poster-footer">
+        <div class="poster-footer-privacy">
+          Free public channel &bull; Your phone number stays private<br>
+          ODPC learner-privacy &amp; child-safeguarding aligned
+        </div>
+        <div class="poster-footer-contact">
+          School Training &amp; Support: +254 143 024 416<br>
+          info@instructify.co.ke &bull; instructify.co.ke
+        </div>
+      </footer>
+    </section>
+  </div>
+
+  <script>
+    (function () {
+      const canvas = document.getElementById('poster-canvas');
+      const btnA4 = document.getElementById('btn-mode-a4');
+      const btnSocial = document.getElementById('btn-mode-social');
+      if (!canvas || !btnA4 || !btnSocial) return;
+
+      btnA4.addEventListener('click', () => {
+        canvas.classList.remove('mode-social');
+        btnA4.classList.add('active');
+        btnSocial.classList.remove('active');
+      });
+
+      btnSocial.addEventListener('click', () => {
+        canvas.classList.add('mode-social');
+        btnSocial.classList.add('active');
+        btnA4.classList.remove('active');
+      });
+    })();
+  </script>
+</body>
+
+</html>
