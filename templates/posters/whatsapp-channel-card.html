@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WhatsApp Channel Visual Card (1080x1350) | Instructify Kenya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Inter", "Segoe UI", Arial, sans-serif;
+      background: #F6F8FC;
+      color: #172033;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 24px 16px 48px;
+      gap: 20px;
+    }
+
+    .studio-controls {
+      width: 100%;
+      max-width: 1080px;
+      background: #FFFFFF;
+      border: 1px solid #DCE2EC;
+      border-radius: 16px;
+      padding: 18px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: 0 8px 28px rgba(20, 45, 80, 0.07);
+    }
+
+    .studio-controls h1 {
+      font-size: 16px;
+      font-weight: 800;
+      color: #172033;
+    }
+
+    .studio-controls p {
+      font-size: 13.5px;
+      color: #586174;
+    }
+
+    .preset-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .preset-btn {
+      min-height: 44px;
+      padding: 8px 14px;
+      border-radius: 10px;
+      border: 1.5px solid #DCE2EC;
+      background: #FFFFFF;
+      color: #172033;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .preset-btn.active {
+      background: #1652B8;
+      border-color: #1652B8;
+      color: #FFFFFF;
+    }
+
+    .print-btn {
+      min-height: 44px;
+      padding: 8px 18px;
+      border-radius: 10px;
+      border: none;
+      background: #FFC928;
+      color: #172033;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 800;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+    }
+
+    /* 1080x1350 Exportable Canvas (scales smoothly on smaller viewports) */
+    .canvas-wrap {
+      width: 100%;
+      max-width: 1080px;
+      overflow-x: auto;
+    }
+
+    .wa-card-canvas {
+      width: 1080px;
+      height: 1350px;
+      background: linear-gradient(155deg, #123F91 0%, #1652B8 62%, #0D306F 100%);
+      color: #FFFFFF;
+      padding: 68px 72px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      overflow: hidden;
+      border-radius: 28px;
+      box-shadow: 0 24px 60px rgba(13, 48, 111, 0.28);
+    }
+
+    .wa-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 16px;
+      background: #FFFFFF;
+      padding: 14px 24px;
+      border-radius: 18px;
+    }
+
+    .brand-chip img {
+      height: 44px;
+      width: auto;
+    }
+
+    .pillar-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 12px 24px;
+      border-radius: 999px;
+      background: #FFC928;
+      color: #172033;
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .wa-card-body {
+      margin-block: 32px;
+    }
+
+    .wa-card-headline {
+      font-size: 68px;
+      font-weight: 800;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      color: #FFFFFF;
+      margin-bottom: 24px;
+    }
+
+    .wa-card-sub {
+      font-size: 28px;
+      line-height: 1.48;
+      color: #DCE8FF;
+      margin-bottom: 36px;
+      max-width: 860px;
+    }
+
+    .wa-card-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .wa-card-list li {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      padding: 24px 28px;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.11);
+      border: 1.5px solid rgba(255, 255, 255, 0.2);
+      font-size: 28px;
+      font-weight: 700;
+      line-height: 1.3;
+      color: #FFFFFF;
+    }
+
+    .item-num {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: #FFC928;
+      color: #172033;
+      font-size: 24px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .wa-card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 28px;
+      padding: 28px 34px;
+      border-radius: 24px;
+      background: #FFFFFF;
+      color: #172033;
+    }
+
+    .wa-footer-cta-title {
+      font-size: 26px;
+      font-weight: 800;
+      color: #123F91;
+      margin-bottom: 6px;
+    }
+
+    .wa-footer-cta-sub {
+      font-size: 21px;
+      font-weight: 600;
+      color: #586174;
+    }
+
+    .wa-footer-qr {
+      width: 120px;
+      height: 120px;
+      border-radius: 14px;
+      border: 2px solid #DCEAFF;
+      padding: 6px;
+      background: #FFFFFF;
+      flex-shrink: 0;
+    }
+
+    @media print {
+      body {
+        background: #FFFFFF;
+        padding: 0;
+      }
+
+      .studio-controls {
+        display: none;
+      }
+
+      .wa-card-canvas {
+        border-radius: 0;
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="studio-controls">
+    <div>
+      <h1>Instructify WhatsApp Channel Card Studio (1080 &times; 1350)</h1>
+      <p>Switch between all 5 editorial pillars or click any text on the graphic to edit before capturing.</p>
+    </div>
+    <div class="preset-row" role="group" aria-label="Content pillar presets">
+      <button type="button" class="preset-btn active" data-preset="cbc">CBC Quick Checks</button>
+      <button type="button" class="preset-btn" data-preset="ai">Education Tech &amp; AI</button>
+      <button type="button" class="preset-btn" data-preset="teaching">Teaching Practice</button>
+      <button type="button" class="preset-btn" data-preset="school">School Management</button>
+      <button type="button" class="preset-btn" data-preset="parent">Parent Support</button>
+      <button type="button" class="print-btn" onclick="window.print()">Print / Save PDF</button>
+      <a href="../../whatsapp.html" class="preset-btn" style="text-decoration:none; display:inline-flex; align-items:center;">Back to Channel</a>
+    </div>
+  </div>
+
+  <div class="canvas-wrap">
+    <section class="wa-card-canvas" aria-label="1080 by 1350 WhatsApp Channel Visual Graphic">
+      <header class="wa-card-top">
+        <div class="brand-chip">
+          <img src="../../assets/images/instructify-kenya-logo.png" alt="Instructify Kenya Logo">
+        </div>
+        <span class="pillar-pill" id="card-pill" contenteditable="true">CBC Resources</span>
+      </header>
+
+      <div class="wa-card-body">
+        <h2 class="wa-card-headline" id="card-headline" contenteditable="true">
+          5 quick checks before starting a CBC lesson
+        </h2>
+        <p class="wa-card-sub" id="card-sub" contenteditable="true">
+          A strong lesson starts before entering class. Review these five checks for every CBC strand.
+        </p>
+        <ol class="wa-card-list" id="card-list">
+          <li><span class="item-num">1</span><span contenteditable="true">Confirm the specific learning outcome</span></li>
+          <li><span class="item-num">2</span><span contenteditable="true">Verify available classroom materials</span></li>
+          <li><span class="item-num">3</span><span contenteditable="true">Plan for learner differences and inclusion</span></li>
+          <li><span class="item-num">4</span><span contenteditable="true">Choose a practical assessment method</span></li>
+          <li><span class="item-num">5</span><span contenteditable="true">Connect the task to real-life application</span></li>
+        </ol>
+      </div>
+
+      <footer class="wa-card-footer">
+        <div>
+          <div class="wa-footer-cta-title">Follow Instructify Kenya | Education &amp; Technology</div>
+          <div class="wa-footer-cta-sub">Scan the QR code or visit instructify.co.ke/whatsapp</div>
+        </div>
+        <img src="../../assets/images/whatsapp-channel-qr.svg" alt="Scan to follow Instructify Kenya on WhatsApp"
+          class="wa-footer-qr" width="120" height="120">
+      </footer>
+    </section>
+  </div>
+
+  <script>
+    (function () {
+      const PRESETS = {
+        cbc: {
+          pill: 'CBC Resources',
+          headline: '5 quick checks before starting a CBC lesson',
+          sub: 'A strong lesson starts before entering class. Review these five checks for every CBC strand.',
+          items: [
+            'Confirm the specific learning outcome',
+            'Verify available classroom materials',
+            'Plan for learner differences and inclusion',
+            'Choose a practical assessment method',
+            'Connect the task to real-life application'
+          ]
+        },
+        ai: {
+          pill: 'Education Technology',
+          headline: '5 safe habits when using AI in lesson prep',
+          sub: 'Use AI to save planning time while upholding teacher judgement and ODPC learner privacy.',
+          items: [
+            'Start with official KICD strand outcomes',
+            'Never paste learner names or marks into AI',
+            'Adapt activities to local Kenyan examples',
+            'Fact-check every quiz and rubric before class',
+            'Use saved hours for direct learner mentorship'
+          ]
+        },
+        teaching: {
+          pill: 'Teaching Practice',
+          headline: '5 ways to boost active learner participation',
+          sub: 'Simple, low-prep classroom routines that engage large and mixed-ability Kenyan classes.',
+          items: [
+            'Open with a 2-minute real-world question',
+            'Use Think-Pair-Share before cold calling',
+            'Assign clear roles inside every learner group',
+            'Check understanding with quick hand signals',
+            'Close with one learner-led summary takeaway'
+          ]
+        },
+        school: {
+          pill: 'School Management',
+          headline: '5 steps to successful school ICT adoption',
+          sub: 'Turn hardware and software investments into measurable term-by-term teaching impact.',
+          items: [
+            'Align ICT goals with CBC teaching priorities',
+            'Train teachers on real next-day lesson workflows',
+            'Appoint internal digital champions per department',
+            'Standardise secure parent and staff communication',
+            'Review staff adoption milestones every term'
+          ]
+        },
+        parent: {
+          pill: 'Parent Support',
+          headline: '5 habits for safe digital learning at home',
+          sub: 'Practical routines Kenyan parents can use to balance homework, curiosity, and online safety.',
+          items: [
+            'Keep shared learning devices in family spaces',
+            'Agree on clear daily homework and screen times',
+            'Talk openly about online scams and strangers',
+            'Protect passwords and family personal details',
+            'Ask your child to explain one new skill weekly'
+          ]
+        }
+      };
+
+      const pillEl = document.getElementById('card-pill');
+      const headEl = document.getElementById('card-headline');
+      const subEl = document.getElementById('card-sub');
+      const listEl = document.getElementById('card-list');
+
+      document.querySelectorAll('.preset-btn[data-preset]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const data = PRESETS[btn.getAttribute('data-preset')];
+          if (!data) return;
+          document.querySelectorAll('.preset-btn[data-preset]').forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          pillEl.textContent = data.pill;
+          headEl.textContent = data.headline;
+          subEl.textContent = data.sub;
+          listEl.innerHTML = data.items
+            .map((item, idx) => `<li><span class="item-num">${idx + 1}</span><span contenteditable="true">${item}</span></li>`)
+            .join('');
+        });
+      });
+    })();
+  </script>
+</body>
+
+</html>

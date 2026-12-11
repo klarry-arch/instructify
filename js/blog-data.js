@@ -74,6 +74,41 @@ const BLOG_INFO = {
 
 const BLOG_ARTICLES = [
   {
+    id: "ai-cbc-lesson-planning",
+    slug: "ai-cbc-lesson-planning",
+    title: "How AI Can Help Teachers Prepare Better CBC Lessons",
+    subtitle: "Discover practical ways Kenyan teachers can use AI to develop lesson plans, create assessments and support differentiated learning without replacing professional teacher judgement.",
+    category: "Artificial Intelligence",
+    tags: ["Artificial Intelligence", "CBC & Assessment", "Teaching Practice", "WhatsApp Channel"],
+    authorId: "alex-nderitu",
+    publishDate: "December 11, 2026",
+    lastUpdated: "December 11, 2026",
+    readTime: "5 min read",
+    featured: true,
+    trending: true,
+    views: "1,280",
+    coverImage: "assets/images/home_teacher_coaching.jpg",
+    coverGradient: "linear-gradient(135deg, #123F91 0%, #1652B8 100%)",
+    themeColor: "#1652B8",
+    excerpt: "Discover practical ways Kenyan teachers can use AI to develop CBC lesson plans, competency rubrics and differentiated learning activities while safeguarding learner privacy.",
+    keyTakeaways: [
+      "Use AI as a preparation assistant grounded in KICD learning outcomes rather than a substitute for teacher judgement.",
+      "Review every lesson against the 5 Quick CBC Checks: learning outcome, materials, learner differences, assessment method, and real-life application.",
+      "Protect learner privacy under ODPC education-sector guidance by never entering student names, marks, or identifiable records into AI tools."
+    ],
+    relatedCourse: {
+      title: "AI for Educators",
+      category: "Professional Development",
+      link: "courses.html?category=AI"
+    },
+    content: `
+      <h2>Three Practical Ways to Use AI for CBC Preparation</h2>
+      <p>Implementing Kenya's Competency-Based Curriculum requires balancing specific learning outcomes, hands-on learner activities, and formative assessment rubrics within tight school schedules. Used thoughtfully, AI reduces repetitive drafting time so educators spend more energy on mentorship and classroom facilitation.</p>
+      <h3>5 Quick Checks Before Starting Any CBC Lesson</h3>
+      <p>Check the learning outcome, available materials, learner differences, assessment method, and real-life application before entering the classroom. Follow the <a href="whatsapp.html">Instructify Kenya WhatsApp Channel</a> for weekly CBC checklists and AI tutorials.</p>
+    `
+  },
+  {
     id: "ai-transforming-education",
     slug: "how-artificial-intelligence-is-transforming-education-in-africa",
     title: "How Artificial Intelligence Is Transforming Education in Africa",
