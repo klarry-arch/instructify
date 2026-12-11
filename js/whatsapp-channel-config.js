@@ -15,7 +15,7 @@
       'Practical education, technology and school-management insights for Kenyan teachers, parents and school leaders. Get CBC resources, teaching tips, digital-learning guidance and updates from Instructify Kenya.',
     // Set this to your live WhatsApp Channel invite URL once created in WhatsApp Business:
     // Example: 'https://whatsapp.com/channel/0029VaXXXXXXXXXXXXXX'
-    channelUrl: '',
+    channelUrl: 'https://whatsapp.com/channel/0029VbEMhnt3rZZUM540sJ3h',
     landingPageUrl: 'https://instructify.co.ke/whatsapp',
     supportPhone: '+254143024416',
     supportDisplayPhone: '+254 143 024 416',
