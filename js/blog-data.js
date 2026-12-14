@@ -74,6 +74,40 @@ const BLOG_INFO = {
 
 const BLOG_ARTICLES = [
   {
+    id: "teach-less-engage-more-active-learning",
+    slug: "teach-less-engage-more-active-learning",
+    title: "Teach Less. Engage More! Transforming Learning Through Active Participation",
+    subtitle: "Great teaching isn't about how much information a teacher delivers. Discover 3 simple active learning strategies supporting Kenya's Competency-Based Education (CBE).",
+    category: "CBE & Curriculum",
+    tags: ["Monday Teaching Tips", "Active Learning", "CBE", "WhatsApp Channel"],
+    authorId: "alex-nderitu",
+    publishDate: "December 14, 2026",
+    lastUpdated: "December 14, 2026",
+    readTime: "4 min read",
+    featured: true,
+    trending: true,
+    views: "1,420",
+    coverImage: "assets/images/og-active-learning-monday-tip.jpg",
+    coverGradient: "linear-gradient(135deg, #123F91 0%, #1652B8 100%)",
+    themeColor: "#1652B8",
+    excerpt: "Three practical active learning strategies—Think-Pair-Share, connecting learning to real life, and letting learners show what they know—to make CBE classrooms more interactive.",
+    keyTakeaways: [
+      "Use Think-Pair-Share so every learner thinks independently before discussing and sharing.",
+      "Connect abstract concepts to everyday Kenyan realities such as shopping, budgeting, and real measurements.",
+      "Move beyond written drills by inviting learners to demonstrate, draw, create, experiment, and solve practical problems."
+    ],
+    relatedCourse: {
+      title: "Digital Integration in CBC/CBE",
+      category: "Professional Development",
+      link: "courses.html?category=Curriculum"
+    },
+    content: `
+      <h2>3 Simple Ways to Make Lessons More Active</h2>
+      <p>Use Think–Pair–Share, connect lessons to everyday Kenyan real-life contexts, and let learners demonstrate, draw, create, and solve practical problems.</p>
+      <p>Follow the <a href="whatsapp.html">Instructify Kenya WhatsApp Channel</a> for weekly Monday Teaching Tips and downloadable classroom cards.</p>
+    `
+  },
+  {
     id: "ai-cbc-lesson-planning",
     slug: "ai-cbc-lesson-planning",
     title: "How AI Can Help Teachers Prepare Better CBC Lessons",
