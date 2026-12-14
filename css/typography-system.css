@@ -1,0 +1,204 @@
+/* ============================================================
+   INSTRUCTIFY KENYA — UNIVERSAL SITE-WIDE POPPINS FONT STYLE
+   Applies the airy, geometric Poppins typographic system across
+   every page, portal, dashboard, header, hero, card, and footer:
+     - Family:   "Poppins", "Century Gothic", "Segoe UI", Arial, sans-serif
+     - H1:       500 (Medium — refined display authority)
+     - H2:       400 (Regular — airy "What we Do?" section elegance)
+     - H3 / H4:  400–500 (Clean "Strategy & Planning" card poise)
+     - Body:     400 (line-height 1.7, clean readability)
+     - Nav/Btns: 500 (crisp interactive balance)
+     - Strong/KPIs: 600 (clean emphasis without heavy 800 bulk)
+   ============================================================ */
+
+/* 1. Universal Font-Family Enforcement (Preserving Monospace & A11y Modes) */
+html,
+body,
+h1, h2, h3, h4, h5, h6,
+p, li, a, span, label, small, blockquote, figcaption,
+th, td, dt, dd, summary,
+button, input, select, textarea {
+  font-family: var(--font-primary, "Poppins", "Century Gothic", "Segoe UI", Arial, sans-serif);
+}
+
+body:not(.a11y-dyslexia):not(.dyslexia-font) {
+  font-family: "Poppins", "Century Gothic", "Segoe UI", Arial, sans-serif !important;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body:not(.a11y-dyslexia):not(.dyslexia-font) h1,
+body:not(.a11y-dyslexia):not(.dyslexia-font) h2,
+body:not(.a11y-dyslexia):not(.dyslexia-font) h3,
+body:not(.a11y-dyslexia):not(.dyslexia-font) h4,
+body:not(.a11y-dyslexia):not(.dyslexia-font) h5,
+body:not(.a11y-dyslexia):not(.dyslexia-font) h6,
+body:not(.a11y-dyslexia):not(.dyslexia-font) p,
+body:not(.a11y-dyslexia):not(.dyslexia-font) li,
+body:not(.a11y-dyslexia):not(.dyslexia-font) a,
+body:not(.a11y-dyslexia):not(.dyslexia-font) button,
+body:not(.a11y-dyslexia):not(.dyslexia-font) input,
+body:not(.a11y-dyslexia):not(.dyslexia-font) select,
+body:not(.a11y-dyslexia):not(.dyslexia-font) textarea,
+body:not(.a11y-dyslexia):not(.dyslexia-font) label,
+body:not(.a11y-dyslexia):not(.dyslexia-font) th,
+body:not(.a11y-dyslexia):not(.dyslexia-font) td {
+  font-family: "Poppins", "Century Gothic", "Segoe UI", Arial, sans-serif !important;
+}
+
+code,
+pre,
+kbd,
+samp,
+.font-mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace !important;
+}
+
+/* 2. Refined Airy Display & Section Heading Weights Across All 64 Pages */
+html body h1,
+html body h1[class],
+html body .hero-h1,
+html body .about-hero-title,
+html body .wa-hero-title,
+html body .ik-hero-heading,
+html body .consultancy-hero-title,
+html body .res-hero-title,
+html body .blog-hero-title,
+html body .podcast-hero-title,
+html body .contact-hero-title,
+html body .bc-hero-title,
+html body .cpd-hero-h1,
+html body .audience-main-heading,
+html body .jum-hero-h1,
+html body .manual-title {
+  font-weight: 500 !important;
+  letter-spacing: -0.02em !important;
+  line-height: 1.16 !important;
+}
+
+html body h2,
+html body h2[class],
+html body .section-h2,
+html body .about-h2,
+html body .wa-h2,
+html body .section-title,
+html body .section-heading,
+html body .res-section-title,
+html body .audience-cat-title,
+html body .audience-category-heading,
+html body .lms-section-heading,
+html body .lms-section-title,
+html body .blog-section-title,
+html body .featured-title,
+html body .contact-form-header h2,
+html body .about-impact-quote {
+  font-weight: 400 !important;
+  letter-spacing: -0.015em !important;
+  line-height: 1.24 !important;
+}
+
+html body h3,
+html body h3[class],
+html body h4,
+html body h4[class],
+html body .ik-category-title,
+html body .programme-title,
+html body .process-step-title,
+html body .about-pillar-title,
+html body .about-challenge-title,
+html body .about-mv-title,
+html body .about-value-title,
+html body .res-cat-title,
+html body .res-toolkit-title,
+html body .service-card-title,
+html body .why-card-title,
+html body .wa-pillar-title,
+html body .wa-privacy-title,
+html body .wa-compare-title,
+html body .audience-card-title,
+html body .lms-course-title,
+html body .lms-academy-title,
+html body .jum-philo-title,
+html body .jum-support-title,
+html body .jum-pathway-title,
+html body .jum-impact-title,
+html body .trust-strip-title,
+html body .faq-question,
+html body .footer-col-title,
+html body .footer-newsletter-title,
+html body .footer-brand-tagline {
+  font-weight: 500 !important;
+  letter-spacing: -0.01em !important;
+}
+
+/* 3. Crisp Interactive Controls, Navigation, Badges & Buttons */
+.header-nav-link,
+.nav-dropdown-trigger,
+.nav-login-btn,
+.btn,
+.ik-btn-primary,
+.ik-btn-secondary,
+.ik-btn-outline,
+.ik-btn-outline-white,
+.about-btn,
+.wa-btn,
+.ik-hero-btn-gold,
+.ik-hero-btn-blue,
+.ik-hero-btn-outline,
+.ik-hero-btn-glass,
+.header-actions .btn-primary-orange,
+.sticky-header .btn-primary-orange,
+.footer-partner-cta,
+.footer-newsletter-btn,
+.lms-subnav-link,
+.audience-tab-btn {
+  font-weight: 500 !important;
+  letter-spacing: 0.005em;
+}
+
+.eyebrow,
+.section-eyebrow,
+.hero-eyebrow,
+.about-eyebrow,
+.about-eyebrow-pill,
+.wa-eyebrow,
+.wa-eyebrow-pill,
+.ik-hero-pill,
+.blog-hero-badge,
+.podcast-hero-badge,
+.consultancy-hero-badge,
+.res-hero-badge,
+.contact-badge-pill,
+.bc-hero-eyebrow,
+.cpd-hero-badge,
+.access-badge,
+.legal-badge {
+  font-weight: 500 !important;
+  letter-spacing: 0.08em !important;
+}
+
+/* 4. Clean Body Copy & Balanced Metric Emphasis */
+p,
+.hero-lead,
+.section-subtitle,
+.about-hero-lead,
+.about-subtitle,
+.wa-subtitle,
+.ik-hero-subtitle {
+  font-weight: 400;
+  line-height: 1.7;
+}
+
+strong,
+b,
+.stat-number,
+.stat-card-value,
+.metric-value,
+.res-stat-number,
+.about-impact-num,
+.about-who-metric-val,
+.lms-stat-value {
+  font-weight: 600 !important;
+}
