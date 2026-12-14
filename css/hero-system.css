@@ -1,0 +1,1053 @@
+/* ============================================================
+   INSTRUCTIFY KENYA — UNIFIED WEBSITE HERO DESIGN SYSTEM
+   Cohesive, Elegant, Conversion-Focused Hero Architecture
+   Strictly Aligned to Canonical Brand Palette (brand-tokens.css):
+     - Primary Blue:    #092354 / #0D306F / #123F91 / #1652B8 / #246BCE / #DCEAFF / #F1F6FF
+     - Accent Yellow:   #FFC928 / #E5AE00 / #FFF2B8
+     - Education Green: #16875B / #22A06B / #DDF7EA / #126A49
+     - Neutrals:        #172033 / #344054 / #586174 / #F6F8FC / #FFFFFF / #DCE2EC / #DCE8FF
+     - Typography:      "Inter", "Segoe UI", Arial, sans-serif
+   ============================================================ */
+
+/* ══════════════════════════════════════════════════════════════
+   1. CANONICAL REUSABLE HERO PRIMITIVES (.ik-hero-light & .ik-hero-royal)
+   ══════════════════════════════════════════════════════════════ */
+.ik-hero-light,
+.ik-hero-royal {
+  position: relative;
+  overflow: hidden;
+  font-family: var(--font-primary, "Inter", "Segoe UI", Arial, sans-serif);
+  isolation: isolate;
+}
+
+.ik-hero-light {
+  background:
+    radial-gradient(ellipse 68% 60% at 8% 0%, rgba(22, 82, 184, 0.09) 0%, transparent 62%),
+    radial-gradient(ellipse 52% 48% at 92% 10%, rgba(255, 201, 40, 0.16) 0%, transparent 58%),
+    linear-gradient(180deg, #F1F6FF 0%, #E7F0FF 68%, #F6F8FC 100%);
+  color: var(--color-text, #172033);
+  border-bottom: 1px solid #DCEAFF;
+  padding: 68px 0 64px;
+}
+
+.ik-hero-light::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(22, 82, 184, 0.11) 1px, transparent 1px);
+  background-size: 28px 28px;
+  opacity: 0.45;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.ik-hero-light::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent 0%, rgba(22, 82, 184, 0.24) 50%, transparent 100%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.ik-hero-royal {
+  background:
+    radial-gradient(ellipse 58% 72% at 88% 8%, rgba(255, 201, 40, 0.15) 0%, transparent 56%),
+    radial-gradient(ellipse 56% 70% at 10% 94%, rgba(36, 107, 206, 0.34) 0%, transparent 62%),
+    linear-gradient(135deg, #092354 0%, #0D306F 44%, #123F91 80%, #1652B8 100%);
+  color: #FFFFFF;
+  border-bottom: 3px solid var(--color-accent-500, #FFC928);
+  padding: 68px 0 68px;
+}
+
+.ik-hero-royal::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.038) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.038) 1px, transparent 1px);
+  background-size: 44px 44px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.ik-hero-royal::after {
+  content: "";
+  position: absolute;
+  top: -120px;
+  right: -90px;
+  width: 420px;
+  height: 420px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 201, 40, 0.16) 0%, transparent 68%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.ik-hero-light > *,
+.ik-hero-royal > * {
+  position: relative;
+  z-index: 2;
+}
+
+.ik-hero-inner {
+  max-width: 860px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* Eyebrow Badges */
+.ik-hero-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 7px 16px;
+  border-radius: 999px;
+  font-family: var(--font-primary, "Inter", "Segoe UI", Arial, sans-serif);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.085em;
+  text-transform: uppercase;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.ik-hero-light .ik-hero-pill {
+  background: #FFFFFF;
+  color: #123F91;
+  border: 1px solid #C2DAFF;
+  box-shadow: 0 4px 14px rgba(20, 45, 80, 0.06);
+}
+
+.ik-hero-royal .ik-hero-pill {
+  background: rgba(255, 255, 255, 0.11);
+  color: #FFFFFF;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  backdrop-filter: blur(8px);
+}
+
+.ik-hero-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-accent-500, #FFC928);
+  box-shadow: 0 0 0 3px rgba(255, 201, 40, 0.30);
+  flex-shrink: 0;
+}
+
+.ik-hero-dot--green {
+  background: var(--color-success-500, #22A06B);
+  box-shadow: 0 0 0 3px rgba(34, 160, 107, 0.26);
+}
+
+/* Display Headings */
+.ik-hero-heading {
+  font-family: var(--font-heading, "Inter", "Segoe UI", Arial, sans-serif) !important;
+  font-size: clamp(32px, 4.1vw, 48px) !important;
+  font-weight: 800 !important;
+  line-height: 1.13 !important;
+  letter-spacing: -0.028em !important;
+  margin: 0 auto 18px !important;
+  max-width: 22ch;
+}
+
+.ik-hero-light .ik-hero-heading {
+  color: #172033 !important;
+}
+
+.ik-hero-royal .ik-hero-heading {
+  color: #FFFFFF !important;
+}
+
+.ik-hero-accent {
+  color: #1652B8;
+  position: relative;
+  display: inline-block;
+}
+
+.ik-hero-royal .ik-hero-accent {
+  color: #FFF2B8;
+}
+
+/* Lead Copy */
+.ik-hero-subtitle {
+  font-family: var(--font-body, "Inter", "Segoe UI", Arial, sans-serif);
+  font-size: clamp(16px, 1.35vw, 18.5px) !important;
+  font-weight: 400;
+  line-height: 1.66 !important;
+  margin: 0 auto 28px !important;
+  max-width: 64ch;
+}
+
+.ik-hero-light .ik-hero-subtitle {
+  color: #586174 !important;
+}
+
+.ik-hero-royal .ik-hero-subtitle {
+  color: #DCE8FF !important;
+}
+
+/* Actions Row & Canonical Hero Buttons */
+.ik-hero-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+.ik-hero-btn-gold {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 50px;
+  padding: 0 26px;
+  border-radius: 12px;
+  background: #FFC928 !important;
+  color: #172033 !important;
+  border: 1.5px solid #FFC928 !important;
+  font-family: var(--font-primary, "Inter", "Segoe UI", Arial, sans-serif);
+  font-size: 15.5px;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(229, 174, 0, 0.25);
+  transition: background-color 180ms ease, border-color 180ms ease, transform 180ms ease, box-shadow 180ms ease;
+}
+
+.ik-hero-btn-gold:hover {
+  background: #E5AE00 !important;
+  border-color: #E5AE00 !important;
+  color: #172033 !important;
+  transform: translateY(-1px);
+  box-shadow: 0 12px 26px rgba(229, 174, 0, 0.34);
+}
+
+.ik-hero-btn-blue {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 50px;
+  padding: 0 26px;
+  border-radius: 12px;
+  background: #1652B8 !important;
+  color: #FFFFFF !important;
+  border: 1.5px solid #1652B8 !important;
+  font-family: var(--font-primary, "Inter", "Segoe UI", Arial, sans-serif);
+  font-size: 15.5px;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(22, 82, 184, 0.24);
+  transition: background-color 180ms ease, border-color 180ms ease, transform 180ms ease, box-shadow 180ms ease;
+}
+
+.ik-hero-btn-blue:hover {
+  background: #123F91 !important;
+  border-color: #123F91 !important;
+  color: #FFFFFF !important;
+  transform: translateY(-1px);
+}
+
+.ik-hero-btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 50px;
+  padding: 0 26px;
+  border-radius: 12px;
+  background: #FFFFFF !important;
+  color: #1652B8 !important;
+  border: 1.5px solid #1652B8 !important;
+  font-family: var(--font-primary, "Inter", "Segoe UI", Arial, sans-serif);
+  font-size: 15.5px;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 180ms ease, border-color 180ms ease, color 180ms ease, transform 180ms ease;
+}
+
+.ik-hero-btn-outline:hover {
+  background: #F1F6FF !important;
+  border-color: #123F91 !important;
+  color: #123F91 !important;
+  transform: translateY(-1px);
+}
+
+.ik-hero-btn-glass {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 50px;
+  padding: 0 26px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.10) !important;
+  color: #FFFFFF !important;
+  border: 1.5px solid rgba(255, 255, 255, 0.55) !important;
+  backdrop-filter: blur(8px);
+  font-family: var(--font-primary, "Inter", "Segoe UI", Arial, sans-serif);
+  font-size: 15.5px;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease, transform 180ms ease;
+}
+
+.ik-hero-btn-glass:hover {
+  background: #FFFFFF !important;
+  border-color: #FFFFFF !important;
+  color: #123F91 !important;
+  transform: translateY(-1px);
+}
+
+.ik-hero-royal a:focus-visible,
+.ik-hero-royal button:focus-visible {
+  outline: 3px solid #FFC928 !important;
+  outline-offset: 3px !important;
+}
+
+.ik-hero-light a:focus-visible,
+.ik-hero-light button:focus-visible {
+  outline: 3px solid #1652B8 !important;
+  outline-offset: 3px !important;
+}
+
+/* Trust Strip Pills */
+.ik-hero-trust {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+  margin-top: 28px;
+  padding-top: 22px;
+}
+
+.ik-hero-light .ik-hero-trust {
+  border-top: 1px solid rgba(22, 82, 184, 0.14);
+}
+
+.ik-hero-royal .ik-hero-trust {
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.ik-hero-trust-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13.5px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 999px;
+}
+
+.ik-hero-light .ik-hero-trust-chip {
+  background: rgba(255, 255, 255, 0.86);
+  border: 1px solid #DCEAFF;
+  color: #344054;
+}
+
+.ik-hero-royal .ik-hero-trust-chip {
+  background: rgba(255, 255, 255, 0.09);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: #DCE8FF;
+}
+
+.ik-hero-trust-chip svg {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+}
+
+.ik-hero-light .ik-hero-trust-chip svg {
+  color: #16875B;
+}
+
+.ik-hero-royal .ik-hero-trust-chip svg {
+  color: #FFF2B8;
+}
+
+/* ══════════════════════════════════════════════════════════════
+   2. FLAGSHIP LIGHT HERO POLISH (index.html, about.html, whatsapp.html)
+   ══════════════════════════════════════════════════════════════ */
+.hero-section {
+  background:
+    radial-gradient(ellipse 68% 60% at 8% 0%, rgba(22, 82, 184, 0.09) 0%, transparent 62%),
+    radial-gradient(ellipse 52% 48% at 92% 8%, rgba(255, 201, 40, 0.16) 0%, transparent 58%),
+    linear-gradient(180deg, #F1F6FF 0%, #E6EFFF 74%, #EEF4FF 100%) !important;
+  border-bottom: 1px solid #DCEAFF !important;
+}
+
+.hero-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(22, 82, 184, 0.10) 1px, transparent 1px);
+  background-size: 28px 28px;
+  opacity: 0.42;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.about-hero,
+.wa-hero {
+  background:
+    radial-gradient(ellipse 64% 58% at 8% 0%, rgba(22, 82, 184, 0.09) 0%, transparent 60%),
+    radial-gradient(ellipse 50% 48% at 92% 10%, rgba(255, 201, 40, 0.15) 0%, transparent 56%),
+    linear-gradient(180deg, #F1F6FF 0%, #E7F0FF 72%, #F6F8FC 100%) !important;
+  border-bottom: 1px solid #DCEAFF !important;
+}
+
+.about-hero::before,
+.wa-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(22, 82, 184, 0.10) 1px, transparent 1px);
+  background-size: 28px 28px;
+  opacity: 0.42;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.about-hero > *,
+.wa-hero > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* ══════════════════════════════════════════════════════════════
+   3. CONSULTANCY & CONSULTANCY REQUEST HEROES (Luminous Blue)
+   ══════════════════════════════════════════════════════════════ */
+.consultancy-hero {
+  position: relative;
+  background:
+    radial-gradient(ellipse 68% 58% at 10% 0%, rgba(22, 82, 184, 0.10) 0%, transparent 62%),
+    radial-gradient(ellipse 52% 48% at 90% 10%, rgba(255, 201, 40, 0.16) 0%, transparent 58%),
+    linear-gradient(180deg, #F1F6FF 0%, #E7F0FF 72%, #F6F8FC 100%) !important;
+  padding: 68px 0 64px !important;
+  border-bottom: 1px solid #DCEAFF !important;
+  overflow: hidden;
+}
+
+.consultancy-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(22, 82, 184, 0.10) 1px, transparent 1px);
+  background-size: 28px 28px;
+  opacity: 0.42;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.consultancy-hero .container {
+  position: relative;
+  z-index: 2;
+}
+
+.consultancy-hero-badge {
+  background: #FFFFFF !important;
+  border: 1px solid #C2DAFF !important;
+  color: #123F91 !important;
+  padding: 7px 18px !important;
+  font-size: 12px !important;
+  letter-spacing: 0.085em !important;
+  box-shadow: 0 4px 14px rgba(20, 45, 80, 0.06) !important;
+  margin-bottom: 20px !important;
+}
+
+.consultancy-hero-title {
+  font-size: clamp(32px, 4.1vw, 48px) !important;
+  font-weight: 800 !important;
+  line-height: 1.14 !important;
+  letter-spacing: -0.028em !important;
+  color: #172033 !important;
+  max-width: 880px !important;
+  margin: 0 auto 18px !important;
+}
+
+.consultancy-hero-subtitle {
+  font-size: clamp(16px, 1.35vw, 18.5px) !important;
+  line-height: 1.66 !important;
+  color: #586174 !important;
+  max-width: 720px !important;
+  margin: 0 auto 30px !important;
+}
+
+.consultancy-hero-actions {
+  margin-bottom: 36px !important;
+}
+
+.consultancy-hero-trust-bar {
+  padding-top: 24px !important;
+  border-top: 1px solid rgba(22, 82, 184, 0.14) !important;
+  gap: 10px 14px;
+}
+
+.consultancy-hero-trust-bar .trust-item {
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid #DCEAFF !important;
+  border-radius: 999px;
+  padding: 6px 14px !important;
+  color: #344054 !important;
+  font-size: 13px !important;
+}
+
+.consultancy-hero-trust-bar .trust-item-icon {
+  background: #DDF7EA !important;
+  color: #16875B !important;
+}
+
+/* Consultancy Request Page Hero (Deep Royal Signature) */
+.cr-page-hero {
+  position: relative;
+  background:
+    radial-gradient(ellipse 58% 72% at 88% 8%, rgba(255, 201, 40, 0.15) 0%, transparent 56%),
+    radial-gradient(ellipse 56% 70% at 10% 94%, rgba(36, 107, 206, 0.34) 0%, transparent 62%),
+    linear-gradient(135deg, #092354 0%, #0D306F 44%, #123F91 80%, #1652B8 100%) !important;
+  border-bottom: 3px solid #FFC928 !important;
+  padding: 64px 0 72px !important;
+  overflow: hidden;
+}
+
+.cr-page-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.038) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.038) 1px, transparent 1px);
+  background-size: 44px 44px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.cr-page-hero > * {
+  position: relative;
+  z-index: 2;
+}
+
+.cr-page-hero .cr-hero-pill {
+  background: rgba(255, 255, 255, 0.11) !important;
+  border: 1px solid rgba(255, 255, 255, 0.24) !important;
+  color: #FFFFFF !important;
+}
+
+.cr-page-hero h1 {
+  color: #FFFFFF !important;
+  font-size: clamp(32px, 4.1vw, 48px) !important;
+  font-weight: 800 !important;
+  line-height: 1.14 !important;
+  letter-spacing: -0.028em !important;
+}
+
+.cr-page-hero .cr-hero-accent {
+  color: #FFF2B8 !important;
+  background: none !important;
+  -webkit-text-fill-color: #FFF2B8 !important;
+}
+
+.cr-page-hero p {
+  color: #DCE8FF !important;
+}
+
+/* ══════════════════════════════════════════════════════════════
+   4. RESOURCES HUB & RESOURCE GUIDE HEROES (Luminous Blue Canvas)
+   ══════════════════════════════════════════════════════════════ */
+.res-hero,
+.page-hero,
+.g4-hero {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse 68% 58% at 10% 0%, rgba(22, 82, 184, 0.10) 0%, transparent 62%),
+    radial-gradient(ellipse 52% 48% at 90% 10%, rgba(255, 201, 40, 0.16) 0%, transparent 58%),
+    linear-gradient(180deg, #F1F6FF 0%, #E7F0FF 72%, #F6F8FC 100%) !important;
+  padding: 64px 0 64px !important;
+  border-bottom: 1px solid #DCEAFF !important;
+  color: #172033 !important;
+}
+
+.page-hero::before,
+.g4-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(22, 82, 184, 0.10) 1px, transparent 1px);
+  background-size: 28px 28px;
+  opacity: 0.42;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.page-hero > *,
+.g4-hero > * {
+  position: relative;
+  z-index: 2;
+}
+
+.page-hero .hero-main-title,
+.g4-hero .hero-main-title {
+  color: #172033 !important;
+}
+
+.page-hero .hero-lead,
+.g4-hero .hero-lead {
+  color: #586174 !important;
+}
+
+.res-hero-title {
+  font-size: clamp(32px, 4vw, 46px) !important;
+  font-weight: 800 !important;
+  line-height: 1.14 !important;
+  letter-spacing: -0.028em !important;
+  color: #172033 !important;
+  max-width: 820px !important;
+  margin: 0 auto 16px !important;
+}
+
+.res-hero-title .brand-highlight {
+  color: #1652B8 !important;
+}
+
+.res-hero-subtitle {
+  font-size: clamp(16px, 1.3vw, 18px) !important;
+  line-height: 1.66 !important;
+  color: #586174 !important;
+  max-width: 680px !important;
+  margin: 0 auto 28px !important;
+}
+
+/* ══════════════════════════════════════════════════════════════
+   5. COURSES CATALOG HERO BAND (courses.html)
+   ══════════════════════════════════════════════════════════════ */
+.ik-courses-hero {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse 68% 60% at 8% 0%, rgba(22, 82, 184, 0.09) 0%, transparent 62%),
+    radial-gradient(ellipse 52% 48% at 92% 10%, rgba(255, 201, 40, 0.16) 0%, transparent 58%),
+    linear-gradient(180deg, #F1F6FF 0%, #E7F0FF 72%, #F6F8FC 100%);
+  border-bottom: 1px solid #DCEAFF;
+  padding: 56px 0 52px;
+  margin-bottom: 36px;
+}
+
+.ik-courses-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(22, 82, 184, 0.10) 1px, transparent 1px);
+  background-size: 28px 28px;
+  opacity: 0.44;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.ik-courses-hero > .container {
+  position: relative;
+  z-index: 2;
+}
+
+.ik-courses-hero .audience-intro-box {
+  margin-bottom: 0 !important;
+}
+
+.ik-courses-hero .audience-main-heading {
+  font-family: var(--font-heading, "Inter", "Segoe UI", Arial, sans-serif) !important;
+  font-size: clamp(32px, 4.1vw, 48px) !important;
+  font-weight: 800 !important;
+  line-height: 1.13 !important;
+  letter-spacing: -0.028em !important;
+  color: #172033 !important;
+  margin: 0 auto 16px !important;
+  max-width: 780px !important;
+}
+
+.ik-courses-hero .audience-main-sub {
+  font-size: clamp(16px, 1.3vw, 18.5px) !important;
+  line-height: 1.65 !important;
+  color: #586174 !important;
+  max-width: 650px !important;
+  margin: 0 auto 24px !important;
+}
+
+/* ══════════════════════════════════════════════════════════════
+   6. DEEP ROYAL BLUE HEROES (Blog, Podcast, Jumuishi, Contact,
+      Bootcamp, CPD, Verify, Certification, Accessibility, Legal)
+   ══════════════════════════════════════════════════════════════ */
+.blog-hero,
+.podcast-hero,
+.jumuishi-hero,
+.contact-hero,
+.bc-hero,
+.cpd-hero,
+.verify-hero,
+.cert-hero,
+.legal-hero,
+.access-hero,
+.courses-hero,
+.manual-header {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse 58% 72% at 88% 8%, rgba(255, 201, 40, 0.15) 0%, transparent 56%),
+    radial-gradient(ellipse 56% 70% at 10% 94%, rgba(36, 107, 206, 0.34) 0%, transparent 62%),
+    linear-gradient(135deg, #092354 0%, #0D306F 44%, #123F91 80%, #1652B8 100%) !important;
+  color: #FFFFFF !important;
+  border-bottom: 3px solid #FFC928 !important;
+}
+
+.blog-hero::before,
+.podcast-hero::before,
+.jumuishi-hero::before,
+.contact-hero::before,
+.bc-hero::before,
+.cpd-hero::before,
+.verify-hero::before,
+.cert-hero::before,
+.legal-hero::before,
+.access-hero::before,
+.courses-hero::before,
+.manual-header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  top: 0 !important;
+  right: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  border-radius: 0 !important;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.038) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.038) 1px, transparent 1px) !important;
+  background-size: 44px 44px !important;
+  filter: none !important;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.manual-header > * {
+  position: relative;
+  z-index: 2;
+}
+
+.manual-header {
+  padding: 64px 0 60px !important;
+}
+
+.blog-hero::after,
+.podcast-hero::after,
+.contact-hero::after {
+  content: "";
+  position: absolute;
+  top: -120px !important;
+  right: -80px !important;
+  bottom: auto !important;
+  left: auto !important;
+  width: 440px !important;
+  height: 440px !important;
+  border-radius: 50% !important;
+  background: radial-gradient(circle, rgba(255, 201, 40, 0.16) 0%, transparent 68%) !important;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.blog-hero > *,
+.podcast-hero > *,
+.jumuishi-hero > *,
+.contact-hero > *,
+.bc-hero > *,
+.cpd-hero > *,
+.verify-hero > *,
+.cert-hero > *,
+.legal-hero > *,
+.access-hero > *,
+.courses-hero > * {
+  position: relative;
+  z-index: 2;
+}
+
+/* Harmonized Vertical Rhythm (Fixing old fixed-navbar top padding & card overlaps) */
+.blog-hero {
+  padding: 68px 0 68px !important;
+}
+
+.podcast-hero {
+  padding: 64px 0 72px !important;
+}
+
+.jumuishi-hero {
+  padding: 64px 0 68px !important;
+}
+
+.contact-hero {
+  padding: 64px 0 88px !important;
+}
+
+.bc-hero {
+  padding: 64px 0 68px !important;
+}
+
+.cpd-hero {
+  padding: 60px 0 64px !important;
+}
+
+.verify-hero,
+.cert-hero {
+  padding: 60px 0 78px !important;
+}
+
+.legal-hero {
+  padding: 58px 0 76px !important;
+}
+
+.access-hero {
+  padding: 64px 0 64px !important;
+}
+
+.courses-hero {
+  padding: 64px 0 64px !important;
+}
+
+/* Harmonized Dark Hero Typography & Pills */
+.blog-hero-badge,
+.podcast-hero-badge,
+.contact-badge-pill,
+.bc-hero-eyebrow,
+.cpd-hero-badge,
+.access-badge,
+.legal-badge {
+  background: rgba(255, 255, 255, 0.11) !important;
+  border: 1px solid rgba(255, 255, 255, 0.24) !important;
+  color: #FFFFFF !important;
+  backdrop-filter: blur(8px);
+  border-radius: 999px !important;
+  padding: 7px 16px !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.085em !important;
+  text-transform: uppercase;
+  box-shadow: none !important;
+}
+
+.podcast-hero-dot {
+  background: #FFC928 !important;
+  box-shadow: 0 0 0 3px rgba(255, 201, 40, 0.30) !important;
+}
+
+.blog-hero-title,
+.podcast-hero-title,
+.contact-hero-title,
+.bc-hero-title,
+.cpd-hero-h1,
+.courses-hero .hero-heading,
+.access-hero h1,
+.legal-hero h1,
+.verify-hero h1,
+.cert-hero h1,
+.manual-header h1,
+.manual-header .manual-title {
+  font-family: var(--font-heading, "Inter", "Segoe UI", Arial, sans-serif) !important;
+  font-size: clamp(32px, 4.1vw, 48px) !important;
+  font-weight: 800 !important;
+  line-height: 1.14 !important;
+  letter-spacing: -0.028em !important;
+  color: #FFFFFF !important;
+}
+
+.manual-header .manual-title-highlight {
+  color: #FFF2B8 !important;
+}
+
+.verify-hero .ik-hero-pill,
+.cert-hero .ik-hero-pill,
+.access-hero .ik-hero-pill,
+.legal-hero .ik-hero-pill {
+  background: rgba(255, 255, 255, 0.11) !important;
+  color: #FFFFFF !important;
+  border: 1px solid rgba(255, 255, 255, 0.24) !important;
+  backdrop-filter: blur(8px);
+}
+
+.blog-hero-subtitle,
+.podcast-hero-subtitle,
+.contact-hero-subtitle,
+.bc-hero-subtitle,
+.cpd-hero-lead,
+.courses-hero .hero-subtitle,
+.verify-hero p,
+.cert-hero p,
+.legal-hero p,
+.access-hero p,
+.manual-header .manual-subtitle {
+  color: #DCE8FF !important;
+  font-size: clamp(16px, 1.3vw, 18px) !important;
+  line-height: 1.66 !important;
+}
+
+.bc-hero-title span,
+.cpd-hero-sub {
+  color: #FFF2B8 !important;
+}
+
+.contact-trust-pill,
+.bc-chip {
+  background: rgba(255, 255, 255, 0.10) !important;
+  border: 1px solid rgba(255, 255, 255, 0.20) !important;
+  color: #DCE8FF !important;
+  border-radius: 999px !important;
+  backdrop-filter: blur(8px);
+}
+
+/* Harmonized Jumuishi Visual Framing on Royal Blue */
+.jumuishi-hero .jum-hero-eyebrow {
+  background: rgba(255, 255, 255, 0.11) !important;
+  border: 1px solid rgba(255, 255, 255, 0.24) !important;
+  color: #FFFFFF !important;
+}
+
+.jumuishi-hero .jum-hero-h1 {
+  color: #FFFFFF !important;
+  letter-spacing: -0.028em !important;
+}
+
+.jumuishi-hero .highlight-teal {
+  color: #DCEAFF !important;
+}
+
+.jumuishi-hero .highlight-gold {
+  color: #FFF2B8 !important;
+}
+
+/* Harmonized Podcast Visual Card on Royal Blue */
+.podcast-visual-card {
+  background: rgba(9, 35, 84, 0.56) !important;
+  border: 1px solid rgba(255, 255, 255, 0.20) !important;
+  box-shadow: 0 24px 48px rgba(9, 35, 84, 0.42) !important;
+}
+
+.podcast-art-box {
+  background: linear-gradient(135deg, #1652B8 0%, #123F91 58%, #0D306F 100%) !important;
+  border: 2px solid rgba(255, 201, 40, 0.65) !important;
+}
+
+/* Harmonized Bootcamp Tuition Card & CTA */
+.bc-hero-card {
+  background: #FFFFFF !important;
+  border: 1px solid #DCEAFF !important;
+  border-radius: 22px !important;
+  box-shadow: 0 24px 52px rgba(9, 35, 84, 0.36) !important;
+}
+
+.bc-btn-primary {
+  background: #FFC928 !important;
+  color: #172033 !important;
+  border-radius: 12px !important;
+  box-shadow: 0 8px 20px rgba(229, 174, 0, 0.26) !important;
+}
+
+.bc-btn-primary:hover {
+  background: #E5AE00 !important;
+  color: #172033 !important;
+}
+
+.bc-btn-secondary {
+  background: rgba(255, 255, 255, 0.11) !important;
+  color: #FFFFFF !important;
+  border: 1.5px solid rgba(255, 255, 255, 0.55) !important;
+  border-radius: 12px !important;
+}
+
+.bc-btn-secondary:hover {
+  background: #FFFFFF !important;
+  color: #123F91 !important;
+}
+
+/* Article Hero Subtle Architectural Polish */
+.ik-art-hero {
+  background:
+    radial-gradient(ellipse 64% 58% at 10% 0%, rgba(22, 82, 184, 0.08) 0%, transparent 60%),
+    radial-gradient(ellipse 50% 45% at 90% 10%, rgba(255, 201, 40, 0.13) 0%, transparent 56%),
+    linear-gradient(180deg, #F1F6FF 0%, #E7F0FF 72%, #F6F8FC 100%) !important;
+  border-bottom: 1px solid #DCEAFF !important;
+}
+
+/* ══════════════════════════════════════════════════════════════
+   7. MOBILE-FIRST RESPONSIVE REFINEMENT (<= 767px)
+   ══════════════════════════════════════════════════════════════ */
+@media (max-width: 767px) {
+  .ik-hero-light,
+  .ik-hero-royal,
+  .consultancy-hero,
+  .cr-page-hero,
+  .res-hero,
+  .blog-hero,
+  .podcast-hero,
+  .jumuishi-hero,
+  .bc-hero,
+  .cpd-hero,
+  .access-hero,
+  .courses-hero {
+    padding: 44px 0 48px !important;
+  }
+
+  .contact-hero,
+  .verify-hero,
+  .cert-hero,
+  .legal-hero {
+    padding: 44px 0 68px !important;
+  }
+
+  .ik-courses-hero {
+    padding: 40px 0 38px;
+    margin-bottom: 24px;
+  }
+
+  .ik-hero-heading,
+  .consultancy-hero-title,
+  .res-hero-title,
+  .blog-hero-title,
+  .podcast-hero-title,
+  .contact-hero-title,
+  .bc-hero-title,
+  .cpd-hero-h1,
+  .courses-hero .hero-heading,
+  .ik-courses-hero .audience-main-heading {
+    font-size: 30px !important;
+    line-height: 1.18 !important;
+  }
+
+  .ik-hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .ik-hero-btn-gold,
+  .ik-hero-btn-blue,
+  .ik-hero-btn-outline,
+  .ik-hero-btn-glass {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ik-hero-btn-gold,
+  .ik-hero-btn-blue,
+  .ik-hero-btn-outline,
+  .ik-hero-btn-glass {
+    transition: none !important;
+    transform: none !important;
+  }
+}

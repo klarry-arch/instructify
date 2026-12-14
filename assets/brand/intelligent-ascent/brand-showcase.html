@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>INSTRUCTIFY KENYA — Corporate Brand Identity System ("The Intelligent Ascent")</title>
+  <link rel="icon" type="image/svg+xml" href="./instructify-icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Sora:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #101828;
+      --violet: #7047EB;
+      --teal: #00BFA6;
+      --white: #FFFFFF;
+      --surface: #F7F9FC;
+      --border: rgba(16, 24, 40, 0.09);
+      --muted: rgba(16, 24, 40, 0.62);
+      --font-display: 'Sora', 'Plus Jakarta Sans', 'Century Gothic', 'Segoe UI', Arial, sans-serif;
+      --font-body: 'Plus Jakarta Sans', 'Sora', 'Segoe UI', Arial, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: var(--font-body);
+      background: var(--surface);
+      color: var(--navy);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 40px 32px 72px;
+    }
+
+    /* Executive Cover Header */
+    .hero {
+      background: var(--navy);
+      color: var(--white);
+      border-radius: 28px;
+      padding: 56px 56px 52px;
+      position: relative;
+      overflow: hidden;
+      margin-bottom: 36px;
+    }
+
+    .hero-grid-accent {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+      background-size: 48px 48px;
+      pointer-events: none;
+    }
+
+    .hero-top {
+      position: relative;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      margin-bottom: 44px;
+    }
+
+    .eyebrow {
+      font-family: var(--font-display);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--teal);
+    }
+
+    .badge-version {
+      font-family: var(--font-display);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 999px;
+      padding: 6px 14px;
+    }
+
+    .hero-body {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .hero h1 {
+      font-family: var(--font-display);
+      font-size: 42px;
+      font-weight: 700;
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+      margin-bottom: 16px;
+    }
+
+    .hero p {
+      font-size: 16px;
+      color: rgba(255, 255, 255, 0.76);
+      max-width: 540px;
+      margin-bottom: 24px;
+    }
+
+    .pillars {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .pillar-tag {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      color: var(--white);
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 8px;
+      padding: 6px 12px;
+    }
+
+    .hero-lockup-stage {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 20px;
+      padding: 40px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero-lockup-stage img {
+      width: 100%;
+      max-width: 400px;
+      height: auto;
+      display: block;
+    }
+
+    /* Section Headings */
+    .section {
+      margin-bottom: 32px;
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+
+    .section-label {
+      font-family: var(--font-display);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--violet);
+      margin-bottom: 4px;
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: var(--navy);
+    }
+
+    /* Cards & Stages */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .card-dark {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: var(--white);
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .card-kicker {
+      font-family: var(--font-display);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .card-dark .card-kicker {
+      color: rgba(255, 255, 255, 0.62);
+    }
+
+    .dl-links {
+      display: flex;
+      gap: 8px;
+    }
+
+    .dl-btn {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      text-decoration: none;
+      color: var(--navy);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 5px 10px;
+      background: var(--surface);
+    }
+
+    .card-dark .dl-btn {
+      color: var(--white);
+      border-color: rgba(255, 255, 255, 0.2);
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .stage-light {
+      background: var(--white);
+      border: 1px dashed rgba(16, 24, 40, 0.12);
+      border-radius: 16px;
+      padding: 44px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 196px;
+    }
+
+    .stage-dark {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px dashed rgba(255, 255, 255, 0.16);
+      border-radius: 16px;
+      padding: 32px 28px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 24px;
+      min-height: 210px;
+    }
+
+    .card-caption {
+      margin-top: 18px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .card-dark .card-caption {
+      color: rgba(255, 255, 255, 0.68);
+    }
+
+    /* Icon Scale Test */
+    .icon-hero-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 36px;
+      padding: 20px 0 28px;
+    }
+
+    .scale-strip {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+    }
+
+    .scale-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .scale-item span {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .favicon-frame {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: var(--navy);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Blueprint Geometry Diagram */
+    .blueprint-wrap {
+      display: grid;
+      grid-template-columns: 360px 1fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .blueprint-box {
+      background: var(--navy);
+      border-radius: 18px;
+      padding: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .spec-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .spec-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+    }
+
+    .spec-item h4 {
+      font-family: var(--font-display);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+
+    .spec-item p {
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    /* Swatches */
+    .swatch {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      overflow: hidden;
+    }
+
+    .swatch-fill {
+      height: 104px;
+      position: relative;
+      display: flex;
+      align-items: flex-end;
+      padding: 14px 16px;
+    }
+
+    .swatch-hex {
+      font-family: var(--font-display);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+    }
+
+    .swatch-meta {
+      padding: 16px;
+    }
+
+    .swatch-name {
+      font-family: var(--font-display);
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 4px;
+    }
+
+    .swatch-role {
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    /* Typography Specimen */
+    .type-row {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .type-sample-main {
+      font-family: var(--font-display);
+      font-size: 38px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      color: var(--navy);
+      margin: 10px 0 8px;
+    }
+
+    .type-sample-sub {
+      font-family: var(--font-body);
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.48em;
+      color: var(--muted);
+    }
+
+    .app-preview-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 0.7fr;
+      gap: 24px;
+    }
+
+    .mock-navbar {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 16px;
+    }
+
+    .mock-nav-links {
+      display: flex;
+      gap: 22px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .mock-nav-cta {
+      background: var(--navy);
+      color: var(--white);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 9px 16px;
+      border-radius: 10px;
+    }
+
+    .mock-bizcard {
+      background: var(--navy);
+      color: var(--white);
+      border-radius: 16px;
+      padding: 28px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      min-height: 158px;
+    }
+
+    .mock-app-tiles {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      height: 100%;
+    }
+
+    .app-tile {
+      border-radius: 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      padding: 24px;
+      border: 1px solid var(--border);
+    }
+
+    .app-tile span {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    @media (max-width: 960px) {
+      .hero-body, .grid-2, .grid-4, .blueprint-wrap, .type-row, .app-preview-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero { padding: 36px 24px; }
+      .page { padding: 20px 16px 48px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <!-- COVER HERO -->
+    <header class="hero">
+      <div class="hero-grid-accent"></div>
+      <div class="hero-top">
+        <div class="eyebrow">INSTRUCTIFY KENYA · CORPORATE BRAND IDENTITY</div>
+        <div class="badge-version">Concept: The Intelligent Ascent</div>
+      </div>
+      <div class="hero-body">
+        <div>
+          <h1>The Intelligent Ascent:<br/>Where Knowledge Meets Innovation.</h1>
+          <p>
+            A minimalist, mathematically symmetric geometric identity built from the letter <strong>I</strong>.
+            Two congruent architectural forms—<strong>Electric Violet</strong> (foundational knowledge) and
+            <strong>Modern Teal</strong> (upward innovation)—unite across a precision 36° negative-space ascent channel.
+          </p>
+          <div class="pillars">
+            <span class="pillar-tag">Intelligence</span>
+            <span class="pillar-tag">Innovation</span>
+            <span class="pillar-tag">Excellence</span>
+            <span class="pillar-tag">Transformation</span>
+            <span class="pillar-tag">Global Ambition</span>
+          </div>
+        </div>
+        <div class="hero-lockup-stage">
+          <img src="./instructify-logo-reversed-color.svg" alt="Instructify Kenya Full-Colour Reversed Corporate Logo" />
+        </div>
+      </div>
+    </header>
+
+    <!-- 01 PRIMARY HORIZONTAL -->
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <div class="section-label">01 · Primary Lockup</div>
+          <h2 class="section-title">Primary Horizontal Corporate Logo</h2>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-top">
+          <span class="card-kicker">Standard Full-Colour Lockup · Light Surfaces</span>
+          <div class="dl-links">
+            <a class="dl-btn" href="./instructify-logo-horizontal.svg" download>SVG</a>
+            <a class="dl-btn" href="./png/instructify-logo-horizontal.png" download>PNG @4x</a>
+          </div>
+        </div>
+        <div class="stage-light">
+          <img src="./instructify-logo-horizontal.svg" alt="Primary Horizontal Corporate Logo" style="width:100%;max-width:520px;height:auto;" />
+        </div>
+        <p class="card-caption">
+          Preferred lockup for website navigation, executive proposals, training certificates, institutional letterheads, and international partnership materials.
+        </p>
+      </div>
+    </section>
+
+    <!-- 02 STACKED + 03 STANDALONE ICON -->
+    <section class="section">
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-top">
+            <div>
+              <div class="section-label">02 · Vertical Lockup</div>
+              <span class="card-kicker">Vertically Stacked Corporate Logo</span>
+            </div>
+            <div class="dl-links">
+              <a class="dl-btn" href="./instructify-logo-stacked.svg" download>SVG</a>
+              <a class="dl-btn" href="./png/instructify-logo-stacked.png" download>PNG @4x</a>
+            </div>
+          </div>
+          <div class="stage-light" style="padding:32px 24px;min-height:260px;">
+            <img src="./instructify-logo-stacked.svg" alt="Vertically Stacked Corporate Logo" style="width:100%;max-width:310px;height:auto;" />
+          </div>
+          <p class="card-caption">
+            Engineered for square social profiles, keynote covers, accreditation seals, event backdrops, and balanced editorial layouts.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-top">
+            <div>
+              <div class="section-label">03 · Brand Mark</div>
+              <span class="card-kicker">Standalone Abstract Icon &amp; Scalability Test</span>
+            </div>
+            <div class="dl-links">
+              <a class="dl-btn" href="./instructify-icon.svg" download>SVG</a>
+              <a class="dl-btn" href="./png/instructify-icon-1024.png" download>PNG 1024</a>
+            </div>
+          </div>
+          <div class="stage-light" style="flex-direction:column;padding:24px 28px;min-height:260px;">
+            <div class="icon-hero-wrap">
+              <img src="./instructify-icon.svg" alt="Standalone Brand Icon" width="112" height="112" />
+              <div style="width:112px;height:112px;background:#101828;border-radius:26px;display:flex;align-items:center;justify-content:center;">
+                <img src="./instructify-icon.svg" alt="App Icon on Midnight Navy" width="70" height="70" />
+              </div>
+            </div>
+            <div class="scale-strip" style="width:100%;">
+              <div class="scale-item"><img src="./instructify-icon.svg" width="56" height="56" alt="56px" /><span>56px</span></div>
+              <div class="scale-item"><img src="./instructify-icon.svg" width="36" height="36" alt="36px" /><span>36px</span></div>
+              <div class="scale-item"><img src="./instructify-icon.svg" width="24" height="24" alt="24px" /><span>24px</span></div>
+              <div class="scale-item"><img src="./instructify-icon.svg" width="16" height="16" alt="16px favicon" /><span>16px</span></div>
+              <div class="scale-item">
+                <div class="favicon-frame"><img src="./instructify-icon-reversed.svg" width="22" height="22" alt="Dark favicon" /></div>
+                <span>App Tile</span>
+              </div>
+            </div>
+          </div>
+          <p class="card-caption">
+            Unmistakable from a 16px browser favicon to a 10m conference stage—zero fragile hairlines or small-scale degradation.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 REVERSED WHITE + 05 MONOCHROME -->
+    <section class="section">
+      <div class="grid-2">
+        <div class="card card-dark">
+          <div class="card-top">
+            <div>
+              <div class="section-label" style="color:var(--teal);">04 · Dark Surfaces</div>
+              <span class="card-kicker">Reversed White Logo (Pure White &amp; Colour-on-Dark)</span>
+            </div>
+            <div class="dl-links">
+              <a class="dl-btn" href="./instructify-logo-reversed-white.svg" download>White SVG</a>
+              <a class="dl-btn" href="./png/instructify-logo-reversed-white.png" download>PNG</a>
+            </div>
+          </div>
+          <div class="stage-dark">
+            <img src="./instructify-logo-reversed-white.svg" alt="Reversed Pure White Logo" style="width:100%;max-width:400px;height:auto;" />
+            <div style="width:100%;height:1px;background:rgba(255,255,255,0.10);"></div>
+            <div style="display:flex;align-items:center;justify-content:space-between;width:100%;max-width:400px;gap:16px;">
+              <img src="./instructify-logo-reversed-color.svg" alt="Reversed Colour Logo" style="width:76%;height:auto;" />
+              <img src="./instructify-icon-reversed.svg" alt="Reversed White Icon" width="46" height="46" />
+            </div>
+          </div>
+          <p class="card-caption">
+            Pure white reversed lockup for Midnight Navy headers, dark photography, merchandise, and architectural signage.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-top">
+            <div>
+              <div class="section-label">05 · Single-Colour Utility</div>
+              <span class="card-kicker">Monochrome Midnight Navy Version</span>
+            </div>
+            <div class="dl-links">
+              <a class="dl-btn" href="./instructify-logo-monochrome.svg" download>SVG</a>
+              <a class="dl-btn" href="./png/instructify-logo-monochrome.png" download>PNG @4x</a>
+            </div>
+          </div>
+          <div class="stage-light" style="flex-direction:column;gap:24px;min-height:210px;padding:32px 28px;">
+            <img src="./instructify-logo-monochrome.svg" alt="Monochrome Corporate Logo" style="width:100%;max-width:400px;height:auto;" />
+            <div style="width:100%;height:1px;background:rgba(16,24,40,0.08);"></div>
+            <div style="display:flex;align-items:center;gap:24px;">
+              <img src="./instructify-icon-monochrome.svg" alt="Monochrome Icon 52px" width="52" height="52" />
+              <img src="./instructify-icon-monochrome.svg" alt="Monochrome Icon 32px" width="32" height="32" />
+              <img src="./instructify-icon-monochrome.svg" alt="Monochrome Icon 20px" width="20" height="20" />
+            </div>
+          </div>
+          <p class="card-caption">
+            Negative-space construction preserves 100% of the upward ascent geometry in single-ink print, foil stamping, emboss seals, and contracts.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 GEOMETRIC CONSTRUCTION BLUEPRINT -->
+    <section class="section">
+      <div class="card">
+        <div class="card-top">
+          <div>
+            <div class="section-label">06 · Geometric Architecture</div>
+            <h2 class="section-title">Precision Grid &amp; Conceptual Meaning</h2>
+          </div>
+        </div>
+        <div class="blueprint-wrap">
+          <div class="blueprint-box">
+            <svg viewBox="0 0 120 120" width="290" height="290" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Outer Grid -->
+              <rect x="10" y="10" width="100" height="100" stroke="rgba(255,255,255,0.14)" stroke-width="0.6" stroke-dasharray="2 2"/>
+              <line x1="60" y1="6" x2="60" y2="114" stroke="rgba(255,255,255,0.16)" stroke-width="0.6" stroke-dasharray="2 2"/>
+              <line x1="6" y1="60" x2="114" y2="60" stroke="rgba(255,255,255,0.16)" stroke-width="0.6" stroke-dasharray="2 2"/>
+              <!-- Proportion Guides -->
+              <line x1="32" y1="14" x2="32" y2="106" stroke="rgba(112,71,235,0.45)" stroke-width="0.6"/>
+              <line x1="88" y1="14" x2="88" y2="106" stroke="rgba(0,191,166,0.45)" stroke-width="0.6"/>
+              <line x1="49" y1="14" x2="49" y2="106" stroke="rgba(255,255,255,0.22)" stroke-width="0.5"/>
+              <line x1="71" y1="14" x2="71" y2="106" stroke="rgba(255,255,255,0.22)" stroke-width="0.5"/>
+              <!-- 36-degree Ascent Vector Axis -->
+              <line x1="22" y1="87.6" x2="98" y2="32.4" stroke="#00BFA6" stroke-width="0.9" stroke-dasharray="3 2"/>
+              <!-- Master Mark Positioned on (10,10) offset -->
+              <g transform="translate(10, 10)">
+                <path d="M22 77 H39 V63.5 L61 47.5 V77 H76 L70 90 H22 Z" fill="#7047EB" fill-opacity="0.92"/>
+                <path d="M30 10 H78 V23 H61 V36.5 L39 52.5 V23 H24 Z" fill="#00BFA6" fill-opacity="0.92"/>
+              </g>
+              <!-- Rotational Origin Node -->
+              <circle cx="60" cy="60" r="2.2" fill="#FFFFFF"/>
+              <circle cx="60" cy="60" r="6" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="0.7"/>
+              <!-- Annotations -->
+              <text x="13" y="109" fill="rgba(255,255,255,0.68)" font-family="Sora, Segoe UI, sans-serif" font-size="4.4" letter-spacing="0.4">56 × 80U · 7:10 RATIO</text>
+              <text x="76" y="54" fill="#00BFA6" font-family="Sora, Segoe UI, sans-serif" font-size="4.6" font-weight="700" letter-spacing="0.3">36° ASCENT</text>
+            </svg>
+          </div>
+          <div class="spec-list">
+            <div class="spec-item">
+              <h4>180° Rotational Twin Harmony</h4>
+              <p>Both halves of the mark are mathematically congruent around origin (50, 50)—expressing equal partnership between human pedagogy and modern technology.</p>
+            </div>
+            <div class="spec-item">
+              <h4>36° Negative-Space Ascent Channel</h4>
+              <p>A crisp 8.9-unit diagonal channel slices upward through the architectural "I", symbolizing cognitive breakthroughs, connectivity, and continuous growth.</p>
+            </div>
+            <div class="spec-item">
+              <h4>Kinetic 65° Terminal Chamfers</h4>
+              <p>Counter-balanced angled bevels at the top-left and bottom-right infuse forward international momentum without sacrificing monumental executive stability.</p>
+            </div>
+            <div class="spec-item">
+              <h4>Dual-Tone Strategic Colour Split</h4>
+              <p>Electric Violet grounds the base in intellectual depth and consultancy authority; Modern Teal crowns the summit with innovation, AI, and transformation.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 COLOUR SYSTEM & TYPOGRAPHY -->
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <div class="section-label">07 · Visual System</div>
+          <h2 class="section-title">Corporate Colour Palette &amp; Typography</h2>
+        </div>
+      </div>
+      <div class="grid-4" style="margin-bottom:24px;">
+        <div class="swatch">
+          <div class="swatch-fill" style="background:#101828;color:#FFFFFF;">
+            <span class="swatch-hex">#101828</span>
+          </div>
+          <div class="swatch-meta">
+            <div class="swatch-name">Midnight Navy</div>
+            <div class="swatch-role">RGB 16, 24, 40 · Primary wordmark, monochrome mark, executive dark surfaces</div>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-fill" style="background:#7047EB;color:#FFFFFF;">
+            <span class="swatch-hex">#7047EB</span>
+          </div>
+          <div class="swatch-meta">
+            <div class="swatch-name">Electric Violet</div>
+            <div class="swatch-role">RGB 112, 71, 235 · Knowledge anchor, strategic innovation accents</div>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-fill" style="background:#00BFA6;color:#101828;">
+            <span class="swatch-hex">#00BFA6</span>
+          </div>
+          <div class="swatch-meta">
+            <div class="swatch-name">Modern Teal</div>
+            <div class="swatch-role">RGB 0, 191, 166 · Ascending summit, transformation &amp; precision rule</div>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-fill" style="background:#FFFFFF;color:#101828;border-bottom:1px solid rgba(16,24,40,0.08);">
+            <span class="swatch-hex">#FFFFFF</span>
+          </div>
+          <div class="swatch-meta">
+            <div class="swatch-name">Pure White</div>
+            <div class="swatch-role">RGB 255, 255, 255 · Reversed identity, primary clean breathing space</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="type-row">
+        <div class="card">
+          <div class="card-kicker">Corporate Typography Hierarchy</div>
+          <div class="type-sample-main">INSTRUCTIFY</div>
+          <div style="display:flex;align-items:center;gap:12px;margin-bottom:14px;">
+            <span style="width:28px;height:2.5px;background:#00BFA6;border-radius:2px;display:inline-block;"></span>
+            <span class="type-sample-sub">KENYA</span>
+          </div>
+          <p style="font-size:13.5px;color:var(--muted);">
+            <strong>Primary Display:</strong> Sora / Plus Jakarta Sans Bold (700), +0.145em architectural tracking.<br/>
+            <strong>Secondary Identifier:</strong> Plus Jakarta Sans Bold (700), uppercase +0.54em tracking at 72% Midnight Navy.
+          </p>
+        </div>
+        <div class="card">
+          <div class="card-kicker">Minimum Clear Space &amp; Sizing</div>
+          <div style="margin:14px 0;font-size:13.5px;color:var(--muted);display:flex;flex-direction:column;gap:10px;">
+            <div><strong style="color:var(--navy);">Clear Space (X):</strong> Maintain minimum clear space equal to the central spine width (22u) around all four sides of any lockup.</div>
+            <div><strong style="color:var(--navy);">Minimum Digital Size:</strong> 120px width for horizontal lockup; 16px × 16px for standalone abstract icon.</div>
+            <div><strong style="color:var(--navy);">Integrity Rule:</strong> Never apply drop shadows, gradients, outlines, 3D bevels, or alter the 36° ascent angle.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08 REAL-WORLD APPLICATIONS -->
+    <section class="section" style="margin-bottom:0;">
+      <div class="section-head">
+        <div>
+          <div class="section-label">08 · Brand In Context</div>
+          <h2 class="section-title">Digital &amp; Corporate Application Preview</h2>
+        </div>
+      </div>
+      <div class="app-preview-grid">
+        <div>
+          <div class="mock-navbar">
+            <img src="./instructify-logo-horizontal.svg" alt="Header Navigation Preview" style="height:38px;width:auto;" />
+            <div class="mock-nav-links">
+              <span>Solutions</span>
+              <span>Programmes</span>
+              <span>Consultancy</span>
+              <span>Insights</span>
+            </div>
+            <div class="mock-nav-cta">Partner With Us</div>
+          </div>
+          <div class="mock-bizcard">
+            <div>
+              <img src="./instructify-logo-reversed-color.svg" alt="Corporate Card Logo" style="height:40px;width:auto;margin-bottom:22px;display:block;" />
+              <div style="font-family:var(--font-display);font-size:15px;font-weight:700;">Corporate Stationery &amp; Proposal Cover</div>
+              <div style="font-size:12.5px;color:rgba(255,255,255,0.68);margin-top:4px;">Education Technology · Professional Training · Curriculum Consultancy</div>
+            </div>
+            <div style="text-align:right;font-size:12px;color:rgba(255,255,255,0.72);line-height:1.7;">
+              <div>instructify.co.ke</div>
+              <div>Nairobi, Kenya</div>
+            </div>
+          </div>
+        </div>
+        <div class="mock-app-tiles">
+          <div class="app-tile" style="background:#101828;color:#FFFFFF;border-color:#101828;">
+            <img src="./instructify-icon.svg" alt="Dark App Icon" width="76" height="76" />
+            <span style="color:rgba(255,255,255,0.72);">LMS App Icon</span>
+          </div>
+          <div class="app-tile" style="background:#FFFFFF;color:#101828;">
+            <img src="./instructify-icon.svg" alt="Light Social Avatar" width="76" height="76" />
+            <span style="color:var(--muted);">Social Avatar</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
