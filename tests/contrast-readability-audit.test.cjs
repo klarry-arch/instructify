@@ -60,7 +60,7 @@ check('brand-tokens.css defines the full Instructify design token system', () =>
   assert(/--color-background:\s*#F6F8FC/i.test(brandTokensCss), 'Missing --color-background: #F6F8FC');
   assert(/--color-surface:\s*#FFFFFF/i.test(brandTokensCss), 'Missing --color-surface: #FFFFFF');
   assert(/--color-footer-bg:\s*#0D306F/i.test(brandTokensCss), 'Missing --color-footer-bg: #0D306F');
-  assert(/--font-primary:\s*"Inter"/i.test(brandTokensCss), 'Missing --font-primary Inter');
+  assert(/--font-primary:\s*"Poppins"/i.test(brandTokensCss), 'Missing --font-primary Poppins');
 });
 
 check('global.css imports brand-tokens.css and exposes canonical semantic tokens', () => {

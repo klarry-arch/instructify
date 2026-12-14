@@ -1,15 +1,115 @@
 /* ============================================================
-   INSTRUCTIFY KENYA — MODERNIZED CARD & CENTERED-ICON SYSTEM
-   Unified SaaS / EdTech Card Craftsmanship Across All Pages
-   Canonical Palette Only (brand-tokens.css):
-     - Primary Blue:    #123F91 / #1652B8 / #246BCE / #DCEAFF / #F1F6FF / #C2DAFF
-     - Accent Yellow:   #FFC928 / #E5AE00 / #FFF2B8
-     - Education Green: #16875B / #22A06B / #DDF7EA / #126A49
-     - Neutrals:        #172033 / #344054 / #586174 / #F6F8FC / #FFFFFF / #E2E7EF
+   INSTRUCTIFY KENYA — POPPINS TYPOGRAPHY & CIRCULAR ICON SYSTEM
+   Clean, Airy Geometric Typography + Centered Circular Gradient
+   Icon Medallions (Blue / Green / Coral) on Pure White Cards
    ============================================================ */
 
 /* ══════════════════════════════════════════════════════════════
-   1. UNIFIED MODERN CARD SURFACE & ELEVATION ARCHITECTURE
+   1. AIRY GEOMETRIC POPPINS TYPOGRAPHY SYSTEM
+   ══════════════════════════════════════════════════════════════ */
+body,
+button,
+input,
+select,
+textarea {
+  font-family: var(--font-primary, "Poppins", "Century Gothic", "Segoe UI", Arial, sans-serif);
+}
+
+/* Refined SemiBold Display H1s */
+.hero-h1,
+.about-hero-title,
+.wa-hero-title,
+.ik-hero-heading,
+.consultancy-hero-title,
+.res-hero-title,
+.blog-hero-title,
+.podcast-hero-title,
+.contact-hero-title,
+.bc-hero-title,
+.cpd-hero-h1,
+.audience-main-heading {
+  font-family: var(--font-heading, "Poppins", "Century Gothic", "Segoe UI", Arial, sans-serif) !important;
+  font-weight: 600 !important;
+  letter-spacing: -0.02em !important;
+}
+
+/* Airy, Minimalist Section H2s ("What we Do?" Reference Style) */
+.section-h2,
+.about-h2,
+.wa-h2,
+.section-title,
+.section-heading,
+.res-section-title,
+.audience-cat-title,
+.audience-category-heading,
+.lms-section-heading,
+.lms-section-title,
+.blog-section-title,
+.featured-title,
+.contact-form-header h2 {
+  font-family: var(--font-heading, "Poppins", "Century Gothic", "Segoe UI", Arial, sans-serif) !important;
+  font-weight: 400 !important;
+  letter-spacing: -0.015em !important;
+  line-height: 1.22 !important;
+}
+
+/* Clean Regular/Medium Card Headings ("Strategy & Planning" Style) */
+.ik-category-title,
+.programme-title,
+.why-feature-card h3,
+.process-step-title,
+.about-pillar-title,
+.about-challenge-title,
+.about-mv-title,
+.about-value-title,
+.res-cat-title,
+.res-toolkit-title,
+.service-card-title,
+.why-card-title,
+.ict-pillar-card h3,
+.wa-pillar-title,
+.wa-privacy-title,
+.wa-compare-title,
+.audience-card-title,
+.lms-course-title,
+.lms-academy-title,
+.benefit-card h3,
+.voice-card h3,
+.jum-philo-title,
+.jum-support-title,
+.jum-pathway-title,
+.jum-impact-title,
+.contact-channel-card h3,
+.contact-channel-card .channel-title {
+  font-family: var(--font-heading, "Poppins", "Century Gothic", "Segoe UI", Arial, sans-serif) !important;
+  font-weight: 500 !important;
+  letter-spacing: -0.01em !important;
+  color: #172033 !important;
+}
+
+/* Clean Airy Card Body Copy */
+.ik-category-desc,
+.programme-desc,
+.why-feature-card p,
+.process-step-desc,
+.about-pillar-desc,
+.about-challenge-gap,
+.about-mv-text,
+.about-value-desc,
+.res-cat-desc,
+.service-card-desc,
+.why-card-desc,
+.wa-pillar-desc,
+.audience-card-desc,
+.channel-body {
+  font-family: var(--font-body, "Poppins", "Century Gothic", "Segoe UI", Arial, sans-serif) !important;
+  font-weight: 400 !important;
+  line-height: 1.72 !important;
+  color: #586174 !important;
+}
+
+/* ══════════════════════════════════════════════════════════════
+   2. MINIMALIST PURE-WHITE MODERN CARD ARCHITECTURE
    ══════════════════════════════════════════════════════════════ */
 .std-card,
 .ik-category-card,
@@ -44,17 +144,45 @@
 .pillar-card,
 .solution-card-redesign {
   position: relative;
-  background: linear-gradient(180deg, #FFFFFF 0%, #FAFBFD 100%) !important;
-  border: 1px solid #DCE2EC !important;
-  border-radius: 22px !important;
-  box-shadow:
-    0 2px 6px rgba(20, 45, 80, 0.03),
-    0 12px 30px -10px rgba(20, 45, 80, 0.08) !important;
+  background: #FFFFFF !important;
+  border: 1px solid #EDF1F7 !important;
+  border-radius: 16px !important;
+  box-shadow: 0 4px 22px rgba(18, 42, 76, 0.045) !important;
   overflow: hidden;
   transition:
     transform 240ms cubic-bezier(0.22, 1, 0.36, 1),
     box-shadow 240ms cubic-bezier(0.22, 1, 0.36, 1),
     border-color 220ms ease !important;
+}
+
+/* Keep card tops pure and serene so the circular gradient icon owns the visual stage */
+.ik-category-card::before,
+.programme-card::before,
+.why-feature-card::before,
+.process-step-card::before,
+.about-pillar-card::before,
+.about-challenge-card::before,
+.about-mv-card::before,
+.about-value-card::before,
+.res-cat-card::before,
+.res-cat-card::after,
+.res-toolkit-card::before,
+.wa-pillar-card::before,
+.wa-compare-card::before,
+.wa-privacy-card::before,
+.lms-academy-card::before,
+.benefit-card::before,
+.jum-philosophy-card::before,
+.jum-support-card::before,
+.jum-pathway-card::before,
+.jum-impact-card::before,
+.audience-course-card::before {
+  display: none !important;
+  content: none !important;
+}
+
+.programme-card {
+  border-top: 1px solid #EDF1F7 !important;
 }
 
 .std-card:hover,
@@ -90,70 +218,21 @@
 .pillar-card:hover,
 .solution-card-redesign:hover {
   transform: translateY(-5px) !important;
-  border-color: #C2DAFF !important;
-  box-shadow:
-    0 12px 24px -8px rgba(22, 82, 184, 0.14),
-    0 22px 44px -16px rgba(20, 45, 80, 0.12) !important;
+  border-color: #DCEAFF !important;
+  box-shadow: 0 18px 40px -12px rgba(22, 82, 184, 0.14) !important;
 }
 
-/* Signature 3.5px Modern Top Accent Trim */
-.ik-category-card::before,
-.why-feature-card::before,
-.process-step-card::before,
-.about-challenge-card::before,
-.about-value-card::before,
-.wa-pillar-card::before,
-.wa-compare-card::before,
-.wa-privacy-card::before,
-.res-toolkit-card::before,
-.lms-academy-card::before,
-.benefit-card::before,
-.jum-philosophy-card::before,
-.jum-support-card::before,
-.jum-pathway-card::before,
-.jum-impact-card::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 3.5px;
-  background: linear-gradient(90deg, #1652B8 0%, #246BCE 62%, #FFC928 100%);
-  opacity: 0.85;
-  transition: opacity 220ms ease;
-  pointer-events: none;
-}
-
-.ik-category-card:hover::before,
-.why-feature-card:hover::before,
-.process-step-card:hover::before,
-.about-challenge-card:hover::before,
-.about-value-card:hover::before,
-.wa-pillar-card:hover::before,
-.wa-compare-card:hover::before,
-.wa-privacy-card:hover::before,
-.res-toolkit-card:hover::before,
-.lms-academy-card:hover::before,
-.benefit-card:hover::before,
-.jum-philosophy-card:hover::before,
-.jum-support-card:hover::before,
-.jum-pathway-card:hover::before,
-.jum-impact-card:hover::before {
-  opacity: 1;
-}
-
-/* Photo & Media Cards — Sleek Elevation Without Altering Left Editorial Reading */
+/* Photo & Media Cards */
 .ik-course-card,
 .lms-course-card,
 .article-card,
 .featured-article-card,
 .ep-card,
 .res-card {
-  border-radius: 22px !important;
-  border: 1px solid #DCE2EC !important;
-  box-shadow:
-    0 2px 6px rgba(20, 45, 80, 0.03),
-    0 12px 30px -10px rgba(20, 45, 80, 0.08) !important;
+  background: #FFFFFF !important;
+  border-radius: 16px !important;
+  border: 1px solid #EDF1F7 !important;
+  box-shadow: 0 4px 22px rgba(18, 42, 76, 0.045) !important;
   transition:
     transform 240ms cubic-bezier(0.22, 1, 0.36, 1),
     box-shadow 240ms cubic-bezier(0.22, 1, 0.36, 1),
@@ -167,15 +246,8 @@
 .ep-card:hover,
 .res-card:hover {
   transform: translateY(-5px) !important;
-  border-color: #C2DAFF !important;
-  box-shadow:
-    0 12px 24px -8px rgba(22, 82, 184, 0.14),
-    0 22px 44px -16px rgba(20, 45, 80, 0.12) !important;
-}
-
-.ik-course-card:hover .ik-course-thumb img,
-.article-card:hover img {
-  transform: scale(1.04);
+  border-color: #DCEAFF !important;
+  box-shadow: 0 18px 40px -12px rgba(22, 82, 184, 0.14) !important;
 }
 
 .ik-course-thumb img,
@@ -183,8 +255,14 @@
   transition: transform 360ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
+.ik-course-card:hover .ik-course-thumb img,
+.article-card:hover img {
+  transform: scale(1.04);
+}
+
 /* ══════════════════════════════════════════════════════════════
-   2. CENTERED SCULPTED ICON MEDALLIONS ACROSS ALL ICON CARDS
+   3. CENTERED CIRCULAR VIBRANT GRADIENT ICON MEDALLIONS
+      (Reference Style: 76px Perfect Circle + Pure White Outline)
    ══════════════════════════════════════════════════════════════ */
 .ik-category-card .ik-icon-box,
 .programme-card .ik-icon-box,
@@ -193,18 +271,20 @@
 .about-challenge-card .about-icon-box,
 .about-mv-card .about-icon-box,
 .about-value-card .about-icon-box,
-.why-card .why-icon-box,
+.res-cat-card .res-cat-icon,
+.res-toolkit-card .res-toolkit-icon-box,
+.res-stat-card .res-stat-icon-box,
 .service-card .service-icon-box,
+.why-card .why-icon-box,
 .ict-pillar-card .ict-pillar-icon,
 .metric-card .metric-icon,
 .wa-pillar-card .wa-icon-box,
 .wa-compare-card .wa-icon-box,
 .wa-privacy-card .wa-icon-box,
-.res-toolkit-card .res-toolkit-icon-box,
-.res-stat-card .res-stat-icon-box,
 .benefit-card .benefit-icon-box,
 .lms-academy-card .lms-academy-icon-box,
 .lms-quick-panel-card .lms-qa-icon-wrap,
+.audience-course-card .audience-card-icon-wrap,
 .jum-philosophy-card .jum-philo-icon,
 .jum-support-card .jum-support-icon,
 .jum-pathway-card .jum-pathway-icon,
@@ -218,59 +298,171 @@
 .pathway-icon,
 .reason-icon,
 .infra-icon-wrap {
-  width: 60px !important;
-  height: 60px !important;
-  min-width: 60px !important;
-  border-radius: 18px !important;
+  width: 76px !important;
+  height: 76px !important;
+  min-width: 76px !important;
+  border-radius: 50% !important;
+  border: none !important;
   margin-left: auto !important;
   margin-right: auto !important;
   display: inline-flex !important;
   align-items: center !important;
   justify-content: center !important;
-  background: linear-gradient(135deg, #F1F6FF 0%, #DCEAFF 100%) !important;
-  color: #123F91 !important;
-  border: 1px solid #C2DAFF !important;
-  box-shadow:
-    0 8px 18px -6px rgba(22, 82, 184, 0.24),
-    0 0 0 6px #F1F6FF !important;
-  transition:
-    transform 260ms cubic-bezier(0.34, 1.56, 0.64, 1),
-    box-shadow 240ms ease,
-    background-color 220ms ease !important;
+  /* Default Disc 1: Vibrant Sky-to-Royal Blue Gradient */
+  background: linear-gradient(180deg, #1084FF 0%, #3EA8FF 100%) !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 12px 26px -8px rgba(16, 132, 255, 0.42) !important;
+  transition: transform 260ms cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 240ms ease !important;
 }
 
-/* Preserve Education Green Accent Medallions */
+/* Pure White Outline Icons Inside Every Circular Medallion */
+.ik-category-card .ik-icon-box svg,
+.programme-card .ik-icon-box svg,
+.why-feature-card .ik-icon-box svg,
+.about-pillar-card .about-icon-box svg,
+.about-challenge-card .about-icon-box svg,
+.about-mv-card .about-icon-box svg,
+.about-value-card .about-icon-box svg,
+.res-cat-card .res-cat-icon svg,
+.res-toolkit-card .res-toolkit-icon-box svg,
+.res-stat-card .res-stat-icon-box svg,
+.service-card .service-icon-box svg,
+.why-card .why-icon-box svg,
+.ict-pillar-card .ict-pillar-icon svg,
+.metric-card .metric-icon svg,
+.wa-pillar-card .wa-icon-box svg,
+.wa-compare-card .wa-icon-box svg,
+.wa-privacy-card .wa-icon-box svg,
+.benefit-card .benefit-icon-box svg,
+.lms-academy-card .lms-academy-icon-box svg,
+.audience-course-card .audience-card-icon-wrap svg,
+.jum-philosophy-card .jum-philo-icon svg,
+.jum-support-card .jum-support-icon svg,
+.jum-pathway-card .jum-pathway-icon svg,
+.jum-impact-card .jum-impact-icon svg,
+.contact-channel-card .channel-icon-box svg {
+  width: 32px !important;
+  height: 32px !important;
+  color: #FFFFFF !important;
+  stroke: #FFFFFF !important;
+  stroke-width: 1.8 !important;
+}
+
+/* Compact 64px Circles for Dense Stat & Value Strips */
+.res-stat-card .res-stat-icon-box,
+.about-value-card .about-icon-box,
+.metric-card .metric-icon {
+  width: 64px !important;
+  height: 64px !important;
+  min-width: 64px !important;
+}
+
+.res-stat-card .res-stat-icon-box svg,
+.about-value-card .about-icon-box svg,
+.metric-card .metric-icon svg {
+  width: 26px !important;
+  height: 26px !important;
+}
+
+/* ── Signature 3-Colour Circular Cycling (Blue · Green · Coral) ── */
+
+/* Disc 2 (2nd, 5th, 8th...): Vibrant Emerald Green Circle */
+.ik-category-card:nth-child(3n + 2) .ik-icon-box,
+.programme-card:nth-child(3n + 2) .ik-icon-box,
+.why-feature-card:nth-child(3n + 2) .ik-icon-box,
+.about-pillar-card:nth-child(3n + 2) .about-icon-box,
+.about-challenge-card:nth-child(3n + 2) .about-icon-box,
+.about-mv-card:nth-child(3n + 2) .about-icon-box,
+.about-value-card:nth-child(3n + 2) .about-icon-box,
+.res-cat-card:nth-child(3n + 2) .res-cat-icon,
+.res-stat-card:nth-child(3n + 2) .res-stat-icon-box,
+.res-toolkit-card:nth-child(3n + 2) .res-toolkit-icon-box,
+.service-card:nth-child(3n + 2) .service-icon-box,
+.why-card:nth-child(3n + 2) .why-icon-box,
+.ict-pillar-card:nth-child(3n + 2) .ict-pillar-icon,
+.metric-card:nth-child(3n + 2) .metric-icon,
+.wa-pillar-card:nth-child(3n + 2) .wa-icon-box,
+.wa-compare-card:nth-child(3n + 2) .wa-icon-box,
+.wa-privacy-card:nth-child(3n + 2) .wa-icon-box,
+.contact-channel-card:nth-child(3n + 2) .channel-icon-box,
+.audience-course-card:nth-child(3n + 2) .audience-card-icon-wrap,
+.lms-academy-card:nth-child(3n + 2) .lms-academy-icon-box,
+.benefit-card:nth-child(3n + 2) .benefit-icon-box,
+.jum-philosophy-card:nth-child(3n + 2) .jum-philo-icon,
+.jum-support-card:nth-child(3n + 2) .jum-support-icon,
+.jum-pathway-card:nth-child(3n + 2) .jum-pathway-icon,
+.jum-impact-card:nth-child(3n + 2) .jum-impact-icon,
 .about-icon-box--green,
-.wa-icon-box--green,
-.res-stat-icon-box.green {
-  background: linear-gradient(135deg, #EDFBF4 0%, #DDF7EA 100%) !important;
-  color: #16875B !important;
-  border-color: #A7E4C8 !important;
-  box-shadow:
-    0 8px 18px -6px rgba(22, 135, 91, 0.22),
-    0 0 0 6px #EDFBF4 !important;
+.wa-icon-box--green {
+  background: linear-gradient(180deg, #0ED76B 0%, #24E082 100%) !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 12px 26px -8px rgba(14, 215, 107, 0.38) !important;
 }
 
-/* Preserve Warm Gold Accent Stat Medallion */
-.res-stat-icon-box.amber {
-  background: linear-gradient(135deg, #FFF7D6 0%, #FFC928 100%) !important;
-  color: #172033 !important;
-  border-color: #E5AE00 !important;
-  box-shadow:
-    0 8px 18px -6px rgba(229, 174, 0, 0.28),
-    0 0 0 6px #FFF7D6 !important;
+/* Disc 3 (3rd, 6th, 9th...): Warm Luminous Coral Circle */
+.ik-category-card:nth-child(3n + 3) .ik-icon-box,
+.programme-card:nth-child(3n + 3) .ik-icon-box,
+.why-feature-card:nth-child(3n + 3) .ik-icon-box,
+.about-pillar-card:nth-child(3n + 3) .about-icon-box,
+.about-challenge-card:nth-child(3n + 3) .about-icon-box,
+.about-mv-card:nth-child(3n + 3) .about-icon-box,
+.about-value-card:nth-child(3n + 3) .about-icon-box,
+.res-cat-card:nth-child(3n + 3) .res-cat-icon,
+.res-stat-card:nth-child(3n + 3) .res-stat-icon-box,
+.res-toolkit-card:nth-child(3n + 3) .res-toolkit-icon-box,
+.service-card:nth-child(3n + 3) .service-icon-box,
+.why-card:nth-child(3n + 3) .why-icon-box,
+.ict-pillar-card:nth-child(3n + 3) .ict-pillar-icon,
+.metric-card:nth-child(3n + 3) .metric-icon,
+.wa-pillar-card:nth-child(3n + 3) .wa-icon-box,
+.wa-compare-card:nth-child(3n + 3) .wa-icon-box,
+.wa-privacy-card:nth-child(3n + 3) .wa-icon-box,
+.contact-channel-card:nth-child(3n + 3) .channel-icon-box,
+.audience-course-card:nth-child(3n + 3) .audience-card-icon-wrap,
+.lms-academy-card:nth-child(3n + 3) .lms-academy-icon-box,
+.benefit-card:nth-child(3n + 3) .benefit-icon-box,
+.jum-philosophy-card:nth-child(3n + 3) .jum-philo-icon,
+.jum-support-card:nth-child(3n + 3) .jum-support-icon,
+.jum-pathway-card:nth-child(3n + 3) .jum-pathway-icon,
+.jum-impact-card:nth-child(3n + 3) .jum-impact-icon {
+  background: linear-gradient(180deg, #FA8352 0%, #FF9B70 100%) !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 12px 26px -8px rgba(250, 131, 82, 0.40) !important;
 }
 
-/* Preserve Jewel-Toned Resource Category Medallions — Centered & Elevated */
-.res-cat-card .res-cat-icon {
-  width: 62px !important;
-  height: 62px !important;
-  border-radius: 18px !important;
-  margin-left: auto !important;
-  margin-right: auto !important;
+/* Override Amber Resource Icon Dark Stroke So All Circular Icons Render Pure White */
+.res-cat-card.cat-amber .res-cat-icon,
+.res-cat-card.cat-amber .res-cat-icon svg {
+  color: #FFFFFF !important;
+  stroke: #FFFFFF !important;
 }
 
-/* Spring Lift Animation on Card Hover for All Centered Medallions */
+/* Trust Strip Icons (Homepage) — Harmonized Circular Blue Gradient */
+.trust-strip-icon {
+  width: 52px !important;
+  height: 52px !important;
+  border-radius: 50% !important;
+  background: linear-gradient(180deg, #1084FF 0%, #3EA8FF 100%) !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 8px 18px -6px rgba(16, 132, 255, 0.36);
+}
+
+.trust-strip-item:nth-child(2) .trust-strip-icon {
+  background: linear-gradient(180deg, #0ED76B 0%, #24E082 100%) !important;
+  box-shadow: 0 8px 18px -6px rgba(14, 215, 107, 0.34);
+}
+
+.trust-strip-item:nth-child(3) .trust-strip-icon {
+  background: linear-gradient(180deg, #FA8352 0%, #FF9B70 100%) !important;
+  box-shadow: 0 8px 18px -6px rgba(250, 131, 82, 0.36);
+}
+
+.trust-strip-icon svg {
+  color: #FFFFFF !important;
+  stroke: #FFFFFF !important;
+}
+
+/* Spring Hover Scale on Every Circular Medallion */
 .ik-category-card:hover .ik-icon-box,
 .programme-card:hover .ik-icon-box,
 .why-feature-card:hover .ik-icon-box,
@@ -278,271 +470,63 @@
 .about-challenge-card:hover .about-icon-box,
 .about-mv-card:hover .about-icon-box,
 .about-value-card:hover .about-icon-box,
-.why-card:hover .why-icon-box,
+.res-cat-card:hover .res-cat-icon,
+.res-toolkit-card:hover .res-toolkit-icon-box,
+.res-stat-card:hover .res-stat-icon-box,
 .service-card:hover .service-icon-box,
+.why-card:hover .why-icon-box,
 .ict-pillar-card:hover .ict-pillar-icon,
 .metric-card:hover .metric-icon,
 .wa-pillar-card:hover .wa-icon-box,
 .wa-compare-card:hover .wa-icon-box,
 .wa-privacy-card:hover .wa-icon-box,
-.res-toolkit-card:hover .res-toolkit-icon-box,
-.res-stat-card:hover .res-stat-icon-box,
-.benefit-card:hover .benefit-icon-box,
+.contact-channel-card:hover .channel-icon-box,
+.audience-course-card:hover .audience-card-icon-wrap,
 .lms-academy-card:hover .lms-academy-icon-box,
+.benefit-card:hover .benefit-icon-box,
 .jum-philosophy-card:hover .jum-philo-icon,
 .jum-support-card:hover .jum-support-icon,
 .jum-pathway-card:hover .jum-pathway-icon,
 .jum-impact-card:hover .jum-impact-icon {
   transform: translateY(-3px) scale(1.07) !important;
-  box-shadow:
-    0 12px 24px -6px rgba(22, 82, 184, 0.30),
-    0 0 0 8px #F1F6FF !important;
 }
 
-.about-mv-card--vision:hover .about-icon-box--green,
-.wa-pillar-card:hover .wa-icon-box--green,
-.wa-compare-card:hover .wa-icon-box--green {
-  box-shadow:
-    0 12px 24px -6px rgba(22, 135, 91, 0.28),
-    0 0 0 8px #EDFBF4 !important;
+/* Process Step Circles — Harmonized Circular Gradient */
+.process-step-circle {
+  width: 56px !important;
+  height: 56px !important;
+  font-weight: 500 !important;
+  font-size: 20px !important;
+  background: linear-gradient(180deg, #1084FF 0%, #3EA8FF 100%) !important;
+  box-shadow: 0 10px 22px -6px rgba(16, 132, 255, 0.38) !important;
+}
+
+.process-step-card:nth-child(2) .process-step-circle {
+  background: linear-gradient(180deg, #0ED76B 0%, #24E082 100%) !important;
+  box-shadow: 0 10px 22px -6px rgba(14, 215, 107, 0.36) !important;
+}
+
+.process-step-card:nth-child(3) .process-step-circle {
+  background: linear-gradient(180deg, #FA8352 0%, #FF9B70 100%) !important;
+  box-shadow: 0 10px 22px -6px rgba(250, 131, 82, 0.38) !important;
 }
 
 /* ══════════════════════════════════════════════════════════════
-   3. CENTERED CARD LAYOUT ALIGNMENT PER CARD FAMILY
+   4. CENTERED CARD LAYOUT ALIGNMENT PER CARD FAMILY
    ══════════════════════════════════════════════════════════════ */
-
-/* ── Homepage: Learning Tracks, Programmes & Why Choose Us ── */
-.ik-category-card {
-  align-items: center !important;
-  text-align: center !important;
-  padding: 32px 26px 26px !important;
-}
-
-.ik-category-top {
-  flex-direction: column !important;
-  align-items: center !important;
-  justify-content: center !important;
-  gap: 14px !important;
-  width: 100%;
-  margin-bottom: 16px !important;
-}
-
-.ik-category-cta {
-  justify-content: center !important;
-  width: 100%;
-  padding-top: 14px;
-  border-top: 1px solid #E9EDF4;
-}
-
-.programme-card {
-  align-items: center !important;
-  text-align: center !important;
-  padding: 32px 26px 26px !important;
-}
-
-.programme-top-row {
-  flex-direction: column !important;
-  align-items: center !important;
-  justify-content: center !important;
-  gap: 14px !important;
-  width: 100%;
-}
-
-.programme-action-link {
-  justify-content: center !important;
-  width: 100%;
-}
-
-.why-feature-card {
-  display: flex !important;
-  flex-direction: column !important;
-  align-items: center !important;
-  text-align: center !important;
-  padding: 30px 24px 26px !important;
-}
-
-.why-feature-card h3 {
-  margin-top: 20px !important;
-}
-
-/* ── About Us: Service Pillars, Challenges, Mission/Vision & Values ── */
-.about-pillar-card {
-  align-items: center !important;
-  text-align: center !important;
-  padding: 32px 24px 26px !important;
-}
-
-.about-pillar-top {
-  flex-direction: column !important;
-  align-items: center !important;
-  justify-content: center !important;
-  gap: 14px !important;
-  width: 100%;
-  margin-bottom: 16px !important;
-}
-
-.about-pillar-list {
-  width: 100%;
-  text-align: left !important;
-  background: #F6F8FC;
-  border: 1px solid #E9EDF4 !important;
-  border-radius: 14px;
-  padding: 14px 16px !important;
-}
-
-.about-pillar-card .about-text-link {
-  justify-content: center !important;
-}
-
-.about-challenge-card {
-  align-items: center !important;
-  text-align: center !important;
-  padding: 30px 24px 24px !important;
-}
-
-.about-challenge-head {
-  flex-direction: column !important;
-  align-items: center !important;
-  justify-content: center !important;
-  gap: 16px !important;
-  width: 100%;
-}
-
-.about-challenge-outcome {
-  width: 100%;
-  text-align: left !important;
-}
-
-.about-mv-card {
-  align-items: center !important;
-  text-align: center !important;
-  padding: 32px 26px 28px !important;
-}
-
-.about-mv-head {
-  flex-direction: column !important;
-  align-items: center !important;
-  justify-content: center !important;
-  gap: 16px !important;
-  width: 100%;
-}
-
-.about-value-card {
-  align-items: center !important;
-  text-align: center !important;
-  padding: 28px 22px 24px !important;
-}
-
-.about-value-head {
-  flex-direction: column !important;
-  align-items: center !important;
-  justify-content: center !important;
-  gap: 14px !important;
-  width: 100%;
-}
-
-/* ── Resources Hub: Category, Stat & Toolkit Cards ── */
-.res-cat-card {
-  align-items: center !important;
-  text-align: center !important;
-  padding: 32px 24px 24px !important;
-}
-
-.res-cat-card-header {
-  flex-direction: column !important;
-  align-items: center !important;
-  justify-content: center !important;
-  gap: 14px !important;
-  width: 100%;
-  margin-bottom: 16px !important;
-}
-
-.res-cat-footer,
-.res-cat-card-footer {
-  justify-content: center !important;
-  width: 100%;
-}
-
-.res-stat-card {
-  flex-direction: column !important;
-  align-items: center !important;
-  justify-content: center !important;
-  text-align: center !important;
-  gap: 12px !important;
-  padding: 24px 18px !important;
-}
-
-.res-toolkit-card {
-  text-align: center !important;
-  align-items: center !important;
-}
-
-/* ── Consultancy: Services, Why Choose Us & ICT Pillars ── */
-.service-card .service-header-row {
-  flex-direction: column !important;
-  align-items: center !important;
-  text-align: center !important;
-  gap: 16px !important;
-}
-
-.service-card .service-meta-col {
-  align-items: center !important;
-}
-
-.service-card .service-card-desc {
-  text-align: center !important;
-}
-
-.service-card .service-checklist {
-  background: #F6F8FC;
-  border: 1px solid #E9EDF4;
-  border-radius: 14px;
-  padding: 16px !important;
-}
-
-.service-card .service-card-footer {
-  text-align: center;
-}
-
+.ik-category-card,
+.programme-card,
+.why-feature-card,
+.about-pillar-card,
+.about-challenge-card,
+.about-mv-card,
+.about-value-card,
+.res-cat-card,
+.res-toolkit-card,
 .why-card,
-.ict-pillar-card {
-  align-items: center !important;
-  text-align: center !important;
-  padding: 32px 24px 26px !important;
-}
-
-.why-card .why-card-title {
-  justify-content: center !important;
-}
-
-/* ── WhatsApp Channel: Pillars, Comparison & Privacy Cards ── */
+.ict-pillar-card,
 .wa-pillar-card,
-.wa-privacy-card {
-  display: flex !important;
-  flex-direction: column !important;
-  align-items: center !important;
-  text-align: center !important;
-  padding: 30px 24px 26px !important;
-}
-
-.wa-pillar-card .wa-icon-box,
-.wa-privacy-card .wa-icon-box,
-.wa-compare-card .wa-icon-box {
-  margin-bottom: 18px !important;
-}
-
-.wa-compare-card {
-  padding: 30px 26px 26px !important;
-}
-
-.wa-compare-head {
-  flex-direction: column !important;
-  align-items: center !important;
-  text-align: center !important;
-  gap: 12px !important;
-}
-
-/* ── Courses, Podcast, Contact & Jumuishi Icon Cards ── */
+.wa-privacy-card,
 .lms-academy-card,
 .lms-quick-panel-card,
 .benefit-card,
@@ -559,18 +543,97 @@
   flex-direction: column !important;
   align-items: center !important;
   text-align: center !important;
+  padding: 38px 28px 30px !important;
+}
+
+.ik-category-top,
+.programme-top-row,
+.about-pillar-top,
+.about-challenge-head,
+.about-mv-head,
+.about-value-head,
+.res-cat-card-header,
+.service-card .service-header-row,
+.wa-compare-head,
+.contact-channel-card .channel-header,
+.contact-channel-card .contact-channel-top {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-align: center !important;
+  gap: 16px !important;
+  width: 100%;
+  margin-bottom: 16px !important;
+}
+
+.ik-category-cta,
+.programme-action-link,
+.about-pillar-card .about-text-link,
+.res-cat-footer,
+.res-cat-card-footer,
+.why-card .why-card-title,
+.contact-channel-card .channel-actions,
+.contact-channel-card .contact-channel-actions {
+  justify-content: center !important;
+  width: 100%;
+}
+
+.ik-category-cta {
+  padding-top: 14px;
+  border-top: 1px solid #EDF1F7;
+}
+
+.why-feature-card h3 {
+  margin-top: 22px !important;
+}
+
+.about-pillar-list {
+  width: 100%;
+  text-align: left !important;
+  background: #F6F8FC;
+  border: 1px solid #EDF1F7 !important;
+  border-radius: 12px;
+  padding: 14px 16px !important;
+}
+
+.about-challenge-outcome {
+  width: 100%;
+  text-align: left !important;
+}
+
+.res-stat-card {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-align: center !important;
+  gap: 14px !important;
+  padding: 26px 18px !important;
+}
+
+.service-card .service-meta-col {
+  align-items: center !important;
+}
+
+.service-card .service-card-desc {
+  text-align: center !important;
+}
+
+.service-card .service-checklist {
+  background: #F6F8FC;
+  border: 1px solid #EDF1F7;
+  border-radius: 12px;
+  padding: 16px !important;
+}
+
+.service-card .service-card-footer {
+  text-align: center;
 }
 
 .contact-channel-card {
   text-align: center !important;
-}
-
-.contact-channel-card .channel-header,
-.contact-channel-card .contact-channel-top {
-  flex-direction: column !important;
-  align-items: center !important;
-  justify-content: center !important;
-  gap: 12px !important;
+  padding: 34px 24px 26px !important;
 }
 
 .contact-channel-card .channel-badge {
@@ -579,22 +642,24 @@
   align-self: center !important;
 }
 
-.contact-channel-card .channel-actions,
-.contact-channel-card .contact-channel-actions {
-  justify-content: center !important;
-}
-
+.wa-pillar-card .wa-icon-box,
+.wa-privacy-card .wa-icon-box,
+.wa-compare-card .wa-icon-box,
 .jum-support-card .jum-support-icon,
 .jum-philosophy-card .jum-philo-icon,
 .jum-pathway-card .jum-pathway-icon,
 .jum-impact-card .jum-impact-icon,
 .benefit-card .benefit-icon-box,
 .lms-academy-card .lms-academy-icon-box {
-  margin-bottom: 18px !important;
+  margin-bottom: 20px !important;
+}
+
+.wa-compare-card {
+  padding: 34px 26px 28px !important;
 }
 
 /* ══════════════════════════════════════════════════════════════
-   4. ACCESSIBILITY & REDUCED MOTION
+   5. ACCESSIBILITY & REDUCED MOTION
    ══════════════════════════════════════════════════════════════ */
 @media (prefers-reduced-motion: reduce) {
   .std-card,
