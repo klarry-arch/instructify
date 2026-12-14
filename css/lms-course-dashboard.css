@@ -47,7 +47,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0 40px;
+  padding: 0 32px;
   max-width: 1240px;
   margin: 0 auto;
   gap: 16px;
@@ -2363,7 +2363,34 @@ main h5 { font-size: 14px !important; font-weight: 600 !important; line-height: 
 .student-nav-item,
 .lms-sidebar-section-label,
 .student-nav-label {
-  font-family: var(--font-menu, "Montserrat", "Inter", "Segoe UI", Arial, sans-serif) !important;
+  font-family: var(--font-primary, "Inter", "Segoe UI", Arial, sans-serif) !important;
   letter-spacing: 0.015em;
 }
 /* ── End Logo-Matched Montserrat Menu Headings ── */
+
+/* ── UX Remediation: H2 Scale & Tap Targets ── */
+.lms-subnav-link,
+.lms-bookmark-btn,
+.lms-qr-btn {
+  min-height: 44px !important;
+}
+.lms-bookmark-btn {
+  min-width: 44px !important;
+}
+.lms-filter-chip {
+  min-height: 42px;
+  padding: 8px 16px;
+}
+.audience-cat-title,
+.audience-category-heading,
+.lms-section-heading,
+.lms-section-title {
+  font-size: clamp(26px, 2.6vw, 34px) !important;
+  font-weight: 800 !important;
+  line-height: 1.2 !important;
+}
+@media (max-width: 767px) {
+  .lms-filter-chip {
+    min-height: 44px;
+  }
+}

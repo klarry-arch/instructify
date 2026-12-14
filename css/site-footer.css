@@ -9,12 +9,12 @@
    ============================================================ */
 
 @import url('./brand-tokens.css');
-@import url('./hero-system.css?v=2026.40');
+@import url('./hero-system.css?v=2026.41');
 
 .site-footer {
   background: var(--color-footer-bg, #0D306F) !important;
   color: #DCE8FF !important;
-  padding: 72px 0 40px 0 !important;
+  padding: 72px 0 100px 0 !important;
   margin-top: auto;
   border-top: 3px solid var(--color-accent-500, #FFC928) !important;
   font-family: var(--font-primary, "Inter", "Segoe UI", Arial, sans-serif) !important;
@@ -396,9 +396,25 @@
 }
 
 /* ── Responsive Breakpoints ─────────────────────────────────── */
+@media (max-width: 1260px) {
+  .site-footer .footer-newsletter-form {
+    flex-direction: column !important;
+  }
+  .site-footer .footer-newsletter-input,
+  .site-footer .footer-newsletter-btn {
+    width: 100% !important;
+  }
+}
+
+@media (min-width: 1024px) and (max-width: 1520px) {
+  .site-footer .footer-bottom-bar {
+    padding-right: 196px !important;
+  }
+}
+
 @media (max-width: 1023px) {
   .site-footer {
-    padding: 56px 0 40px 0 !important;
+    padding: 56px 0 92px 0 !important;
   }
   .site-footer .site-footer-container {
     padding: 0 24px;
@@ -411,7 +427,7 @@
 
 @media (max-width: 767px) {
   .site-footer {
-    padding: 48px 0 36px 0 !important;
+    padding: 48px 0 96px 0 !important;
   }
   .site-footer .site-footer-container {
     padding: 0 18px;
