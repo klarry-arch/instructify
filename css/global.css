@@ -11,7 +11,7 @@
    ============================================================ */
 
 @import url('./brand-tokens.css');
-@import url('./typography-system.css?v=2026.45');
+@import url('./typography-system.css?v=2026.46');
 
 :root {
   /* ── 1. Core Brand Colour Tokens ── */
@@ -1757,8 +1757,8 @@ html, body {
   max-width: 72ch;
 }
 
-/* Consistent footer chat clearance across all public pages */
-footer,
+/* Consistent footer chat clearance across all public pages (excluding LMS player bar) */
+footer:not(.player-footer),
 .footer,
 #site-footer,
 .site-footer-modern {
@@ -1766,7 +1766,7 @@ footer,
 }
 
 @media (max-width: 640px) {
-  footer,
+  footer:not(.player-footer),
   .footer,
   #site-footer,
   .site-footer-modern {

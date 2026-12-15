@@ -9,13 +9,76 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/brand-tokens.css?v=2026.45">
-  <link rel="stylesheet" href="css/global.css?v=2026.45">
+  <link rel="stylesheet" href="css/global.css?v=2026.46">
   <link rel="stylesheet" href="css/animations.css?v=2026.17">
-  <link rel="stylesheet" href="css/components.css?v=2026.45">
+  <link rel="stylesheet" href="css/components.css?v=2026.46">
   <link rel="stylesheet" href="css/homepage.css?v=2026.17">
   <link rel="stylesheet" href="css/live-chat.css?v=2026.17">
   <link rel="stylesheet" href="css/site-header.css?v=2026.45">
   <link rel="stylesheet" href="css/site-footer.css?v=2026.45">
+  <style>
+    /* Course Detail Responsive Tablet & Phone Alignment */
+    @media (max-width: 960px) {
+      #main-content .grid-2 {
+        grid-template-columns: 1fr !important;
+        gap: 24px !important;
+      }
+      #outcomes-educator-box .grid-2,
+      #outcomes-student-box .grid-2 {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 12px !important;
+      }
+    }
+    @media (max-width: 640px) {
+      #outcomes-educator-box .grid-2,
+      #outcomes-student-box .grid-2 {
+        grid-template-columns: 1fr !important;
+      }
+      #course-manual-banner {
+        padding: 20px 18px !important;
+      }
+      #manual-banner-link {
+        width: 100%;
+        justify-content: center;
+      }
+    }
+    .cd-syllabus-header {
+      padding: 14px 18px;
+      background: #F6F8FC;
+      border-bottom: 1px solid #DCE2EC;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px 12px;
+    }
+    .cd-syllabus-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      padding: 10px 12px;
+      background: #FAFAFC;
+      border-radius: 10px;
+      border: 1px solid #E9EDF4;
+      font-size: 13.5px;
+    }
+    .cd-syllabus-left {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      flex: 1 1 220px;
+      min-width: 0;
+    }
+    .cd-syllabus-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+      margin-left: auto;
+    }
+  </style>
 </head>
 <body>
   <a href="#main-content" class="skip-to-content">Skip to course details</a>
@@ -906,26 +969,26 @@ function renderCurriculumAccordion(course) {
 
   container.innerHTML = curriculum.map((sec) => `
     <div style="background:#FFF; border:1px solid #DCE2EC; border-radius:12px; overflow:hidden; box-shadow:0 2px 6px rgba(20, 45, 80,0.03);">
-      <div style="padding:14px 18px; background:#F6F8FC; border-bottom:1px solid #DCE2EC; display:flex; justify-content:space-between; align-items:center;">
+      <div class="cd-syllabus-header">
         <strong style="font-size:14.5px; color:#172033;">${sec.title}</strong>
-        <span style="font-size:12px; color:#586174;">${sec.modules ? sec.modules.length : 1} Module(s)</span>
+        <span style="font-size:12px; color:#586174; white-space:nowrap;">${sec.modules ? sec.modules.length : 1} Module(s)</span>
       </div>
-      <div style="padding:12px 18px;">
+      <div style="padding:12px 16px;">
         ${(sec.modules || []).map(mod => `
           <div style="margin-bottom:12px;">
-            <div style="font-size:13px; font-weight:700; color:#586174; margin-bottom:8px;">${mod.title}</div>
-            <div style="display:flex; flex-direction:column; gap:6px;">
+            <div style="font-size:13px; font-weight:600; color:#586174; margin-bottom:8px;">${mod.title}</div>
+            <div style="display:flex; flex-direction:column; gap:8px;">
               ${(mod.lessons || []).map(les => `
-                <div style="display:flex; justify-content:space-between; align-items:center; padding:8px 12px; background:#FAFAFC; border-radius:8px; border:1px solid #F1F6FF; font-size:13px;">
-                  <div style="display:flex; align-items:center; gap:8px;">
-                    <span>${les.type === 'video' ? '📺' : les.type === 'quiz' ? '❓' : les.type === 'assignment' ? '📑' : '📖'}</span>
-                    <span style="color:#172033; font-weight:600;">${les.title}</span>
+                <div class="cd-syllabus-row">
+                  <div class="cd-syllabus-left">
+                    <span style="flex-shrink:0;">${les.type === 'video' ? '📺' : les.type === 'quiz' ? '❓' : les.type === 'assignment' ? '📑' : '📖'}</span>
+                    <span style="color:#172033; font-weight:500; line-height:1.4;">${les.title}</span>
                   </div>
-                  <div style="display:flex; align-items:center; gap:10px;">
-                    <span style="color:#586174; font-size:11.5px;">${les.duration || '15 mins'}</span>
+                  <div class="cd-syllabus-right">
+                    <span style="color:#586174; font-size:12px; white-space:nowrap;">${les.duration || '15 mins'}</span>
                     ${(les.isFree || les.freePreview) ? `
-                      <a href="course-player.html?courseId=${course.id}&lessonId=${les.id}" class="btn btn-outline btn-sm" style="font-size:11px; padding:3px 8px;">Free Preview</a>
-                    ` : '<span style="font-size:12px; color:#94A3B8;">🔒</span>'}
+                      <a href="course-player.html?courseId=${course.id}&lessonId=${les.id}" class="btn btn-outline btn-sm" style="font-size:12px; padding:6px 12px; min-height:36px; white-space:nowrap;">Free Preview</a>
+                    ` : '<span style="font-size:13px; color:#94A3B8;" aria-label="Locked">🔒</span>'}
                   </div>
                 </div>
               `).join('')}

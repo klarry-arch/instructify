@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Course Player | Instructify Kenya LMS</title>
   <link rel="icon" href="assets/images/instructify-logo.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/global.css?v=2026.45">
-  <link rel="stylesheet" href="css/components.css?v=2026.45">
-  <link rel="stylesheet" href="css/course-player.css?v=2026.45">
+  <link rel="stylesheet" href="css/global.css?v=2026.46">
+  <link rel="stylesheet" href="css/components.css?v=2026.46">
+  <link rel="stylesheet" href="css/course-player.css?v=2026.46">
   <link rel="stylesheet" href="css/live-chat.css?v=2026.17">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,14 +17,13 @@
 
   <!-- ── Top Player Header ── -->
   <header class="player-header">
-    <div class="player-header-left">
-      <a href="dashboard-learner.html" class="player-btn-back" aria-label="Return to Learner Dashboard">
-        <span>←</span> <span>Dashboard</span>
-      </a>
-      <div class="player-course-meta">
-        <div class="player-course-title" id="player-course-title">ICT Integration in Education</div>
-        <div class="player-course-instructor" id="player-course-instructor">Dr. Wanjiku Kamau • Lead Facilitator</div>
-      </div>
+    <a href="dashboard-learner.html" class="player-btn-back" aria-label="Return to Learner Dashboard">
+      <span aria-hidden="true">←</span> <span>Dashboard</span>
+    </a>
+
+    <div class="player-course-meta">
+      <div class="player-course-title" id="player-course-title">ICT Integration in Education</div>
+      <div class="player-course-instructor" id="player-course-instructor">Dr. Wanjiku Kamau • Lead Facilitator</div>
     </div>
 
     <div class="player-header-right">
@@ -34,132 +33,141 @@
         </div>
         <div class="player-progress-text" id="player-progress-text">45%</div>
       </div>
-      <button type="button" class="btn btn-outline btn-sm" id="btn-toggle-sidebar" onclick="toggleCurriculumSidebar()" aria-label="Toggle Curriculum Sidebar">
-        <span>📑 Curriculum</span>
+      <button type="button" class="btn btn-outline btn-sm" id="btn-toggle-sidebar" onclick="toggleCurriculumSidebar()" aria-label="Toggle Curriculum Sidebar" aria-expanded="true" aria-controls="player-sidebar">
+        <span aria-hidden="true">📑</span> <span>Curriculum</span>
       </button>
     </div>
   </header>
 
   <!-- ── Player Main Layout ── -->
   <div class="player-layout">
-    
+    <div class="player-sidebar-backdrop" id="player-sidebar-backdrop" onclick="closeCurriculumSidebar()" aria-hidden="true"></div>
+
     <!-- Collapsible Curriculum Sidebar -->
-    <aside class="player-sidebar" id="player-sidebar">
+    <aside class="player-sidebar" id="player-sidebar" aria-label="Course Curriculum">
       <div class="player-sidebar-header">
-        <div style="font-size: 13.5px; font-weight: 800; color: #172033; text-transform: uppercase; letter-spacing: 0.05em;">
-          Course Curriculum
-        </div>
-        <button type="button" onclick="toggleCurriculumSidebar()" style="background: none; border: none; font-size: 16px; color: #586174; cursor: pointer; min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center;" aria-label="Close Sidebar">✕</button>
+        <div class="player-sidebar-heading">Course Curriculum</div>
+        <button type="button" class="player-sidebar-close" onclick="toggleCurriculumSidebar()" aria-label="Close Sidebar">✕</button>
       </div>
       <div class="player-curriculum-scroll" id="player-curriculum-list">
         <!-- Rendered dynamically by JS -->
       </div>
     </aside>
 
-    <!-- Main Lesson Content Viewport -->
-    <main class="player-stage" id="player-stage">
-      
-      <div class="player-content-card">
-        
-        <div class="player-lesson-header">
-          <span class="player-badge-type" id="player-lesson-badge">📺 Video Lesson</span>
-          <h1 class="player-lesson-title" id="player-lesson-title">Lesson 1.1: Core Competencies in the 21st Century Classroom</h1>
-          <div class="player-lesson-meta" id="player-lesson-meta">Estimated Duration: 18 mins • Mandatory CBC Core Requirement</div>
-        </div>
+    <!-- Main Workspace Column (Scrollable Lesson Stage + Aligned Action Bar) -->
+    <div class="player-main-column">
+      <main class="player-stage" id="player-stage">
+        <div class="player-stage-inner">
 
-        <!-- Media Stage (Video or Audio) -->
-        <div class="player-stage-media" id="player-media-container">
-          <iframe id="player-video-frame" src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Lesson Video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-        </div>
+          <div class="player-content-card">
 
-        <!-- Lesson Body Text & Materials -->
-        <div class="player-reading-body" id="player-reading-body">
-          <!-- Rendered dynamically -->
-        </div>
-
-        <!-- Downloadable Attachments -->
-        <div id="player-resources-section" style="margin-top: 24px; border-top: 1px solid #F1F6FF; padding-top: 18px;">
-          <h4 style="font-size: 13.5px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: #586174; margin-bottom: 12px;">
-            Downloadable Lesson Materials
-          </h4>
-          <div id="player-resources-list" style="display: flex; flex-direction: column; gap: 8px;">
-            <!-- Rendered dynamically -->
-          </div>
-        </div>
-
-      </div>
-
-      <!-- Notes & Lesson Q&A Tabs -->
-      <div class="player-tabs-wrapper">
-        <div class="player-tabs-header">
-          <button type="button" class="player-tab-trigger active" id="tab-btn-notes" onclick="switchPlayerTab('notes')">📝 My Personal Notes</button>
-          <button type="button" class="player-tab-trigger" id="tab-btn-discussion" onclick="switchPlayerTab('discussion')">💬 Lesson Discussion &amp; Q&amp;A</button>
-          <button type="button" class="player-tab-trigger" id="tab-btn-glossary" onclick="switchPlayerTab('glossary')">🔤 Strand Terms &amp; Competencies</button>
-        </div>
-
-        <div id="tab-notes" class="player-tab-content active">
-          <div style="font-size: 13px; color: #586174; margin-bottom: 8px;">Notes are automatically saved to your browser session:</div>
-          <textarea id="player-notes-input" aria-label="Personal Notes" style="width: 100%; border: 1.5px solid #CBD5E1; border-radius: 12px; padding: 12px; font-family: inherit; font-size: 13.5px; line-height: 1.5; color: #172033; min-height: 100px; resize: vertical; box-sizing: border-box;" placeholder="Type reflective notes, key takeaways, and lesson observations here..."></textarea>
-          <div style="display:flex; justify-content:space-between; align-items:center; margin-top:8px;">
-            <span id="notes-status-text" style="font-size: 12px; color: #10B981; font-weight: 600;">✓ Autosaved</span>
-            <button type="button" onclick="savePersonalNotes()" class="btn btn-outline btn-sm">Save Note 💾</button>
-          </div>
-        </div>
-
-        <div id="tab-discussion" class="player-tab-content">
-          <div style="display:flex; flex-direction:column; gap:12px; margin-bottom:16px;">
-            <div style="background:#F6F8FC; border:1px solid #DCE2EC; border-radius:12px; padding:12px 14px;">
-              <div style="display:flex; justify-content:space-between; margin-bottom:4px;">
-                <strong style="font-size:13px; color:#172033;">Grace Wanjiku (Colleague)</strong>
-                <span style="font-size:11.5px; color:#586174;">2 hours ago</span>
-              </div>
-              <p style="font-size:13px; color:#586174; margin:0;">
-                How do we best adapt this inquiry starter for schools with limited tablet devices?
-              </p>
+            <div class="player-lesson-header">
+              <span class="player-badge-type" id="player-lesson-badge">📺 Video Lesson</span>
+              <h1 class="player-lesson-title" id="player-lesson-title">Lesson 1.1: Core Competencies in the 21st Century Classroom</h1>
+              <div class="player-lesson-meta" id="player-lesson-meta">Estimated Duration: 18 mins • Mandatory CBC Core Requirement</div>
             </div>
-            <div style="background:#F1F6FF; border:1px solid #C7D2FE; border-radius:12px; padding:12px 14px; margin-left:16px;">
-              <div style="display:flex; justify-content:space-between; margin-bottom:4px;">
-                <strong style="font-size:13px; color:#1652B8;">Dr. Wanjiku Kamau (Facilitator)</strong>
-                <span style="font-size:11.5px; color:#586174;">1 hour ago</span>
+
+            <!-- Media Stage (Video or Audio) -->
+            <div class="player-stage-media" id="player-media-container">
+              <iframe id="player-video-frame" src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Lesson Video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+
+            <!-- Lesson Body Text & Materials -->
+            <div class="player-reading-body" id="player-reading-body">
+              <!-- Rendered dynamically -->
+            </div>
+
+            <!-- Downloadable Attachments -->
+            <div id="player-resources-section" class="player-resources-section">
+              <h4 class="player-resources-heading">Downloadable Lesson Materials</h4>
+              <div id="player-resources-list" class="player-resources-list">
+                <!-- Rendered dynamically -->
               </div>
-              <p style="font-size:13px; color:#172033; margin:0;">
-                Great question, Grace! Use "Station Rotation": 1 device shared per group of 4, rotating roles (Researcher, Recorder, Presenter, Checker).
-              </p>
+            </div>
+
+          </div>
+
+          <!-- Notes & Lesson Q&A Tabs -->
+          <div class="player-tabs-wrapper">
+            <div class="player-tabs-header">
+              <button type="button" class="player-tab-trigger active" id="tab-btn-notes" onclick="switchPlayerTab('notes')">📝 My Personal Notes</button>
+              <button type="button" class="player-tab-trigger" id="tab-btn-discussion" onclick="switchPlayerTab('discussion')">💬 Lesson Discussion &amp; Q&amp;A</button>
+              <button type="button" class="player-tab-trigger" id="tab-btn-glossary" onclick="switchPlayerTab('glossary')">🔤 Strand Terms &amp; Competencies</button>
+            </div>
+
+            <div id="tab-notes" class="player-tab-content active">
+              <div style="font-size: 13px; color: #586174; margin-bottom: 8px;">Notes are automatically saved to your browser session:</div>
+              <textarea id="player-notes-input" aria-label="Personal Notes" style="width: 100%; border: 1.5px solid #CBD5E1; border-radius: 12px; padding: 12px; font-family: inherit; font-size: 14px; line-height: 1.55; color: #172033; min-height: 100px; resize: vertical; box-sizing: border-box;" placeholder="Type reflective notes, key takeaways, and lesson observations here..."></textarea>
+              <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-top:10px;">
+                <span id="notes-status-text" style="font-size: 12.5px; color: #16875B; font-weight: 600;">✓ Autosaved</span>
+                <button type="button" onclick="savePersonalNotes()" class="btn btn-outline btn-sm">Save Note 💾</button>
+              </div>
+            </div>
+
+            <div id="tab-discussion" class="player-tab-content">
+              <div style="display:flex; flex-direction:column; gap:12px; margin-bottom:16px;">
+                <div style="background:#F6F8FC; border:1px solid #DCE2EC; border-radius:12px; padding:12px 14px;">
+                  <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:6px; margin-bottom:4px;">
+                    <strong style="font-size:13px; color:#172033;">Grace Wanjiku (Colleague)</strong>
+                    <span style="font-size:11.5px; color:#586174;">2 hours ago</span>
+                  </div>
+                  <p style="font-size:13.5px; color:#586174; margin:0; line-height:1.55;">
+                    How do we best adapt this inquiry starter for schools with limited tablet devices?
+                  </p>
+                </div>
+                <div class="player-discussion-reply">
+                  <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:6px; margin-bottom:4px;">
+                    <strong style="font-size:13px; color:#1652B8;">Dr. Wanjiku Kamau (Facilitator)</strong>
+                    <span style="font-size:11.5px; color:#586174;">1 hour ago</span>
+                  </div>
+                  <p style="font-size:13.5px; color:#172033; margin:0; line-height:1.55;">
+                    Great question, Grace! Use "Station Rotation": 1 device shared per group of 4, rotating roles (Researcher, Recorder, Presenter, Checker).
+                  </p>
+                </div>
+              </div>
+              <div class="player-discussion-composer">
+                <input type="text" id="discussion-input" aria-label="Ask Facilitator" class="form-input" placeholder="Ask a question or share pedagogical advice..." style="flex:1; min-width:0;">
+                <button type="button" onclick="postDiscussionMessage()" class="btn btn-blue btn-sm">Post ↗</button>
+              </div>
+            </div>
+
+            <div id="tab-glossary" class="player-tab-content">
+              <div id="player-glossary-content" style="padding:4px 0;">
+                <!-- Populated dynamically -->
+              </div>
             </div>
           </div>
-          <div style="display:flex; gap:8px;">
-            <input type="text" id="discussion-input" aria-label="Ask Facilitator" class="form-input" placeholder="Ask a question or share pedagogical advice..." style="flex:1;">
-            <button type="button" onclick="postDiscussionMessage()" class="btn btn-blue btn-sm">Post ↗</button>
+
+        </div>
+      </main>
+
+      <!-- ── Player Bottom Navigation Footer (Aligned to Content Column) ── -->
+      <footer class="player-footer">
+        <div class="player-footer-inner">
+          <div class="player-footer-left">
+            <button type="button" class="btn btn-outline btn-md" id="btn-prev-lesson" onclick="navigateToPreviousLesson()">
+              <span aria-hidden="true">←</span>
+              <span class="btn-label-full">Previous Lesson</span>
+              <span class="btn-label-short">Prev</span>
+            </button>
+          </div>
+
+          <div class="player-footer-right">
+            <button type="button" class="btn btn-outline btn-md" id="btn-mark-complete" onclick="toggleCurrentLessonCompletion()" style="color:#16875B; border-color:#A7F3D0;">
+              <span id="complete-icon">○</span>
+              <span id="complete-text" class="btn-label-full">Mark Complete</span>
+              <span id="complete-text-short" class="btn-label-short">Complete</span>
+            </button>
+            <button type="button" class="btn btn-primary btn-md" id="btn-next-lesson" onclick="navigateToNextLesson()">
+              <span id="next-text-full" class="btn-label-full">Next Lesson</span>
+              <span id="next-text-short" class="btn-label-short">Next</span>
+              <span aria-hidden="true">→</span>
+            </button>
           </div>
         </div>
-
-        <div id="tab-glossary" class="player-tab-content">
-          <div id="player-glossary-content" style="padding:4px 0;">
-            <!-- Populated dynamically -->
-          </div>
-        </div>
-      </div>
-
-    </main>
+      </footer>
+    </div>
   </div>
-
-  <!-- ── Player Bottom Navigation Footer ── -->
-  <footer class="player-footer">
-    <div class="player-footer-left">
-      <button type="button" class="btn btn-outline btn-md" id="btn-prev-lesson" onclick="navigateToPreviousLesson()">
-        ← Previous Lesson
-      </button>
-    </div>
-
-    <div class="player-footer-right">
-      <button type="button" class="btn btn-outline btn-md" id="btn-mark-complete" onclick="toggleCurrentLessonCompletion()" style="color:#10B981; border-color:#A7F3D0;">
-        <span id="complete-icon">✓</span> <span id="complete-text">Mark Complete</span>
-      </button>
-      <button type="button" class="btn btn-primary btn-md" id="btn-next-lesson" onclick="navigateToNextLesson()">
-        Next Lesson →
-      </button>
-    </div>
-  </footer>
 
   <script src="js/courses.js?v=2026.35"></script>
   <script src="js/auth.js?v=20.0"></script>
@@ -199,7 +207,41 @@
       // ── END ENROLLMENT GATE ─────────────────────────────────────
 
       initializePlayer(params);
+      syncResponsiveSidebarState(true);
+      window.addEventListener('resize', () => syncResponsiveSidebarState(false));
     });
+
+    let _wasCompactViewport = window.innerWidth <= 1023;
+    function syncResponsiveSidebarState(isInitial) {
+      const sidebar = document.getElementById('player-sidebar');
+      const backdrop = document.getElementById('player-sidebar-backdrop');
+      const toggleBtn = document.getElementById('btn-toggle-sidebar');
+      if (!sidebar) return;
+
+      const isCompact = window.innerWidth <= 1023;
+      if (isInitial || isCompact !== _wasCompactViewport) {
+        if (isCompact) {
+          sidebar.classList.add('collapsed');
+          if (backdrop) backdrop.classList.remove('visible');
+        } else {
+          sidebar.classList.remove('collapsed');
+          if (backdrop) backdrop.classList.remove('visible');
+        }
+        _wasCompactViewport = isCompact;
+      }
+      if (toggleBtn) {
+        toggleBtn.setAttribute('aria-expanded', String(!sidebar.classList.contains('collapsed')));
+      }
+    }
+
+    function closeCurriculumSidebar() {
+      const sidebar = document.getElementById('player-sidebar');
+      const backdrop = document.getElementById('player-sidebar-backdrop');
+      const toggleBtn = document.getElementById('btn-toggle-sidebar');
+      if (sidebar) sidebar.classList.add('collapsed');
+      if (backdrop) backdrop.classList.remove('visible');
+      if (toggleBtn) toggleBtn.setAttribute('aria-expanded', 'false');
+    }
 
     function showEnrollmentGate(session) {
       // Load course info for display safely
@@ -237,35 +279,38 @@
       const stage = document.getElementById('player-stage');
       if (stage) {
         stage.innerHTML = `
-          <div style="display:flex;align-items:center;justify-content:center;min-height:60vh;padding:32px;">
-            <div style="max-width:520px;width:100%;text-align:center;background:#FFF;border:2px solid #DCE2EC;border-radius:20px;padding:40px 32px;box-shadow:0 8px 32px rgba(20, 45, 80,0.08);">
-              <div style="font-size:48px;margin-bottom:16px;">🔒</div>
-              <h2 style="font-size:22px;font-weight:800;color:#172033;margin-bottom:8px;">Enrollment Required</h2>
-              <p style="font-size:15px;color:#586174;line-height:1.6;margin-bottom:6px;">
-                You need to enroll in <strong>${courseTitle}</strong> before you can access this lesson and receive your accredited CPD certificate.
-              </p>
-              ${priceDisplay ? `<div style="font-size:30px;font-weight:900;color:#1652B8;margin:16px 0;">${priceDisplay}</div>` : ''}
-              <p style="font-size:13px;color:#94A3B8;margin-bottom:24px;">
-                Secure payment via M-Pesa, Paybill, or Card. Includes lifetime access, verifiable digital badge, and facilitator grading.
-              </p>
-              <a href="checkout.html?id=${encodeURIComponent(currentCourseId)}"
-                 style="display:inline-flex;align-items:center;justify-content:center;gap:8px;background:linear-gradient(135deg, #1652B8 0%, #123F91 100%);color:#FFF;font-weight:700;font-size:16px;padding:14px 32px;border-radius:99px;text-decoration:none;box-shadow:0 6px 20px rgba(220,46,10,0.35);transition:transform 0.2s;">
-                ⚡ Enroll & Pay Now
-              </a>
-              <div style="margin-top:16px; display:flex; justify-content:center; gap:16px; font-size:14px;">
-                <a href="courses/digital-integration-cbc-curriculum.html" style="color:#1652B8;font-weight:600;text-decoration:none;">
-                  📖 View CBC Syllabus
+          <div class="player-stage-inner">
+            <div class="player-gate-wrap">
+              <div class="player-gate-card">
+                <div style="font-size:44px;margin-bottom:14px;">🔒</div>
+                <h2 style="margin:0 0 8px;color:#172033;">Enrollment Required</h2>
+                <p style="font-size:15px;color:#586174;line-height:1.65;margin:0 0 8px;">
+                  You need to enroll in <strong>${courseTitle}</strong> before you can access this lesson and receive your accredited CPD certificate.
+                </p>
+                ${priceDisplay ? `<div style="font-size:28px;font-weight:700;color:#1652B8;margin:16px 0;">${priceDisplay}</div>` : ''}
+                <p style="font-size:13px;color:#788397;margin:0 0 22px;line-height:1.55;">
+                  Secure payment via M-Pesa, Paybill, or Card. Includes lifetime access, verifiable digital badge, and facilitator grading.
+                </p>
+                <a href="checkout.html?id=${encodeURIComponent(currentCourseId)}"
+                   class="btn btn-primary btn-md"
+                   style="display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 28px;border-radius:12px;text-decoration:none;">
+                  ⚡ Enroll &amp; Pay Now
                 </a>
-                <span style="color:#CBD5E1;">•</span>
-                <a href="course-detail.html?id=${encodeURIComponent(currentCourseId)}" style="color:#1652B8;font-weight:600;text-decoration:none;">
-                  ← Course Overview
-                </a>
+                <div style="margin-top:18px; display:flex; justify-content:center; flex-wrap:wrap; gap:10px 16px; font-size:14px;">
+                  <a href="courses/digital-integration-cbc-curriculum.html" style="color:#1652B8;font-weight:600;text-decoration:none;">
+                    📖 View CBC Syllabus
+                  </a>
+                  <span style="color:#CBD5E1;">•</span>
+                  <a href="course-detail.html?id=${encodeURIComponent(currentCourseId)}" style="color:#1652B8;font-weight:600;text-decoration:none;">
+                    ← Course Overview
+                  </a>
+                </div>
+                ${!session ? `
+                <div style="margin-top:20px;padding-top:16px;border-top:1px solid #DCE2EC;">
+                  <p style="font-size:13px;color:#586174;margin:0;">Already paid? <a href="login.html" style="color:#1652B8;font-weight:600;">Sign in</a> to access your courses.</p>
+                </div>
+                ` : ''}
               </div>
-              ${!session ? `
-              <div style="margin-top:20px;padding-top:16px;border-top:1px solid #DCE2EC;">
-                <p style="font-size:13px;color:#586174;">Already paid? <a href="login.html" style="color:#1652B8;font-weight:600;">Sign in</a> to access your courses.</p>
-              </div>
-              ` : ''}
             </div>
           </div>
         `;
@@ -355,7 +400,16 @@
 
     function toggleCurriculumSidebar() {
       const sidebar = document.getElementById('player-sidebar');
-      sidebar.classList.toggle('collapsed');
+      const backdrop = document.getElementById('player-sidebar-backdrop');
+      const toggleBtn = document.getElementById('btn-toggle-sidebar');
+      if (!sidebar) return;
+      const isNowCollapsed = sidebar.classList.toggle('collapsed');
+      if (backdrop) {
+        backdrop.classList.toggle('visible', !isNowCollapsed && window.innerWidth <= 1023);
+      }
+      if (toggleBtn) {
+        toggleBtn.setAttribute('aria-expanded', String(!isNowCollapsed));
+      }
     }
 
     function buildCurriculumList() {
@@ -371,20 +425,29 @@
       const progress = window.LMSEngine.getStudentProgress(studentId, currentCourseId);
       const completed = (progress && progress.completedLessons) ? progress.completedLessons : [];
 
-      curriculum.forEach((sec, sIdx) => {
+      curriculum.forEach((sec) => {
         const group = document.createElement('div');
         group.className = 'player-section-group';
 
-        const header = document.createElement('div');
+        const header = document.createElement('button');
+        header.type = 'button';
         header.className = 'player-section-header';
+        header.setAttribute('aria-expanded', 'true');
         header.innerHTML = `
-          <div style="display:flex; align-items:center; gap:8px; overflow:hidden;">
-            ${sec.strandCode ? `<span style="font-size:10px; font-weight:800; background:#F1F6FF; color:#1652B8; padding:2px 6px; border-radius:4px; flex-shrink:0;">${sec.strandCode}</span>` : ''}
+          <span style="display:flex; align-items:center; gap:8px; overflow:hidden; min-width:0;">
+            ${sec.strandCode ? `<span style="font-size:10px; font-weight:700; background:#DCEAFF; color:#123F91; padding:2px 6px; border-radius:4px; flex-shrink:0;">${sec.strandCode}</span>` : ''}
             <span style="white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">${sec.title}</span>
-          </div>
-          <span>▾</span>
+          </span>
+          <span class="player-section-chevron" aria-hidden="true">▾</span>
         `;
+        header.onclick = () => {
+          const collapsed = group.classList.toggle('is-collapsed');
+          header.setAttribute('aria-expanded', String(!collapsed));
+        };
         group.appendChild(header);
+
+        const lessonsWrap = document.createElement('div');
+        lessonsWrap.className = 'player-section-lessons';
 
         (sec.modules || []).forEach((mod) => {
           (mod.lessons || []).forEach((les) => {
@@ -397,23 +460,27 @@
             itemEl.className = 'player-lesson-item' + (isDone ? ' completed' : '') + (isLocked ? ' locked' : '');
             itemEl.id = 'curriculum-item-' + les.id;
             itemEl.href = 'javascript:void(0)';
-            itemEl.onclick = () => selectLessonByIndex(itemIdx);
+            itemEl.onclick = () => {
+              selectLessonByIndex(itemIdx);
+              if (window.innerWidth <= 1023) closeCurriculumSidebar();
+            };
 
             const typeIcons = { video: '📺', text: '📖', quiz: '❓', assignment: '📑', rubric: '🏆' };
-            const icon = isLocked ? '🔒' : (typeIcons[les.type] || '📄');
+            const icon = typeIcons[les.type] || '📄';
 
             itemEl.innerHTML = `
-              <span class="player-lesson-icon">${icon}</span>
+              <span class="player-lesson-icon" aria-hidden="true">${icon}</span>
               <div class="player-lesson-info">
                 <div class="player-lesson-name">${les.title}</div>
-                <div class="player-lesson-duration">${les.duration || '15 mins'}${les.freePreview || itemIdx === 0 ? ' • <span style="color:#059669; font-weight:700;">Free Preview</span>' : ''}</div>
+                <div class="player-lesson-duration">${les.duration || '15 mins'}${les.freePreview || itemIdx === 0 ? ' • <span style="color:#16875B; font-weight:600;">Free Preview</span>' : ''}</div>
               </div>
-              <span class="player-lesson-status-icon" id="status-icon-${les.id}">${isDone ? '✓' : (isLocked ? '🔒' : '○')}</span>
+              <span class="player-lesson-status-icon" id="status-icon-${les.id}" aria-label="${isDone ? 'Completed' : (isLocked ? 'Locked' : 'Available')}">${isDone ? '✓' : (isLocked ? '🔒' : '○')}</span>
             `;
-            group.appendChild(itemEl);
+            lessonsWrap.appendChild(itemEl);
           });
         });
 
+        group.appendChild(lessonsWrap);
         container.appendChild(group);
       });
     }
@@ -487,6 +554,16 @@
         `;
       }
 
+      // Auto-wrap any lesson tables in a responsive horizontal scroll container for phones & tablets
+      bodyBox.querySelectorAll('table').forEach((tbl) => {
+        if (!tbl.parentElement || !tbl.parentElement.classList.contains('player-table-wrap')) {
+          const wrap = document.createElement('div');
+          wrap.className = 'player-table-wrap';
+          tbl.parentNode.insertBefore(wrap, tbl);
+          wrap.appendChild(tbl);
+        }
+      });
+
       // Populate Glossary / Key Terms Tab for this Strand/Sub-strand
       const glossaryBox = document.getElementById('player-glossary-content');
       if (glossaryBox) {
@@ -529,12 +606,12 @@
       if (lesson.resources && lesson.resources.length > 0) {
         resSection.style.display = 'block';
         resList.innerHTML = lesson.resources.map(r => `
-          <div style="display:flex; justify-content:space-between; align-items:center; background:#F6F8FC; border:1px solid #DCE2EC; border-radius:10px; padding:10px 14px;">
-            <div style="display:flex; align-items:center; gap:8px;">
-              <span>📁</span>
-              <div>
-                <div style="font-weight:700; font-size:13px; color:#172033;">${r.name}</div>
-                <div style="font-size:11.5px; color:#586174;">${r.size} • Resource Document</div>
+          <div class="player-resource-row">
+            <div class="player-resource-meta">
+              <span aria-hidden="true">📁</span>
+              <div style="min-width:0;">
+                <div class="player-resource-name">${r.name}</div>
+                <div class="player-resource-size">${r.size} • Resource Document</div>
               </div>
             </div>
             <button type="button" onclick="window.showToast('📥 Downloading ${r.name}...','info')" class="btn btn-outline btn-sm">Download</button>
@@ -546,24 +623,31 @@
 
       // Update Navigation Buttons
       document.getElementById('btn-prev-lesson').disabled = (currentLessonIndex === 0);
-      document.getElementById('btn-next-lesson').textContent = (currentLessonIndex === allLessonsFlat.length - 1) ? 'Finish Course 🎓' : 'Next Lesson →';
+      const isLastLesson = (currentLessonIndex === allLessonsFlat.length - 1);
+      const nextFull = document.getElementById('next-text-full');
+      const nextShort = document.getElementById('next-text-short');
+      if (nextFull) nextFull.textContent = isLastLesson ? 'Finish Course 🎓' : 'Next Lesson';
+      if (nextShort) nextShort.textContent = isLastLesson ? 'Finish' : 'Next';
 
       // Completion Checkmark
       const progress = window.LMSEngine.getStudentProgress(studentId, currentCourseId);
       const isDone = (progress && progress.completedLessons && progress.completedLessons.includes(lesson.id));
       const completeBtn = document.getElementById('btn-mark-complete');
+      const completeShort = document.getElementById('complete-text-short');
       if (isDone) {
         completeBtn.style.background = '#ECFDF5';
-        completeBtn.style.color = '#059669';
-        completeBtn.style.borderColor = '#10B981';
+        completeBtn.style.color = '#16875B';
+        completeBtn.style.borderColor = '#16875B';
         document.getElementById('complete-icon').textContent = '✓';
         document.getElementById('complete-text').textContent = 'Completed';
+        if (completeShort) completeShort.textContent = 'Done';
       } else {
         completeBtn.style.background = '#FFFFFF';
-        completeBtn.style.color = '#586174';
+        completeBtn.style.color = '#172033';
         completeBtn.style.borderColor = '#CBD5E1';
         document.getElementById('complete-icon').textContent = '○';
         document.getElementById('complete-text').textContent = 'Mark Complete';
+        if (completeShort) completeShort.textContent = 'Complete';
       }
 
       // Scroll stage to top
@@ -574,11 +658,11 @@
       const questions = quiz.questions || [];
       let html = `
         <div class="player-quiz-card">
-          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:16px;">
-            <h3 style="margin:0; font-size:18px; color:#172033;">Knowledge Check: ${quiz.title}</h3>
+          <div class="player-quiz-top">
+            <h3 style="margin:0; color:#172033;">Knowledge Check: ${quiz.title}</h3>
             <span class="badge badge-primary">Pass Mark: ${quiz.passMark || 80}%</span>
           </div>
-          <p style="color:#586174; font-size:13.5px; margin-bottom:20px;">
+          <p style="color:#586174; font-size:14px; margin-bottom:20px;">
             Answer the questions below to demonstrate strand competency. Instant feedback is provided upon submission.
           </p>
       `;
@@ -605,11 +689,11 @@
       });
 
       html += `
-          <div style="display:flex; justify-content:space-between; align-items:center;">
+          <div class="player-quiz-actions">
             <button type="button" onclick="submitQuizAnswers('${quiz.id}')" class="btn btn-blue btn-md" id="btn-submit-quiz">
               Submit Quiz Answers 🚀
             </button>
-            <div id="quiz-final-score" style="font-weight:800; font-size:15px; color:#1652B8;"></div>
+            <div id="quiz-final-score" style="font-weight:700; font-size:15px; color:#1652B8;"></div>
           </div>
         </div>
       `;
@@ -706,22 +790,22 @@
       }
 
       container.innerHTML = `
-        <div style="background:#F6F8FC; border:1px solid #DCE2EC; border-radius:16px; padding:24px;">
+        <div class="player-assignment-box">
           <h3 style="margin-top:0; color:#172033;">Assignment Instructions</h3>
-          <p style="font-size:14.5px; line-height:1.6; color:#586174;">
+          <p style="font-size:14.5px; line-height:1.65; color:#586174;">
             ${assignment.instructions || 'Review the curriculum guidelines and upload your completed practical portfolio for facilitator rubric review.'}
           </p>
           ${rubricHtml}
 
-          <div style="margin-top:20px; border:2px dashed #CBD5E1; border-radius:14px; padding:28px 20px; text-align:center; background:#FFFFFF;">
+          <div class="player-upload-dropzone">
             <div style="font-size:32px; margin-bottom:8px;">📤</div>
-            <div style="font-weight:700; font-size:14.5px; color:#172033; margin-bottom:4px;">Drag and drop your assignment submission file</div>
+            <div style="font-weight:600; font-size:14.5px; color:#172033; margin-bottom:4px;">Drag and drop your assignment submission file</div>
             <div style="font-size:12.5px; color:#586174; margin-bottom:14px;">Supported formats: PDF, DOCX, ZIP (Max: 25 MB)</div>
             <input type="file" id="assignment-file-input" style="display:none;" onchange="handleAssignmentFileSelected(event)">
             <button type="button" onclick="document.getElementById('assignment-file-input').click()" class="btn btn-outline btn-sm">
               Browse Files...
             </button>
-            <div id="assignment-selected-filename" style="margin-top:10px; font-weight:700; color:#1652B8; font-size:13px;"></div>
+            <div id="assignment-selected-filename" style="margin-top:10px; font-weight:600; color:#1652B8; font-size:13px; word-break:break-word;"></div>
           </div>
 
           <div style="display:flex; justify-content:flex-end; margin-top:18px;">
@@ -761,6 +845,8 @@
 
       document.getElementById('complete-icon').textContent = '✓';
       document.getElementById('complete-text').textContent = 'Completed';
+      const completeShort = document.getElementById('complete-text-short');
+      if (completeShort) completeShort.textContent = 'Done';
       window.showToast('✅ Lesson marked as completed!', 'success');
     }
 
