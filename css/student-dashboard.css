@@ -1,7 +1,7 @@
 /* ============================================================
-   INSTRUCTIFY KENYA — MODERN STUDENT DASHBOARD & PROFILE
-   Source of Truth: https://instructify.co.ke/
-   Primary #1652B8 · Secondary #12B84E · Accent #FFD21A · Red #F20D20
+   INSTRUCTIFY KENYA — MODERN LEARNER & EDUCATOR DASHBOARD
+   Official Instructify Kenya Brand System:
+   Primary Blue #1652B8 / #123F91 · Accent Yellow #FFC928 · Education Green #22A06B / #16875B
    ============================================================ */
 
 :root {
@@ -11,12 +11,16 @@
   --student-bg: #F6F8FC;
   --student-card-bg: #FFFFFF;
   --student-border: #DCE2EC;
-  --student-border-subtle: #F1F6FF;
-  --student-primary: #172033;
+  --student-border-subtle: #E9EDF4;
+  --student-primary: #1652B8;
   --student-primary-soft: #F1F6FF;
-  --student-primary-hover: #0D1629;
-  --student-accent: #1652B8;
-  --student-accent-soft: rgba(22, 82, 184, 0.10);
+  --student-primary-hover: #123F91;
+  --student-accent: #FFC928;
+  --student-accent-dark: #E5AE00;
+  --student-accent-soft: #FFF2B8;
+  --student-success: #16875B;
+  --student-success-bright: #22A06B;
+  --student-success-soft: #DDF7EA;
   --student-cta: #1652B8;
   --student-text: #172033;
   --student-text-muted: #586174;
@@ -116,7 +120,7 @@ body.student-dashboard-body {
 .student-sidebar-brand-sub {
   font-size: 9px;
   font-weight: 800;
-  color: var(--student-accent);
+  color: var(--student-primary-hover);
   letter-spacing: 0.12em;
 }
 
@@ -194,8 +198,9 @@ body.student-dashboard-body {
 .student-nav-item.active {
   background: var(--student-primary-soft) !important;
   color: var(--student-primary) !important;
-  font-weight: 700;
-  border-color: rgba(22, 82, 184, 0.15);
+  font-weight: 600;
+  border-color: #DCEAFF;
+  box-shadow: inset 3.5px 0 0 #1652B8;
 }
 
 .student-nav-icon {
@@ -225,7 +230,8 @@ body.student-dashboard-body {
 }
 
 .student-nav-badge.orange {
-  background: var(--student-accent);
+  background: #FFC928;
+  color: #172033;
 }
 
 /* Sidebar Footer */
@@ -254,7 +260,7 @@ body.student-dashboard-body {
   width: 34px;
   height: 34px;
   border-radius: 50%;
-  background: linear-gradient(135deg, var(--student-primary), var(--student-cta));
+  background: linear-gradient(135deg, #1652B8, #123F91);
   color: #FFFFFF;
   font-weight: 700;
   font-size: 13px;
@@ -356,25 +362,28 @@ body.student-dashboard-body {
 
 .student-search-icon {
   position: absolute;
-  left: 14px;
+  left: 15px;
   top: 50%;
   transform: translateY(-50%);
-  color: #586174;
+  color: #1652B8;
   pointer-events: none;
   display: flex;
   align-items: center;
+  z-index: 2;
 }
 
+input.student-search-input,
+input.student-search-input[type="text"],
 .student-search-input {
   width: 100%;
-  height: 42px;
-  padding: 0 40px 0 40px;
-  background: #F1F6FF;
-  border: 1.5px solid transparent;
-  border-radius: var(--student-radius-full);
-  font-size: 13.5px;
+  height: 44px;
+  padding: 0 42px 0 44px !important;
+  background: #F6F8FC !important;
+  border: 1.5px solid #DCE2EC !important;
+  border-radius: var(--student-radius-full) !important;
+  font-size: 14px !important;
   font-family: inherit;
-  color: #172033;
+  color: #172033 !important;
   transition: all 0.2s ease;
   outline: none;
   box-sizing: border-box;
@@ -418,14 +427,16 @@ body.student-dashboard-body {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  background: linear-gradient(135deg, #F1F6FF 0%, #FFF2B8 100%);
-  border: 1.5px solid #FDE68A;
+  background: #FFF2B8;
+  border: 1.5px solid #FFC928;
   padding: 6px 14px;
   border-radius: var(--student-radius-full);
   font-size: 12.5px;
   font-weight: 700;
   color: #172033;
   cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
   transition: transform 0.2s ease, box-shadow 0.2s ease;
   user-select: none;
 }
@@ -483,7 +494,7 @@ body.student-dashboard-body {
   width: 17px;
   height: 17px;
   border-radius: 50%;
-  background: var(--student-accent);
+  background: #1652B8;
   color: #FFFFFF;
   font-size: 10px;
   font-weight: 800;
@@ -516,7 +527,7 @@ body.student-dashboard-body {
   width: 32px;
   height: 32px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #1652B8, #1652B8);
+  background: linear-gradient(135deg, #1652B8, #123F91);
   color: #FFFFFF;
   font-weight: 700;
   font-size: 12.5px;
@@ -737,7 +748,7 @@ body.student-dashboard-body {
 }
 
 .student-content-container {
-  padding: 24px 32px 48px 32px;
+  padding: 24px 32px 96px 32px;
   max-width: 1400px;
   margin: 0 auto;
   width: 100%;
@@ -749,8 +760,8 @@ body.student-dashboard-body {
    ══════════════════════════════════════════════════════════════ */
 .student-banner-carousel {
   position: relative;
-  background: linear-gradient(135deg, #F0F4FE 0%, #E8EEFB 50%, #FFF5ED 100%);
-  border: 1px solid #DCE6F8;
+  background: linear-gradient(135deg, #F1F6FF 0%, #DCEAFF 58%, #FFF8DC 100%);
+  border: 1px solid #C2DAFF;
   border-radius: 20px;
   padding: 24px 30px;
   margin-bottom: 28px;
@@ -825,8 +836,8 @@ body.student-dashboard-body {
 }
 
 .student-banner-tag.orange {
-  color: var(--student-accent);
-  border-color: #FED7AA;
+  color: #172033;
+  border-color: #FFC928;
   background: #FFF2B8;
 }
 
@@ -876,7 +887,7 @@ body.student-dashboard-body {
   width: 36px;
   height: 36px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #10B981, #059669);
+  background: linear-gradient(135deg, #16875B, #22A06B);
   color: #FFFFFF;
   font-size: 18px;
   display: flex;
@@ -891,7 +902,7 @@ body.student-dashboard-body {
 }
 
 .student-badge-bubble-text span {
-  color: #10B981;
+  color: #16875B;
 }
 
 /* Carousel Navigation Controls */
@@ -1031,10 +1042,11 @@ body.student-dashboard-body {
   min-width: 220px;
 }
 
-.student-mini-search input {
+.student-mini-search input,
+.student-mini-search input[type="text"] {
   width: 100%;
-  height: 36px;
-  padding: 0 12px 0 34px;
+  height: 38px;
+  padding: 0 12px 0 38px !important;
   background: #FFFFFF;
   border: 1px solid #DCE2EC;
   border-radius: var(--student-radius-full);
@@ -1105,13 +1117,13 @@ body.student-dashboard-body {
 }
 
 .student-tool-badge.popular {
-  background: #E0E7FF;
+  background: #DCEAFF;
   color: #123F91;
 }
 
 .student-tool-badge.new {
-  background: #DCFCE7;
-  color: #166534;
+  background: #DDF7EA;
+  color: #16875B;
 }
 
 .student-tool-badge.cbc {
@@ -1120,8 +1132,8 @@ body.student-dashboard-body {
 }
 
 .student-tool-badge.ai {
-  background: #F3E8FF;
-  color: #6B21A8;
+  background: #F1F6FF;
+  color: #1652B8;
 }
 
 .student-tool-icon-bubble {
@@ -1143,12 +1155,12 @@ body.student-dashboard-body {
 }
 
 .student-tool-icon-bubble.blue { background: #F1F6FF; color: #1652B8; }
-.student-tool-icon-bubble.cyan { background: #ECFEFF; color: #0891B2; }
-.student-tool-icon-bubble.orange { background: #FFF2B8; color: #FFC928; }
-.student-tool-icon-bubble.green { background: #DDF7EA; color: #16A34A; }
-.student-tool-icon-bubble.purple { background: #FAF5FF; color: #9333EA; }
-.student-tool-icon-bubble.pink { background: #FDF2F8; color: #DB2777; }
-.student-tool-icon-bubble.amber { background: #FFF2B8; color: #FFC928; }
+.student-tool-icon-bubble.cyan { background: #DCEAFF; color: #123F91; }
+.student-tool-icon-bubble.orange { background: #FFF2B8; color: #172033; }
+.student-tool-icon-bubble.green { background: #DDF7EA; color: #16875B; }
+.student-tool-icon-bubble.purple { background: #DCEAFF; color: #123F91; }
+.student-tool-icon-bubble.pink { background: #FFF2B8; color: #172033; }
+.student-tool-icon-bubble.amber { background: #FFF2B8; color: #172033; }
 .student-tool-icon-bubble.indigo { background: #F1F6FF; color: #1652B8; }
 
 .student-tool-title {
@@ -1291,7 +1303,7 @@ body.student-dashboard-body {
 
 .student-mini-bar-fill {
   height: 100%;
-  background: linear-gradient(90deg, #1652B8, #1652B8);
+  background: linear-gradient(90deg, #1652B8, #246BCE);
   border-radius: 999px;
 }
 
@@ -1442,14 +1454,14 @@ body.student-dashboard-body {
   width: 72px;
   height: 72px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #1652B8, #FFC928);
+  background: linear-gradient(135deg, #1652B8, #123F91);
   color: #FFFFFF;
   font-size: 26px;
   font-weight: 800;
   display: flex;
   align-items: center;
   justify-content: center;
-  border: 4px solid #FFFFFF;
+  border: 4px solid #FFC928;
   box-shadow: 0 4px 14px rgba(22, 82, 184, 0.25);
   flex-shrink: 0;
 }
@@ -1483,11 +1495,13 @@ body.student-dashboard-body {
 }
 
 .student-metric-box {
-  background: #F6F8FC;
+  background: #FFFFFF;
   border: 1px solid #DCE2EC;
-  border-radius: 14px;
-  padding: 12px;
+  border-top: 3px solid #1652B8;
+  border-radius: 16px;
+  padding: 16px 14px;
   text-align: center;
+  box-shadow: 0 4px 14px rgba(20, 45, 80, 0.04);
 }
 
 .student-metric-val {
@@ -1536,7 +1550,7 @@ body.student-dashboard-body {
 
 .student-competency-bar-val {
   height: 100%;
-  background: linear-gradient(90deg, #1652B8, #1652B8);
+  background: linear-gradient(90deg, #1652B8, #246BCE);
   border-radius: 999px;
 }
 
@@ -1700,15 +1714,27 @@ body.mode-high-contrast .student-panel-title {
   }
 
   .student-topbar {
-    padding: 0 16px;
+    padding: 0 12px;
+    gap: 8px;
+  }
+
+  .student-topbar-left {
+    gap: 8px;
+    min-width: 0;
+  }
+
+  .student-topbar-right {
+    gap: 6px;
+    flex-shrink: 0;
   }
 
   .student-mobile-menu-btn {
     display: flex;
+    flex-shrink: 0;
   }
 
   .student-content-container {
-    padding: 16px;
+    padding: 16px 16px 96px 16px;
   }
 
   .student-banner-carousel {
@@ -1729,6 +1755,18 @@ body.mode-high-contrast .student-panel-title {
 
   .student-points-stars {
     display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .student-points-pill {
+    display: none;
+  }
+  .student-icon-btn {
+    width: 38px;
+    height: 38px;
+    min-width: 38px;
+    min-height: 38px;
   }
 }
 

@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Admin Backend | Instructify Kenya</title>
   <link rel="icon" href="assets/images/instructify-logo.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/global.css?v=2026.45">
-  <link rel="stylesheet" href="css/components.css?v=2026.45">
-  <link rel="stylesheet" href="css/dashboard.css?v=2026.45">
+  <link rel="stylesheet" href="css/global.css?v=2026.47">
+  <link rel="stylesheet" href="css/components.css?v=2026.47">
+  <link rel="stylesheet" href="css/dashboard.css?v=2026.47">
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
   <link rel="stylesheet" href="css/live-chat.css?v=2026.17">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -427,10 +427,10 @@
           <div class="stat-change" id="cpd-stat-total-sub">Across 47 Kenyan Counties</div>
         </div>
         <div class="stat-card">
-          <div class="stat-icon" style="background:#DDF7EA;color:#16A34A;">
+          <div class="stat-icon" style="background:#DDF7EA;color:#16875B;">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
           </div>
-          <div class="stat-value" id="cpd-stat-confirmed" style="color:#16A34A;">0</div>
+          <div class="stat-value" id="cpd-stat-confirmed" style="color:#16875B;">0</div>
           <div class="stat-label">Confirmed / Paid</div>
           <div class="stat-change up" id="cpd-stat-confirmed-sub">KES 0 collected</div>
         </div>
@@ -1068,7 +1068,7 @@ async function loadEnquiriesPanel() {
         ? '<span style="background:#F1F6FF;color:#123F91;border:1px solid #C2DAFF;padding:3px 8px;border-radius:6px;font-size:11.5px;font-weight:700;">🛠️ support@instructify.co.ke</span>'
         : '<span style="background:#DDF7EA;color:#16875B;border:1px solid #BBF7D0;padding:3px 8px;border-radius:6px;font-size:11.5px;font-weight:700;">✉️ info@instructify.co.ke</span>';
       
-      const statusColor = item.status === 'Resolved' ? '#16A34A' : (item.status === 'In Progress' ? '#1652B8' : '#F59E0B');
+      const statusColor = item.status === 'Resolved' ? '#16875B' : (item.status === 'In Progress' ? '#1652B8' : '#E5AE00');
       const cleanPhone = (item.phone || '').replace(/[^0-9]/g, '');
       const waNumber = cleanPhone.startsWith('0') ? '254' + cleanPhone.slice(1) : cleanPhone;
       const waLink = waNumber ? ('https://wa.me/' + waNumber + '?text=' + encodeURIComponent('Hello ' + item.name + ', this is Instructify Kenya following up on Ticket #' + item.ticketId + '.')) : '#';
@@ -1271,7 +1271,7 @@ function renderCpdTable(records) {
     // Payment styling
     let payBadge = '';
     if (r.paymentStatus === 'I have already paid') {
-      payBadge = '<span style="background:#DCFCE7;color:#16875B;border:1px solid #86EFAC;padding:2px 8px;border-radius:6px;font-size:11px;font-weight:700;">Paid</span>';
+      payBadge = '<span style="background:#DDF7EA;color:#16875B;border:1px solid #86EFAC;padding:2px 8px;border-radius:6px;font-size:11px;font-weight:700;">Paid</span>';
       if (r.paymentReference) {
         payBadge += '<div style="font-family:monospace;font-size:11px;color:#166534;margin-top:2px;font-weight:600;">Ref: ' + escapeHtml(r.paymentReference) + '</div>';
       }
@@ -1486,7 +1486,7 @@ function openCpdDetailsModal(passId) {
     (r.internalNotes ? (
       '<div style="background:#F1F6FF;border:1px solid #C2DAFF;border-radius:10px;padding:14px;">' +
         '<h4 style="margin:0 0 6px;font-size:12px;font-weight:800;color:#123F91;text-transform:uppercase;letter-spacing:0.5px;">Internal Administrator Notes</h4>' +
-        '<div style="font-size:13px;color:#1E3A8A;line-height:1.5;">' + escapeHtml(r.internalNotes) + '</div>' +
+        '<div style="font-size:13px;color:#123F91;line-height:1.5;">' + escapeHtml(r.internalNotes) + '</div>' +
       '</div>'
     ) : '');
 

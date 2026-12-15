@@ -6,14 +6,14 @@
 
 /* ── LMS CSS Variables Scoped ──────────────────────────────── */
 :root {
-  --lms-primary: #172033;
-  --lms-primary-hover: #0D1629;
+  --lms-primary: #1652B8;
+  --lms-primary-hover: #123F91;
   --lms-primary-light: #F1F6FF;
-  --lms-accent: #1652B8;
-  --lms-accent-hover: #123F91;
-  --lms-accent-light: rgba(22, 82, 184, 0.10);
+  --lms-accent: #FFC928;
+  --lms-accent-hover: #E5AE00;
+  --lms-accent-light: #FFF2B8;
   --lms-navy: #172033;
-  --lms-navy-card: #172033;
+  --lms-navy-card: #0D306F;
   --lms-text-main: #172033;
   --lms-text-muted: #586174;
   --lms-text-light: #586174;
@@ -21,9 +21,9 @@
   --lms-border-focus: #1652B8;
   --lms-bg: #F6F8FC;
   --lms-card: #FFFFFF;
-  --lms-success: #1652B8;
+  --lms-success: #16875B;
   --lms-warning: #FFC928;
-  --lms-purple: #1652B8;
+  --lms-purple: #123F91;
   --lms-shadow-sm: 0 1px 3px rgba(20, 45, 80, 0.05);
   --lms-shadow-md: 0 4px 16px -2px rgba(20, 45, 80, 0.08);
   --lms-shadow-lg: 0 10px 25px -3px rgba(20, 45, 80, 0.10);
@@ -127,15 +127,15 @@
 }
 
 .lms-subnav-link.admin-only {
-  color: #7C3AED;
+  color: #123F91;
 }
 .lms-subnav-link.admin-only:hover {
-  background: #F5F3FF;
+  background: #F1F6FF;
 }
 .lms-subnav-link.admin-only.active {
-  background: #F5F3FF;
-  border-color: rgba(124, 58, 237, 0.2);
-  color: #7C3AED;
+  background: #DCEAFF;
+  border-color: rgba(22, 82, 184, 0.25);
+  color: #123F91;
 }
 
 .lms-subnav-actions {
@@ -483,10 +483,10 @@
   font-size: 18px;
 }
 
-.lms-qa-icon-orange { background: #FFF1EB; color: #FFC928; }
+.lms-qa-icon-orange { background: #FFF2B8; color: #172033; }
 .lms-qa-icon-blue   { background: #F1F6FF; color: #1652B8; }
-.lms-qa-icon-purple { background: #F5F3FF; color: #7C3AED; }
-.lms-qa-icon-green  { background: #ECFDF5; color: #059669; }
+.lms-qa-icon-purple { background: #DCEAFF; color: #123F91; }
+.lms-qa-icon-green  { background: #DDF7EA; color: #16875B; }
 
 .lms-qa-body {
   flex: 1;
@@ -542,17 +542,21 @@
 .lms-quick-resume-box {
   margin-top: 18px;
   padding: 14px 16px;
-  background: linear-gradient(135deg, #172033 0%, #172033 100%);
+  background: linear-gradient(135deg, #0D306F 0%, #123F91 55%, #1652B8 100%);
   border-radius: var(--lms-radius-md);
   color: #FFFFFF;
 }
 .lms-qr-header {
-  font-size: 11px;
+  display: inline-block;
+  font-size: 10.5px;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: #38BDF8;
-  margin-bottom: 6px;
+  background: #FFC928;
+  color: #172033;
+  padding: 2px 9px;
+  border-radius: 999px;
+  margin-bottom: 8px;
 }
 .lms-qr-course-title {
   font-size: 13px;
@@ -980,7 +984,7 @@ section#lms-mylearning-section {
   position: absolute;
   bottom: 12px;
   left: 12px;
-  background: #10B981;
+  background: #22A06B;
   color: #FFFFFF;
   padding: 4px 10px;
   border-radius: 999px;
@@ -1160,7 +1164,7 @@ section#lms-mylearning-section {
 }
 
 .lms-outline-list .bullet-check {
-  color: #10B981;
+  color: #22A06B;
   font-weight: 800;
   font-size: 12px;
   line-height: 1.4;
@@ -1275,7 +1279,7 @@ section#lms-mylearning-section {
   letter-spacing: -0.01em;
 }
 .lms-course-price-box .price-current.free {
-  color: #059669;
+  color: #16875B;
 }
 .lms-course-price-box .price-original {
   font-size: 12px;
@@ -1413,7 +1417,7 @@ section#lms-mylearning-section {
   transition: color 0.15s ease;
 }
 .lms-active-chip .chip-remove-btn:hover {
-  color: #EF4444;
+  color: #C93636;
 }
 
 .btn-clear-all-chips {
@@ -1546,7 +1550,7 @@ section#lms-mylearning-section {
 
 /* ── 8. Educator / Admin Studio Drawer ────────────────────── */
 .lms-admin-banner {
-  background: linear-gradient(135deg, #172033 0%, #312E81 100%);
+  background: linear-gradient(135deg, #0D306F 0%, #123F91 52%, #1652B8 100%);
   border-radius: var(--lms-radius-xl);
   padding: 24px 30px;
   color: #FFFFFF;
@@ -2121,7 +2125,7 @@ main h5 { font-size: 14px !important; font-weight: 600 !important; line-height: 
 }
 
 .lms-star-gold {
-  color: #D97706;
+  color: #123F91;
   font-size: 13px;
 }
 
