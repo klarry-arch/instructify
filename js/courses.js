@@ -216,10 +216,10 @@ function saveEnrollment(courseId) {
   const enrollments = getEnrollments();
   const session = window.getSession ? window.getSession() : null;
   if (!session) return false;
-  
+
   const exists = enrollments.find(e => e.courseId === courseId && e.userId === session.id);
   if (exists) return false;
-  
+
   enrollments.push({
     id: 'enr_' + Date.now(),
     userId: session.id,
@@ -229,18 +229,18 @@ function saveEnrollment(courseId) {
     completed: false,
     lastAccessed: new Date().toISOString()
   });
-  
+
   localStorage.setItem('ik_enrollments', JSON.stringify(enrollments));
   return true;
 }
 
-window.isEnrolled = function(courseId) {
+window.isEnrolled = function (courseId) {
   const session = window.getSession ? window.getSession() : null;
   if (!session) return false;
   return getEnrollments().some(e => e.courseId === courseId && e.userId === session.id);
 };
 
-window.enrollCourse = function(courseId) {
+window.enrollCourse = function (courseId) {
   const session = window.getSession ? window.getSession() : null;
   if (!session) {
     localStorage.setItem('ik_return_to', JSON.stringify({ action: 'enroll', courseId, url: `checkout.html?id=${courseId}` }));
@@ -257,7 +257,7 @@ window.enrollCourse = function(courseId) {
   window.location.href = `checkout.html?id=${encodeURIComponent(courseId)}`;
 };
 
-window.getUserEnrolledCourses = function() {
+window.getUserEnrolledCourses = function () {
   const session = window.getSession ? window.getSession() : null;
   if (!session) return [];
   const enrollments = getEnrollments().filter(e => e.userId === session.id);
@@ -268,9 +268,9 @@ window.getUserEnrolledCourses = function() {
 };
 
 // ── Search & Filter ─────────────────────────────────────────────
-window.filterCourses = function(options = {}) {
+window.filterCourses = function (options = {}) {
   let results = [...window.COURSES];
-  
+
   if (options.query) {
     const q = options.query.toLowerCase();
     results = results.filter(c =>
@@ -281,44 +281,44 @@ window.filterCourses = function(options = {}) {
       c.instructor.toLowerCase().includes(q)
     );
   }
-  
+
   if (options.category && options.category !== 'all') {
     results = results.filter(c => c.category.toLowerCase() === options.category.toLowerCase());
   }
-  
+
   if (options.level && options.level !== 'all') {
     results = results.filter(c => c.level.toLowerCase() === options.level.toLowerCase());
   }
-  
+
   if (options.format && options.format !== 'all') {
     results = results.filter(c => c.format.toLowerCase().includes(options.format.toLowerCase()));
   }
-  
+
   if (options.maxPrice) {
     results = results.filter(c => c.price <= parseInt(options.maxPrice));
   }
-  
+
   if (options.featured) {
     results = results.filter(c => c.featured);
   }
-  
+
   if (options.cpd) {
     results = results.filter(c => c.cpd);
   }
-  
+
   // Sort
-  if (options.sort === 'price-low')     results.sort((a, b) => a.price - b.price);
-  if (options.sort === 'price-high')    results.sort((a, b) => b.price - a.price);
-  if (options.sort === 'rating')        results.sort((a, b) => b.rating - a.rating);
-  if (options.sort === 'popular')       results.sort((a, b) => b.enrollments - a.enrollments);
-  if (options.sort === 'newest')        results.sort((a, b) => new Date(b.schedule) - new Date(a.schedule));
-  
+  if (options.sort === 'price-low') results.sort((a, b) => a.price - b.price);
+  if (options.sort === 'price-high') results.sort((a, b) => b.price - a.price);
+  if (options.sort === 'rating') results.sort((a, b) => b.rating - a.rating);
+  if (options.sort === 'popular') results.sort((a, b) => b.enrollments - a.enrollments);
+  if (options.sort === 'newest') results.sort((a, b) => new Date(b.schedule) - new Date(a.schedule));
+
   return results;
 };
 
 // ── Render Course Card ──────────────────────────────────────────
 // ── Render Course Card (Formal, Colourful, Appealing LMS Card) ──
-window.renderCourseCard = function(course) {
+window.renderCourseCard = function (course) {
   const enrolled = window.isEnrolled ? window.isEnrolled(course.id) : false;
   const deliveryMode = course.format || 'Online Self-Paced';
   const durationText = course.duration || '6 weeks';
@@ -353,7 +353,7 @@ window.renderCourseCard = function(course) {
   const syllabusUrl = `course-detail.html?id=${encodeURIComponent(course.id)}#syllabus`;
   const playerUrl = `course-player.html?courseId=${encodeURIComponent(course.id)}`;
   const enrolUrl = isFreeCourse ? playerUrl : `checkout.html?id=${encodeURIComponent(course.id)}`;
-  
+
   return `
     <article class="lms-course-card category-${cat.theme} reveal" data-course-id="${course.id}" aria-label="${course.title}">
       <!-- Top Category Accent Bar -->
@@ -439,7 +439,7 @@ window.renderCourseCard = function(course) {
 };
 
 // ── Wishlist Toggle ────────────────────────────────────────
-window.toggleWishlist = async function(btn) {
+window.toggleWishlist = async function (btn) {
   // Require auth
   const session = window.getSession ? window.getSession() : null;
   if (!session) {
