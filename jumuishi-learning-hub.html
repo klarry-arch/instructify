@@ -10,7 +10,7 @@
   <link rel="icon" href="assets/images/instructify-logo.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   
   <!-- Base stylesheets from Instructify Kenya design system -->
   <link rel="stylesheet" href="css/global.css?v=2026.48">
@@ -18,11 +18,11 @@
   <link rel="stylesheet" href="css/components.css?v=2026.48">
   <link rel="stylesheet" href="css/homepage.css?v=2026.6">
   <link rel="stylesheet" href="css/live-chat.css?v=2026.6">
-  
-  <!-- Jumuishi Hub canonical extension styles — v3.5 Centered Icons & Catchy Card Suite -->
-  <link rel="stylesheet" href="css/jumuishi.css?v=2026.47">
-  <link rel="stylesheet" href="css/site-header.css?v=2026.49">
+  <link rel="stylesheet" href="css/site-header.css?v=2026.52">
   <link rel="stylesheet" href="css/site-footer.css?v=2026.48">
+  
+  <!-- Jumuishi Hub canonical extension styles -->
+  <link rel="stylesheet" href="css/jumuishi.css?v=2026.52">
 </head>
 <body>
 
@@ -36,7 +36,9 @@
        JUMUISHI ACCESSIBILITY DOCK & SLIDE-OUT PANEL
        ══════════════════════════════════════════════════════════ -->
   <button type="button" class="jum-a11y-dock-btn" id="jum-a11y-dock-btn" aria-expanded="false" aria-controls="jum-a11y-bar" aria-label="Open Accessibility Tools">
-    <span class="jum-dock-icon" aria-hidden="true">♿</span>
+    <span class="jum-dock-icon" aria-hidden="true">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2"/><path d="M5 9h14"/><path d="M12 9v5l-3 6"/><path d="M12 14l3 6"/></svg>
+    </span>
     <span class="jum-dock-label">Accessibility</span>
   </button>
 
@@ -627,19 +629,13 @@
             <!-- CTAs -->
             <div class="jum-hero-ctas">
               <a href="#content-builder" class="btn-jum-primary">
-                <span aria-hidden="true">✨</span> Launch Content Builder
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3L12 3z"/></svg>
+                <span>Launch Content Builder</span>
               </a>
               <a href="#course-studio" class="btn-jum-secondary">
-                <span aria-hidden="true">📚</span> Educator Course Studio
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                <span>Educator Course Studio</span>
               </a>
-              <a href="#support-categories" class="btn-jum-link">
-                Explore Support Needs &darr;
-              </a>
-            </div>
-
-            <!-- Relationship to Instructify Kenya -->
-            <div class="jum-hero-relationship">
-              <strong>Instructify Kenya Initiative:</strong> Jumuishi is our committed response to classroom diversity across Kenya. We combine digital innovation with empathetic pedagogy so that no child is sidelined because of how they learn, speak, or perceive the world.
             </div>
           </div>
 
@@ -652,44 +648,61 @@
               loading="eager"
             >
             
-            <!-- Floating Stat 1 -->
-            <div class="jum-hero-stat stat-1" aria-hidden="true">
-              <div class="jum-hero-stat-icon teal">
-                <svg width="22" height="15" viewBox="0 0 18 12" fill="none" style="border-radius:2px; box-shadow:0 0 0 1px rgba(0,0,0,0.12);">
-                  <rect width="18" height="12" fill="#000000"/>
-                  <rect y="4" width="18" height="4" fill="#BB0000"/>
-                  <rect y="8" width="18" height="4" fill="#006600"/>
-                  <rect y="3.6" width="18" height="0.8" fill="#FFFFFF"/>
-                  <rect y="7.6" width="18" height="0.8" fill="#FFFFFF"/>
-                  <ellipse cx="9" cy="6" rx="2" ry="3.2" fill="#BB0000"/>
-                  <ellipse cx="9" cy="6" rx="1.6" ry="3" stroke="#FFFFFF" stroke-width="0.5" fill="none"/>
-                </svg>
+            <div class="jum-hero-stats-wrap" aria-hidden="true">
+              <!-- Floating Stat 2 -->
+              <div class="jum-hero-stat stat-2">
+                <div class="jum-hero-stat-icon gold">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B45309" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg>
+                </div>
+                <div>
+                  <div class="jum-hero-stat-value">9 Categories</div>
+                  <div class="jum-hero-stat-label">Diverse Learning Needs</div>
+                </div>
               </div>
-              <div>
-                <div class="jum-hero-stat-value">100% Free</div>
-                <div class="jum-hero-stat-label">Open Prototype Access</div>
-              </div>
-            </div>
 
-            <!-- Floating Stat 2 -->
-            <div class="jum-hero-stat stat-2" aria-hidden="true">
-              <div class="jum-hero-stat-icon gold">🌟</div>
-              <div>
-                <div class="jum-hero-stat-value">9 Categories</div>
-                <div class="jum-hero-stat-label">Diverse Learning Needs</div>
+              <!-- Floating Stat 3 -->
+              <div class="jum-hero-stat stat-3">
+                <div class="jum-hero-stat-icon green">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#16875B" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                </div>
+                <div>
+                  <div class="jum-hero-stat-value">Grade 1–9</div>
+                  <div class="jum-hero-stat-label">CBC Aligned Framework</div>
+                </div>
               </div>
-            </div>
 
-            <!-- Floating Stat 3 -->
-            <div class="jum-hero-stat stat-3" aria-hidden="true">
-              <div class="jum-hero-stat-icon green">🎯</div>
-              <div>
-                <div class="jum-hero-stat-value">Grade 1–9</div>
-                <div class="jum-hero-stat-label">CBC Aligned Framework</div>
+              <!-- Floating Stat 1 -->
+              <div class="jum-hero-stat stat-1">
+                <div class="jum-hero-stat-icon teal">
+                  <svg width="22" height="15" viewBox="0 0 18 12" fill="none" style="border-radius:2px; box-shadow:0 0 0 1px rgba(0,0,0,0.12);">
+                    <rect width="18" height="12" fill="#000000"/>
+                    <rect y="4" width="18" height="4" fill="#BB0000"/>
+                    <rect y="8" width="18" height="4" fill="#006600"/>
+                    <rect y="3.6" width="18" height="0.8" fill="#FFFFFF"/>
+                    <rect y="7.6" width="18" height="0.8" fill="#FFFFFF"/>
+                    <ellipse cx="9" cy="6" rx="2" ry="3.2" fill="#BB0000"/>
+                    <ellipse cx="9" cy="6" rx="1.6" ry="3" stroke="#FFFFFF" stroke-width="0.5" fill="none"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="jum-hero-stat-value">100% Free</div>
+                  <div class="jum-hero-stat-label">Open Prototype Access</div>
+                </div>
               </div>
             </div>
           </div>
 
+        </div>
+
+        <!-- Balanced Full-Width Instructify Kenya Initiative Strip -->
+        <div class="jum-hero-relationship">
+          <div class="jum-hero-rel-copy">
+            <strong>Instructify Kenya Initiative:</strong> Jumuishi is our committed response to classroom diversity across Kenya — combining digital innovation with empathetic pedagogy so no child is sidelined because of how they learn, speak, or perceive the world.
+          </div>
+          <a href="#support-categories" class="btn-jum-link">
+            <span>Explore 9 Support Needs</span>
+            <span aria-hidden="true">&darr;</span>
+          </a>
         </div>
       </div>
     </section>
@@ -703,15 +716,15 @@
           <div class="jum-subnav-links">
             <a href="#philosophy" class="jum-subnav-link active" data-section="philosophy">Overview</a>
             <a href="#support-categories" class="jum-subnav-link" data-section="support-categories">9 Support Needs</a>
-            <a href="#content-builder" class="jum-subnav-link" data-section="content-builder">✨ Content Builder</a>
-            <a href="#course-studio" class="jum-subnav-link" data-section="course-studio">📊 Course Studio</a>
+            <a href="#content-builder" class="jum-subnav-link" data-section="content-builder">Content Builder</a>
+            <a href="#course-studio" class="jum-subnav-link" data-section="course-studio">Course Studio</a>
             <a href="#sample-resource" class="jum-subnav-link" data-section="sample-resource">Sample Lesson</a>
             <a href="#resource-library" class="jum-subnav-link" data-section="resource-library">Resources</a>
             <a href="#consultancy-booking" class="jum-subnav-link" data-section="consultancy-booking">Consultancy</a>
             <a href="#faq" class="jum-subnav-link" data-section="faq">FAQ</a>
           </div>
           <button type="button" class="jum-subnav-a11y-btn" id="jum-subnav-a11y-btn" aria-expanded="false" aria-controls="jum-a11y-bar">
-            <span aria-hidden="true">♿</span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2"/><path d="M5 9h14"/><path d="M12 9v5l-3 6"/><path d="M12 14l3 6"/></svg>
             <span>Accessibility</span>
           </button>
         </div>
@@ -737,7 +750,9 @@
         <div class="jum-philosophy-grid">
           <!-- Card 1 -->
           <div class="jum-philosophy-card card-teal">
-            <div class="jum-philo-icon teal" aria-hidden="true">🌱</div>
+            <div class="jum-philo-icon teal" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3L12 3z"/></svg>
+            </div>
             <h3 class="jum-philo-title">Strength-Based Pedagogy</h3>
             <p class="jum-philo-desc">
               We focus first on what the child loves and does best — whether tactile curiosity, vivid visual memory, or kinetic energy — using those assets to scaffold reading, numeracy, and social participation.
@@ -746,7 +761,9 @@
 
           <!-- Card 2 -->
           <div class="jum-philosophy-card card-blue">
-            <div class="jum-philo-icon blue" aria-hidden="true">🧩</div>
+            <div class="jum-philo-icon blue" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+            </div>
             <h3 class="jum-philo-title">Universal Design for Learning (UDL)</h3>
             <p class="jum-philo-desc">
               Offering multiple means of representation, expression, and engagement. What benefits a neurodivergent learner or a child with speech delay enriches comprehension for every single classmate.
@@ -755,7 +772,9 @@
 
           <!-- Card 3 -->
           <div class="jum-philosophy-card card-orange">
-            <div class="jum-philo-icon orange" aria-hidden="true">🤝</div>
+            <div class="jum-philo-icon orange" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
             <h3 class="jum-philo-title">Dignity, Agency & Zero Pity</h3>
             <p class="jum-philo-desc">
               Learners with disabilities are active participants, creators, and thinkers — never passive recipients of sympathy. We build resources that respect learner autonomy and foster self-advocacy.
@@ -764,7 +783,9 @@
 
           <!-- Card 4 -->
           <div class="jum-philosophy-card card-green">
-            <div class="jum-philo-icon green" aria-hidden="true">🌾</div>
+            <div class="jum-philo-icon green" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
             <h3 class="jum-philo-title">Locally Grounded Kenyan Realia</h3>
             <p class="jum-philo-desc">
               No dependency on high-cost imported tech. Our adaptations leverage widely accessible materials — bottle tops, maize grains, market stories, and bilingual English-Kiswahili scaffolding.
@@ -821,7 +842,9 @@
           <!-- 1. Dyslexia -->
           <div class="jum-support-card" data-category="dyslexia">
             <div class="jum-support-card-header">
-              <div class="jum-support-icon" aria-hidden="true">📚</div>
+              <div class="jum-support-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+              </div>
               <div>
                 <h3 class="jum-support-card-name">Dyslexia & Reading Differences</h3>
                 <p class="jum-support-card-desc">Support for phonological processing, reading fluency, and working memory.</p>
@@ -843,7 +866,9 @@
           <!-- 2. Down Syndrome -->
           <div class="jum-support-card" data-category="down-syndrome">
             <div class="jum-support-card-header">
-              <div class="jum-support-icon" aria-hidden="true">💛</div>
+              <div class="jum-support-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+              </div>
               <div>
                 <h3 class="jum-support-card-name">Down Syndrome & Intellectual Needs</h3>
                 <p class="jum-support-card-desc">Strengthening concrete understanding, visual learning, and routine predictability.</p>
@@ -865,7 +890,9 @@
           <!-- 3. Deaf / Hard of Hearing -->
           <div class="jum-support-card" data-category="deaf">
             <div class="jum-support-card-header">
-              <div class="jum-support-icon" aria-hidden="true">🤟</div>
+              <div class="jum-support-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8.5a6.5 6.5 0 1 1 13 0c0 6-6 6-6 10a3.5 3.5 0 1 1-7 0"/><path d="M15 8.5a2.5 2.5 0 0 0-5 0v1a2 2 0 1 1 0 4"/></svg>
+              </div>
               <div>
                 <h3 class="jum-support-card-name">Deaf & Hard of Hearing Learners</h3>
                 <p class="jum-support-card-desc">Visual communication, Kenyan Sign Language (KSL) integration, and clear line of sight.</p>
@@ -887,7 +914,9 @@
           <!-- 4. Speech & Communication -->
           <div class="jum-support-card" data-category="communication">
             <div class="jum-support-card-header">
-              <div class="jum-support-icon" aria-hidden="true">💬</div>
+              <div class="jum-support-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8"/><path d="M8 13h5"/></svg>
+              </div>
               <div>
                 <h3 class="jum-support-card-name">Speech, Language & AAC Needs</h3>
                 <p class="jum-support-card-desc">Empowering expressive communication through picture boards, gestures, and AAC symbols.</p>
@@ -909,7 +938,9 @@
           <!-- 5. Low Vision -->
           <div class="jum-support-card" data-category="vision">
             <div class="jum-support-card-header">
-              <div class="jum-support-icon" aria-hidden="true">👁️</div>
+              <div class="jum-support-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+              </div>
               <div>
                 <h3 class="jum-support-card-name">Blind & Low Vision Learners</h3>
                 <p class="jum-support-card-desc">Auditory descriptions, high-contrast printing, and tactile textures.</p>
@@ -931,7 +962,9 @@
           <!-- 6. Physical & Motor -->
           <div class="jum-support-card" data-category="physical">
             <div class="jum-support-card-header">
-              <div class="jum-support-icon" aria-hidden="true">♿</div>
+              <div class="jum-support-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2"/><path d="M6 9h12"/><path d="M12 9v5l-3 6"/><path d="M12 14l3 6"/></svg>
+              </div>
               <div>
                 <h3 class="jum-support-card-name">Physical & Motor Accessibility</h3>
                 <p class="jum-support-card-desc">Grip supports, accessible seating, and alternatives to fine-motor writing tasks.</p>
@@ -953,7 +986,9 @@
           <!-- 7. Autism Spectrum -->
           <div class="jum-support-card" data-category="autism">
             <div class="jum-support-card-header">
-              <div class="jum-support-icon" aria-hidden="true">🌈</div>
+              <div class="jum-support-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10"/><path d="M7 12h6"/><path d="M7 16h8"/></svg>
+              </div>
               <div>
                 <h3 class="jum-support-card-name">Autism Spectrum & Sensory Support</h3>
                 <p class="jum-support-card-desc">Predictable visual schedules, sensory decompression zones, and special interest bridges.</p>
@@ -975,7 +1010,9 @@
           <!-- 8. ADHD & Focus -->
           <div class="jum-support-card" data-category="adhd">
             <div class="jum-support-card-header">
-              <div class="jum-support-icon" aria-hidden="true">⚡</div>
+              <div class="jum-support-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+              </div>
               <div>
                 <h3 class="jum-support-card-name">ADHD & Executive Functioning</h3>
                 <p class="jum-support-card-desc">Kinetic movement breaks, bite-sized tasks, visual timers, and immediate encouragement.</p>
@@ -997,7 +1034,9 @@
           <!-- 9. Multiple & Complex -->
           <div class="jum-support-card" data-category="multiple">
             <div class="jum-support-card-header">
-              <div class="jum-support-icon" aria-hidden="true">🛡️</div>
+              <div class="jum-support-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+              </div>
               <div>
                 <h3 class="jum-support-card-name">Multiple & Complex Learning Needs</h3>
                 <p class="jum-support-card-desc">Comprehensive multi-tiered support uniting cognitive, physical, and sensory tools.</p>
@@ -1020,7 +1059,9 @@
 
         <!-- Ethical & Professional Assessment Disclaimer -->
         <div class="jum-disclaimer" role="note">
-          <div class="jum-disclaimer-icon" aria-hidden="true">⚠️</div>
+          <div class="jum-disclaimer-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+          </div>
           <div>
             <strong>Professional Practice Advisory:</strong> Jumuishi Learning Hub provides pedagogical adaptations, classroom scaffolds, and educational resources. It does not provide medical diagnosis or replace formal multi-disciplinary psycho-educational assessments carried out by the Kenya Institute of Special Education (KISE), Ministry of Education Educational Assessment and Resource Centres (EARCs), or registered clinical specialists.
           </div>
@@ -1743,7 +1784,7 @@
     <!-- ──────────────────────────────────────────────────────────
          5B. INCLUSIVE COURSE & LESSON STUDIO
          ────────────────────────────────────────────────────────── -->
-    <section class="jum-section jum-bg-soft" id="course-studio" aria-labelledby="course-studio-heading">
+    <section class="jum-section jum-bg-white" id="course-studio" aria-labelledby="course-studio-heading">
       <div class="container">
 
         <div class="jum-section-header">
@@ -2126,7 +2167,7 @@
     <!-- ──────────────────────────────────────────────────────────
          6. SAMPLE RESOURCE SHOWCASE (CBC GRADE 3 MATHS)
          ────────────────────────────────────────────────────────── -->
-    <section class="jum-section jum-bg-white" id="sample-resource" aria-labelledby="sample-heading">
+    <section class="jum-section jum-bg-soft" id="sample-resource" aria-labelledby="sample-heading">
       <div class="container">
 
         <div class="jum-section-header">
@@ -2269,10 +2310,12 @@
           <!-- Sample Actions -->
           <div class="jum-sample-actions">
             <button type="button" class="btn-jum-primary" id="jum-btn-adapt-sample">
-              <span aria-hidden="true">✨</span> Adapt This Lesson in Content Builder
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3L12 3z"/></svg>
+              <span>Adapt This Lesson in Content Builder</span>
             </button>
             <button type="button" class="btn-jum-outline" id="jum-btn-print-sample">
-              <span aria-hidden="true">🖨️</span> Print Full Sample Guide
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+              <span>Print Full Sample Guide</span>
             </button>
           </div>
 
@@ -2284,7 +2327,7 @@
     <!-- ──────────────────────────────────────────────────────────
          7. PROTOTYPE RESOURCE LIBRARY (SEARCH & MULTI-FILTER)
          ────────────────────────────────────────────────────────── -->
-    <section class="jum-section jum-bg-soft" id="resource-library" aria-labelledby="lib-heading">
+    <section class="jum-section jum-bg-white" id="resource-library" aria-labelledby="lib-heading">
       <div class="container">
 
         <div class="jum-section-header">
@@ -2477,7 +2520,7 @@
                 <div class="jum-resource-card-top">
                   <span class="jum-resource-prototype-badge">Prototype Resource</span>
                   <h4 class="jum-res-title">Classroom Daily Routine Visual Schedule Strip</h4>
-                  <div class="jum-resource-meta">
+                  <div class="jum-res-meta">
                     <span class="jum-res-meta-tag">PP1 - PP2</span>
                     <span class="jum-res-meta-tag">Social Skills</span>
                     <span class="jum-res-meta-tag">Autism</span>
@@ -2659,7 +2702,7 @@
     <!-- ──────────────────────────────────────────────────────────
          8. SUPPORT FOR EDUCATORS, PARENTS & SCHOOLS
          ────────────────────────────────────────────────────────── -->
-    <section class="jum-section jum-bg-white" id="community-support" aria-labelledby="comm-heading">
+    <section class="jum-section jum-bg-soft" id="community-support" aria-labelledby="comm-heading">
       <div class="container">
 
         <div class="jum-section-header">
@@ -2677,7 +2720,7 @@
           <!-- Column 1: Educators -->
           <div class="jum-ecosystem-card card-educator">
             <div>
-              <span class="jum-ecosystem-badge teal">👩‍🏫 Classroom Educators</span>
+              <span class="jum-ecosystem-badge teal">Classroom Educators</span>
               <h3 class="jum-ecosystem-title">Master Differentiated CBC Teaching</h3>
               <p class="jum-ecosystem-desc">
                 Manage large, diverse CBC classes with confidence and clarity. Turn standardized curriculum into engaging, multi-sensory learning adaptations with zero extra paperwork strain.
@@ -2690,14 +2733,14 @@
               </ul>
             </div>
             <div class="jum-ecosystem-footer">
-              <a href="#content-builder" class="btn-jum-teal btn-full">Open Educator Builder ✨</a>
+              <a href="#content-builder" class="btn-jum-teal btn-full">Open Educator Builder &rarr;</a>
             </div>
           </div>
 
           <!-- Column 2: Parents -->
           <div class="jum-ecosystem-card card-parent">
             <div>
-              <span class="jum-ecosystem-badge coral">👨‍👩‍👧 Parents &amp; Caregivers</span>
+              <span class="jum-ecosystem-badge coral">Parents &amp; Caregivers</span>
               <h3 class="jum-ecosystem-title">Nurture Your Child with Joy at Home</h3>
               <p class="jum-ecosystem-desc">
                 Overcome homework anxiety and communication barriers. Access clear, empathetic guides to support your child during everyday family routines with unconditional dignity.
@@ -2710,14 +2753,14 @@
               </ul>
             </div>
             <div class="jum-ecosystem-footer">
-              <a href="#resource-library" class="btn-jum-coral btn-full">Browse Home Guides 📚</a>
+              <a href="#resource-library" class="btn-jum-coral btn-full">Browse Home Guides &rarr;</a>
             </div>
           </div>
 
           <!-- Column 3: Schools -->
           <div class="jum-ecosystem-card card-school">
             <div>
-              <span class="jum-ecosystem-badge blue">🏫 Schools &amp; Specialists</span>
+              <span class="jum-ecosystem-badge blue">Schools &amp; Specialists</span>
               <h3 class="jum-ecosystem-title">Build an Institution of True Inclusion</h3>
               <p class="jum-ecosystem-desc">
                 Champion a campus-wide culture of belonging. Instructify Kenya partners with schools to provide accredited CPD workshops, school accessibility audits, and strategic SNE guidance.
@@ -2730,7 +2773,7 @@
               </ul>
             </div>
             <div class="jum-ecosystem-footer">
-              <a href="#consultancy-booking" class="btn-jum-primary btn-full">Request School Advisory 🤝</a>
+              <a href="#consultancy-booking" class="btn-jum-primary btn-full">Request School Advisory &rarr;</a>
             </div>
           </div>
 
@@ -2837,7 +2880,7 @@
     <!-- ──────────────────────────────────────────────────────────
          10. USER PATHWAYS
          ────────────────────────────────────────────────────────── -->
-    <section class="jum-section jum-bg-soft" id="pathways" aria-labelledby="path-heading">
+    <section class="jum-section jum-bg-white" id="pathways" aria-labelledby="path-heading">
       <div class="container">
         
         <div class="jum-section-header">
@@ -2854,7 +2897,9 @@
           
           <!-- Pathway 1 -->
           <div class="jum-pathway-card pathway-educator">
-            <div class="jum-pathway-icon" aria-hidden="true">👩‍🏫</div>
+            <div class="jum-pathway-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            </div>
             <h3 class="jum-pathway-title">Educator Pathway</h3>
             <p class="jum-pathway-desc">
               For primary, secondary, and SNE teachers seeking practical lesson differentiation without administrative burden.
@@ -2877,7 +2922,9 @@
 
           <!-- Pathway 2 -->
           <div class="jum-pathway-card pathway-parent">
-            <div class="jum-pathway-icon" aria-hidden="true">👨‍👩‍👧</div>
+            <div class="jum-pathway-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
             <h3 class="jum-pathway-title">Parent &amp; Caregiver</h3>
             <p class="jum-pathway-desc">
               For mothers, fathers, guardians, and family allies nurturing a child with developmental or learning differences.
@@ -2900,7 +2947,9 @@
 
           <!-- Pathway 3 -->
           <div class="jum-pathway-card pathway-school">
-            <div class="jum-pathway-icon" aria-hidden="true">🏫</div>
+            <div class="jum-pathway-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></svg>
+            </div>
             <h3 class="jum-pathway-title">Institution &amp; Specialist</h3>
             <p class="jum-pathway-desc">
               For headteachers, curriculum coordinators, occupational therapists, speech therapists, and education officers.
@@ -2929,7 +2978,7 @@
     <!-- ──────────────────────────────────────────────────────────
          11. IMPACT, TESTIMONIALS & COMMUNITY
          ────────────────────────────────────────────────────────── -->
-    <section class="jum-section jum-bg-white" id="impact" aria-labelledby="impact-heading">
+    <section class="jum-section jum-bg-soft" id="impact" aria-labelledby="impact-heading">
       <div class="container">
 
         <div class="jum-section-header">
@@ -2943,39 +2992,37 @@
         </div>
 
         <!-- Impact metrics -->
-        <div class="jum-impact-grid" style="margin-bottom:56px;">
-          <div class="jum-impact-card" style="background:var(--primary-color-bg);border-color:var(--primary-color);">
-            <div class="jum-impact-icon">
-              <svg width="24" height="16" viewBox="0 0 18 12" fill="none" style="border-radius:2px; box-shadow:0 0 0 1px rgba(0,0,0,0.12);">
-                <rect width="18" height="12" fill="#000000"/>
-                <rect y="4" width="18" height="4" fill="#BB0000"/>
-                <rect y="8" width="18" height="4" fill="#006600"/>
-                <rect y="3.6" width="18" height="0.8" fill="#FFFFFF"/>
-                <rect y="7.6" width="18" height="0.8" fill="#FFFFFF"/>
-                <ellipse cx="9" cy="6" rx="2" ry="3.2" fill="#BB0000"/>
-                <ellipse cx="9" cy="6" rx="1.6" ry="3" stroke="#FFFFFF" stroke-width="0.5" fill="none"/>
-              </svg>
+        <div class="jum-impact-grid">
+          <div class="jum-impact-card impact-blue">
+            <div class="jum-impact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
             </div>
-            <div class="jum-impact-label" style="color:var(--primary-color);font-size:18px;">47 Counties</div>
-            <div class="jum-impact-placeholder" style="color:var(--text-color);">Target reach across all Kenyan public &amp; private learning environments</div>
+            <h3 class="jum-impact-label">47 Counties</h3>
+            <p class="jum-impact-desc">Target reach across all Kenyan public &amp; private learning environments</p>
           </div>
 
-          <div class="jum-impact-card" style="background:var(--jum-teal-bg);border-color:var(--jum-teal);">
-            <div class="jum-impact-icon">📜</div>
-            <div class="jum-impact-label" style="color:var(--jum-teal-hover);font-size:18px;">100% CBC Aligned</div>
-            <div class="jum-impact-placeholder" style="color:var(--text-color);">Built according to KICD core competencies and stage-based pathways</div>
+          <div class="jum-impact-card impact-green">
+            <div class="jum-impact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <h3 class="jum-impact-label">100% CBC Aligned</h3>
+            <p class="jum-impact-desc">Built according to KICD core competencies and stage-based pathways</p>
           </div>
 
-          <div class="jum-impact-card" style="background:var(--jum-gold-bg);border-color:var(--jum-gold);">
-            <div class="jum-impact-icon">💡</div>
-            <div class="jum-impact-label" style="color:#92400E;font-size:18px;">Zero Paywall</div>
-            <div class="jum-impact-placeholder" style="color:var(--text-color);">Open prototype access for all Kenyan teachers and caregivers</div>
+          <div class="jum-impact-card impact-gold">
+            <div class="jum-impact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 9.9-1"/></svg>
+            </div>
+            <h3 class="jum-impact-label">Zero Paywall</h3>
+            <p class="jum-impact-desc">Open prototype access for all Kenyan teachers and caregivers</p>
           </div>
 
-          <div class="jum-impact-card" style="background:var(--jum-green-bg);border-color:var(--jum-green);">
-            <div class="jum-impact-icon">🌱</div>
-            <div class="jum-impact-label" style="color:var(--jum-green-hover);font-size:18px;">Universal Design</div>
-            <div class="jum-impact-placeholder" style="color:var(--text-color);">UDL framework ensuring every adaptation elevates the whole classroom</div>
+          <div class="jum-impact-card impact-navy">
+            <div class="jum-impact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+            </div>
+            <h3 class="jum-impact-label">Universal Design</h3>
+            <p class="jum-impact-desc">UDL framework ensuring every adaptation elevates the whole classroom</p>
           </div>
         </div>
 
@@ -3062,12 +3109,12 @@
     <!-- ──────────────────────────────────────────────────────────
          11B. DEDICATED CALL TO ACTION: INCLUSIVE EDUCATION MOVEMENT
          ────────────────────────────────────────────────────────── -->
-    <section class="jum-cta-section" aria-label="Join the Inclusive Education Movement">
+    <section class="jum-cta-section jum-bg-white" aria-label="Join the Inclusive Education Movement">
       <div class="container">
         <div class="jum-cta-banner">
           <div class="jum-cta-content">
-            <span class="jum-hero-eyebrow" style="background:rgba(255,255,255,0.15);border-color:rgba(255,255,255,0.25);">
-              <span class="jum-hero-eyebrow-dot" style="background:#F97316;"></span>
+            <span class="jum-hero-eyebrow">
+              <span class="jum-hero-eyebrow-dot" aria-hidden="true"></span>
               Transforming Classrooms Across Kenya
             </span>
             <h2 class="jum-cta-title">Every Child Can Learn. Every School Can Include.</h2>
@@ -3076,10 +3123,12 @@
             </p>
             <div class="jum-cta-actions">
               <a href="#content-builder" class="btn-jum-primary">
-                <span aria-hidden="true">✨</span> Start Building Adaptations
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3L12 3z"/></svg>
+                <span>Start Building Adaptations</span>
               </a>
               <a href="#consultancy-booking" class="btn-jum-secondary">
-                <span aria-hidden="true">🏫</span> Book School Consultation
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                <span>Book School Consultation</span>
               </a>
             </div>
             <div class="jum-cta-perks">
