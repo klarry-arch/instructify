@@ -8920,31 +8920,36 @@ main.jum-page > section + section {
 }
 
 /* Distinct 4-Brand-Tone Medallion Distribution (Blue · Green · Gold · Deep Navy) */
-.jum-philosophy-card.card-green .jum-philo-icon,
-.jum-support-card[data-category="deaf"] .jum-support-icon,
-.jum-support-card[data-category="autism"] .jum-support-icon,
-.jum-pathway-card.pathway-parent .jum-pathway-icon,
-.jum-impact-card.impact-green .jum-impact-icon {
+.jum-page .jum-philosophy-card.card-blue .jum-philo-icon,
+.jum-page .jum-support-card[data-category="communication"] .jum-support-icon,
+.jum-page .jum-support-card[data-category="multiple"] .jum-support-icon,
+.jum-page .jum-impact-card.impact-navy .jum-impact-icon {
+  background: linear-gradient(145deg, #0D306F 0%, #1652B8 100%) !important;
+  box-shadow: 0 0 0 6px #E8EFFC, 0 10px 22px -6px rgba(13, 48, 111, 0.34) !important;
+}
+
+.jum-page .jum-support-card[data-category="physical"] .jum-support-icon {
+  background: linear-gradient(145deg, #1652B8 0%, #2B7DE9 100%) !important;
+  box-shadow: 0 0 0 6px #EEF4FF, 0 10px 22px -6px rgba(22, 82, 184, 0.34) !important;
+}
+
+.jum-page .jum-philosophy-card.card-green .jum-philo-icon,
+.jum-page .jum-support-card[data-category="deaf"] .jum-support-icon,
+.jum-page .jum-support-card[data-category="autism"] .jum-support-icon,
+.jum-page .jum-pathway-card.pathway-parent .jum-pathway-icon,
+.jum-page .jum-impact-card.impact-green .jum-impact-icon {
   background: linear-gradient(145deg, #16875B 0%, #22A06B 100%) !important;
   box-shadow: 0 0 0 6px #E6F8EE, 0 10px 22px -6px rgba(22, 135, 91, 0.34) !important;
 }
 
-.jum-philosophy-card.card-orange .jum-philo-icon,
-.jum-support-card[data-category="down-syndrome"] .jum-support-icon,
-.jum-support-card[data-category="vision"] .jum-support-icon,
-.jum-support-card[data-category="adhd"] .jum-support-icon,
-.jum-pathway-card.pathway-school .jum-pathway-icon,
-.jum-impact-card.impact-gold .jum-impact-icon {
+.jum-page .jum-philosophy-card.card-orange .jum-philo-icon,
+.jum-page .jum-support-card[data-category="down-syndrome"] .jum-support-icon,
+.jum-page .jum-support-card[data-category="vision"] .jum-support-icon,
+.jum-page .jum-support-card[data-category="adhd"] .jum-support-icon,
+.jum-page .jum-pathway-card.pathway-school .jum-pathway-icon,
+.jum-page .jum-impact-card.impact-gold .jum-impact-icon {
   background: linear-gradient(145deg, #D49B00 0%, #F0B800 100%) !important;
   box-shadow: 0 0 0 6px #FFF6D6, 0 10px 22px -6px rgba(212, 155, 0, 0.36) !important;
-}
-
-.jum-philosophy-card.card-blue .jum-philo-icon,
-.jum-support-card[data-category="communication"] .jum-support-icon,
-.jum-support-card[data-category="multiple"] .jum-support-icon,
-.jum-impact-card.impact-navy .jum-impact-icon {
-  background: linear-gradient(145deg, #0D306F 0%, #1652B8 100%) !important;
-  box-shadow: 0 0 0 6px #E8EFFC, 0 10px 22px -6px rgba(13, 48, 111, 0.34) !important;
 }
 
 /* Harmonize Step Number Medallions to Instructify Brand Palette */
@@ -9224,8 +9229,539 @@ main.jum-page > section + section {
 
 @media (max-width: 767px) {
   .jum-cta-banner {
-    padding: 36px 22px !important;
-    border-radius: 22px !important;
+    padding: 34px 20px !important;
+    border-radius: 20px !important;
   }
 }
+
+/* ============================================================================
+   JUMUISHI HUB HARMONIZATION & EXECUTIVE BUILDER DASHBOARD v3.7 (2026.53)
+   - Tightened Vertical Spacing (Eliminates Extra Dead Gaps Across Sections)
+   - Executive Content Builder Header, Stepper, Balanced 2-Col Form Grid
+   - Modernized White Option Cards + Centered Icons Across Every Section
+   ============================================================================ */
+
+/* 1. Harmonized Tighter Vertical Rhythm (Kills Extra Spaces) */
+.jumuishi-hero {
+  padding: 40px 0 34px !important;
+}
+
+.jum-hero-relationship {
+  margin-top: 22px !important;
+}
+
+.jum-section,
+.jum-section-lg,
+.jum-cta-section {
+  padding: 52px 0 !important;
+}
+
+.jum-section-sm {
+  padding: 38px 0 !important;
+}
+
+.jum-section-header {
+  margin: 0 auto 28px !important;
+}
+
+.jum-philosophy-showcase,
+.jum-ecosystem-banner {
+  margin-top: 26px !important;
+}
+
+.jum-disclaimer {
+  margin-top: 24px !important;
+}
+
+.jum-impact-grid {
+  margin-bottom: 30px !important;
+}
+
+@media (max-width: 1023px) {
+  .jum-section,
+  .jum-section-lg,
+  .jum-cta-section {
+    padding: 42px 0 !important;
+  }
+  .jum-section-header {
+    margin-bottom: 24px !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .jum-section,
+  .jum-section-lg,
+  .jum-cta-section {
+    padding: 34px 0 !important;
+  }
+  .jum-section-header {
+    margin-bottom: 20px !important;
+  }
+}
+
+/* 2. Executive Content Builder Dashboard Wrapper & Header */
+.jum-builder-wrapper {
+  background: #FFFFFF !important;
+  border: 1px solid #DCE4F0 !important;
+  border-radius: 24px !important;
+  box-shadow: 0 20px 50px -16px rgba(13, 48, 111, 0.14), 0 4px 12px rgba(18, 42, 76, 0.04) !important;
+  overflow: hidden !important;
+}
+
+.jum-builder-header {
+  position: relative;
+  background: linear-gradient(135deg, #0D306F 0%, #123F91 56%, #1652B8 100%) !important;
+  padding: 26px 34px 22px !important;
+  border-bottom: 3px solid #FFC928 !important;
+  box-shadow: none !important;
+}
+
+.jum-builder-header-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.jum-builder-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 12px;
+  margin-bottom: 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  color: #DCE8FF;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.jum-builder-title {
+  margin: 0 0 6px !important;
+  font-size: clamp(21px, 2.1vw, 25px) !important;
+  font-weight: 700 !important;
+  line-height: 1.24 !important;
+  color: #FFFFFF !important;
+}
+
+.jum-builder-desc {
+  max-width: 66ch;
+  font-size: 14.5px !important;
+  line-height: 1.58 !important;
+  color: #DCE8FF !important;
+  opacity: 1 !important;
+}
+
+.jum-builder-meta-pills {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.jum-builder-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 13px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  color: #FFFFFF;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.jum-builder-pill--gold {
+  background: #FFC928;
+  border-color: #FFC928;
+  color: #172033;
+  font-weight: 700;
+}
+
+.jum-privacy-notice {
+  margin-top: 16px !important;
+  padding: 12px 16px !important;
+  background: rgba(9, 35, 84, 0.42) !important;
+  border: 1px solid rgba(255, 255, 255, 0.16) !important;
+  border-radius: 12px !important;
+  color: #DCE8FF !important;
+  font-size: 13px !important;
+  line-height: 1.55 !important;
+  align-items: center !important;
+}
+
+.jum-privacy-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  background: rgba(255, 201, 40, 0.18);
+  color: #FFC928;
+  flex-shrink: 0;
+}
+
+.jum-ack-row {
+  margin-top: 10px !important;
+  padding: 10px 14px !important;
+  background: rgba(255, 255, 255, 0.09) !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  border-radius: 10px !important;
+  align-items: center !important;
+}
+
+.jum-ack-row input[type="checkbox"] {
+  margin-top: 0 !important;
+}
+
+.jum-ack-label {
+  font-size: 12.8px !important;
+  color: #F1F6FF !important;
+}
+
+/* 3. Polished 7-Step Progress Stepper Bar */
+.jum-progress-bar-wrapper {
+  background: #F6F8FC !important;
+  border-bottom: 1px solid #DCE4F0 !important;
+  padding: 20px 34px 18px !important;
+}
+
+.jum-progress-steps {
+  padding-bottom: 0 !important;
+  align-items: flex-start !important;
+}
+
+.jum-prog-step {
+  min-width: 78px !important;
+  gap: 7px !important;
+}
+
+.jum-prog-step:not(:last-child)::after {
+  top: 20px !important;
+  left: calc(50% + 22px) !important;
+  right: calc(-50% + 22px) !important;
+  height: 3px !important;
+  border-radius: 999px !important;
+  background: #DCE4F0 !important;
+}
+
+.jum-prog-step.done::after {
+  background: #16875B !important;
+}
+
+.jum-prog-circle {
+  width: 40px !important;
+  height: 40px !important;
+  border: 2px solid #CBD5E1 !important;
+  background: #FFFFFF !important;
+  color: #586174 !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  box-shadow: 0 2px 6px rgba(18, 42, 76, 0.06);
+}
+
+.jum-prog-step.active .jum-prog-circle {
+  background: linear-gradient(145deg, #1652B8 0%, #246BCE 100%) !important;
+  border-color: #1652B8 !important;
+  color: #FFFFFF !important;
+  transform: scale(1.06) !important;
+  box-shadow: 0 0 0 5px rgba(22, 82, 184, 0.14), 0 8px 18px -4px rgba(22, 82, 184, 0.36) !important;
+}
+
+.jum-prog-step.done .jum-prog-circle {
+  background: linear-gradient(145deg, #16875B 0%, #22A06B 100%) !important;
+  border-color: #16875B !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 0 0 4px #DDF7EA !important;
+}
+
+.jum-prog-label {
+  font-size: 11.5px !important;
+  font-weight: 600 !important;
+  color: #586174 !important;
+}
+
+.jum-prog-step.active .jum-prog-label {
+  color: #123F91 !important;
+  font-weight: 700 !important;
+}
+
+.jum-prog-step.done .jum-prog-label {
+  color: #126A49 !important;
+  font-weight: 700 !important;
+}
+
+/* 4. Builder Body & Razor-Aligned 2-Column Form Grid */
+.jum-builder-body {
+  padding: 28px 34px 30px !important;
+  background: #FFFFFF !important;
+}
+
+.jum-panel-head {
+  padding-bottom: 16px;
+  margin-bottom: 22px;
+  border-bottom: 1px solid #E9EDF4;
+}
+
+.jum-panel-step-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  margin-bottom: 8px;
+  border-radius: 999px;
+  background: #F1F6FF;
+  border: 1px solid #DCEAFF;
+  color: #123F91;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.jum-panel-title {
+  margin: 0 0 4px !important;
+  font-size: clamp(19px, 1.6vw, 22px) !important;
+  font-weight: 700 !important;
+  color: #172033 !important;
+  line-height: 1.28 !important;
+}
+
+.jum-panel-desc {
+  margin: 0 !important;
+  font-size: 14.5px !important;
+  color: #586174 !important;
+  line-height: 1.55 !important;
+}
+
+.jum-form-grid,
+.jum-form-grid--balanced {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 18px 24px !important;
+  align-items: start !important;
+}
+
+.jum-form-group {
+  gap: 7px !important;
+  min-width: 0;
+}
+
+.jum-form-group.full {
+  grid-column: 1 / -1 !important;
+}
+
+.jum-label {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  flex-wrap: nowrap !important;
+  gap: 8px !important;
+  min-height: 22px !important;
+  font-size: 13.5px !important;
+  font-weight: 600 !important;
+  color: #172033 !important;
+  line-height: 1.35 !important;
+}
+
+.jum-label .optional-tag {
+  font-style: normal !important;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  color: #586174 !important;
+  background: #F1F6FF !important;
+  border: 1px solid #DCE4F0 !important;
+  padding: 2px 8px !important;
+  border-radius: 999px !important;
+  flex-shrink: 0;
+  white-space: nowrap !important;
+}
+
+.jum-input,
+.jum-select,
+.jum-textarea {
+  min-height: 50px !important;
+  padding: 12px 15px !important;
+  border: 1.5px solid #CDD5DF !important;
+  border-radius: 12px !important;
+  background-color: #FFFFFF !important;
+  font-size: 14.5px !important;
+  color: #172033 !important;
+  box-shadow: 0 1px 2px rgba(18, 42, 76, 0.03);
+  transition: border-color 160ms ease, box-shadow 160ms ease !important;
+}
+
+.jum-select {
+  padding-right: 40px !important;
+}
+
+.jum-input:hover,
+.jum-select:hover,
+.jum-textarea:hover {
+  border-color: #94A3B8 !important;
+}
+
+.jum-input:focus,
+.jum-select:focus,
+.jum-textarea:focus {
+  outline: none !important;
+  border-color: #1652B8 !important;
+  box-shadow: 0 0 0 4px rgba(22, 82, 184, 0.12) !important;
+}
+
+.jum-help-text {
+  font-size: 12px !important;
+  color: #586174 !important;
+  line-height: 1.45 !important;
+}
+
+/* 5. Builder Steps 2–5 Modernized Option Cards & Centered Step 4 Icons */
+.jum-check-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 12px !important;
+}
+
+.jum-check-item {
+  border: 1.5px solid #DCE4F0 !important;
+  border-radius: 14px !important;
+  padding: 12px 15px !important;
+  background: #FFFFFF !important;
+  transition: border-color 160ms ease, background-color 160ms ease, transform 160ms ease !important;
+}
+
+.jum-check-item:hover {
+  border-color: #93C5FD !important;
+  background: #F8FAFF !important;
+}
+
+.jum-check-item:has(input:checked) {
+  border-color: #1652B8 !important;
+  background: #F1F6FF !important;
+  box-shadow: 0 0 0 3px rgba(22, 82, 184, 0.08);
+}
+
+.jum-content-type-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 14px !important;
+}
+
+.jum-content-type-card {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  text-align: center !important;
+  padding: 20px 16px !important;
+  border: 1.5px solid #DCE4F0 !important;
+  border-radius: 16px !important;
+  background: #FFFFFF !important;
+  gap: 10px !important;
+}
+
+.jum-content-type-card.selected {
+  border-color: #1652B8 !important;
+  background: #F1F6FF !important;
+  box-shadow: 0 0 0 3px rgba(22, 82, 184, 0.12) !important;
+}
+
+.jum-content-type-card .jum-ct-icon {
+  width: 52px !important;
+  height: 52px !important;
+  border-radius: 50% !important;
+  margin: 0 auto 2px auto !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: #F1F6FF !important;
+  border: 1px solid #DCEAFF !important;
+  box-shadow: 0 0 0 4px #F8FAFF !important;
+}
+
+.jum-adapt-section {
+  margin-bottom: 22px !important;
+}
+
+.jum-adapt-section-title {
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  color: #123F91 !important;
+  border-bottom: 1px solid #DCE4F0 !important;
+  padding-bottom: 8px !important;
+  margin-bottom: 12px !important;
+}
+
+/* 6. Builder Footer Action Bar */
+.jum-builder-nav {
+  padding: 18px 34px !important;
+  background: #F6F8FC !important;
+  border-top: 1px solid #DCE4F0 !important;
+}
+
+.jum-builder-nav .jum-btn-next {
+  background: #FFC928 !important;
+  border: 1.5px solid #FFC928 !important;
+  color: #172033 !important;
+  font-weight: 700 !important;
+  border-radius: 12px !important;
+  padding: 11px 24px !important;
+  box-shadow: 0 6px 16px rgba(229, 174, 0, 0.24) !important;
+}
+
+.jum-builder-nav .jum-btn-next:hover {
+  background: #E5AE00 !important;
+  border-color: #E5AE00 !important;
+}
+
+.jum-builder-nav .jum-btn-back,
+.jum-builder-nav .jum-btn-draft {
+  border-radius: 12px !important;
+  border: 1.5px solid #DCE4F0 !important;
+  background: #FFFFFF !important;
+  color: #344054 !important;
+  font-weight: 600 !important;
+}
+
+.jum-builder-nav .jum-btn-back:hover,
+.jum-builder-nav .jum-btn-draft:hover {
+  border-color: #1652B8 !important;
+  color: #1652B8 !important;
+  background: #F1F6FF !important;
+}
+
+/* 7. Ensure Course Studio KPI & Card Icons Are Harmonized & Balanced */
+@media (max-width: 960px) {
+  .jum-content-type-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 640px) {
+  .jum-builder-header,
+  .jum-progress-bar-wrapper,
+  .jum-builder-body,
+  .jum-builder-nav {
+    padding-left: 18px !important;
+    padding-right: 18px !important;
+  }
+  .jum-form-grid,
+  .jum-form-grid--balanced,
+  .jum-check-grid,
+  .jum-content-type-grid {
+    grid-template-columns: 1fr !important;
+    gap: 14px !important;
+  }
+  .jum-builder-nav .jum-nav-start {
+    flex-wrap: wrap;
+  }
+  .jum-builder-nav .jum-btn-next {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
 
