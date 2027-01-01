@@ -1,4 +1,4 @@
-name: Build Instructify CPD Academy Android APK
+name: Build & Release Instructify CPD Academy (Android APK + Windows EXE)
 
 on:
   workflow_dispatch:
@@ -7,6 +7,9 @@ on:
     paths:
       - 'cpd-academy/**'
       - '.github/workflows/build-cpd-android-apk.yml'
+
+permissions:
+  contents: write
 
 jobs:
   build-android-apk:
@@ -67,3 +70,26 @@ jobs:
           name: Instructify-CPD-Academy-Android-APK
           path: cpd-academy/Instructify-CPD-Academy.apk
           retention-days: 90
+
+      - name: Publish direct public download links to GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="cpd-academy-latest"
+          TITLE="Instructify CPD Academy (Android APK & Windows Installer)"
+          NOTES="Download and install **Instructify CPD Academy** directly — no GitHub account required:\n\n- **Android (.apk)**: Tap \`Instructify-CPD-Academy.apk\` on your Android phone or tablet and allow installation.\n- **Windows (.exe)**: Run \`Instructify-CPD-Academy-Setup.exe\` on Windows 10/11 to install with Desktop & Start Menu shortcuts.\n\nIncludes the 3 flagship Kenyan CPD courses (Digital Literacy, ICT Integration, Artificial Intelligence for Educators), 5-stage practical lessons, offline support, M-Pesa checkout workflow, and QR-verifiable PDF certificates."
+
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" \
+              Instructify-CPD-Academy.apk \
+              release/Instructify-CPD-Academy-Setup.exe \
+              --clobber
+            gh release edit "$TAG" --title "$TITLE" --notes "$(printf '%b' "$NOTES")" --latest
+          else
+            gh release create "$TAG" \
+              Instructify-CPD-Academy.apk \
+              release/Instructify-CPD-Academy-Setup.exe \
+              --title "$TITLE" \
+              --notes "$(printf '%b' "$NOTES")" \
+              --latest
+          fi
