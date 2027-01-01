@@ -40,21 +40,23 @@ export const DashboardPage: React.FC = () => {
   const enrolledIds = new Set(myEnrolments.map((e) => e.courseId));
   const recommendedCourses = courses.filter((c) => c.published && !enrolledIds.has(c.id));
 
-  const firstName = currentUser.fullName.split(' ')[0];
+  const rawFirst = currentUser.fullName.trim().split(/\s+/)[0] || 'Educator';
+  const firstName = rawFirst.charAt(0).toUpperCase() + rawFirst.slice(1);
 
   return (
-    <div className="space-y-7">
+    <div className="space-y-6">
       {/* Welcome Banner */}
-      <section className="relative overflow-hidden rounded-[24px] bg-gradient-to-r from-navy-900 via-navy-800 to-royal-600 p-6 text-white shadow-card sm:p-8">
-        <div className="relative z-10 flex flex-col justify-between gap-6 lg:flex-row lg:items-center">
-          <div>
-            <p className="inline-flex items-center gap-1.5 rounded-full bg-white/15 px-3 py-1 text-xs font-bold text-gold-500">
+      <section className="relative overflow-hidden rounded-[22px] bg-gradient-to-r from-navy-900 via-navy-800 to-royal-600 px-6 py-6 text-white shadow-card sm:px-8 sm:py-7">
+        <div className="pointer-events-none absolute -right-12 -top-12 h-48 w-48 rounded-full bg-gold-500/10 blur-2xl" />
+        <div className="relative z-10 flex flex-col justify-between gap-5 lg:flex-row lg:items-center">
+          <div className="max-w-xl">
+            <p className="inline-flex items-center gap-1.5 rounded-full bg-white/15 px-3 py-1 text-[11.5px] font-bold tracking-wide text-gold-500">
               <Sparkles className="h-3.5 w-3.5" /> Teacher CPD Dashboard
             </p>
-            <h1 className="mt-3 text-2xl font-extrabold sm:text-3xl">
+            <h1 className="mt-2.5 text-[26px] font-extrabold leading-tight tracking-tight sm:text-[31px]">
               Welcome back, {firstName}!
             </h1>
-            <p className="mt-1.5 max-w-xl text-sm text-royal-100 sm:text-base">
+            <p className="mt-1.5 text-[14.5px] leading-relaxed text-royal-100 sm:text-[15.5px]">
               Continue building your digital teaching skills. Every practical lesson moves you
               closer to verifiable classroom mastery.
             </p>
@@ -85,20 +87,22 @@ export const DashboardPage: React.FC = () => {
       </section>
 
       {/* Learning Progress Stats */}
-      <section className="grid grid-cols-2 gap-4 lg:grid-cols-4">
+      <section className="grid grid-cols-2 gap-3.5 lg:grid-cols-4 lg:gap-4">
         {[
           { label: 'Courses Enrolled', value: myEnrolments.length, icon: BookOpen, tone: 'bg-royal-50 text-royal-600' },
           { label: 'Courses Completed', value: completedCoursesCount, icon: CheckCircle2, tone: 'bg-tealbrand-100 text-tealbrand-600' },
           { label: 'Lessons Completed', value: totalLessonsCompleted, icon: Clock, tone: 'bg-royal-50 text-navy-800' },
           { label: 'Certificates Earned', value: myCerts.length, icon: Award, tone: 'bg-gold-100 text-ink-900' },
         ].map(({ label, value, icon: Icon, tone }) => (
-          <div key={label} className="academy-card flex items-center gap-3.5 p-4 sm:p-5">
-            <div className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl ${tone}`}>
-              <Icon className="h-6 w-6" />
+          <div key={label} className="academy-card-hover flex items-center gap-3.5 px-4 py-4 sm:px-5">
+            <div className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-xl ${tone}`}>
+              <Icon className="h-5 w-5" />
             </div>
-            <div>
-              <p className="text-2xl font-extrabold text-navy-900">{value}</p>
-              <p className="text-xs font-medium text-ink-600">{label}</p>
+            <div className="min-w-0">
+              <p className="text-[24px] font-extrabold leading-none tabular-nums text-navy-900">
+                {value}
+              </p>
+              <p className="mt-1 truncate text-[12.5px] font-medium text-ink-600">{label}</p>
             </div>
           </div>
         ))}
@@ -106,26 +110,28 @@ export const DashboardPage: React.FC = () => {
 
       {/* My Learning */}
       <section>
-        <div className="mb-4 flex items-center justify-between">
+        <div className="mb-3.5 flex items-end justify-between">
           <div>
-            <h2 className="text-xl font-extrabold text-navy-900">My Learning</h2>
-            <p className="text-sm text-ink-600">Pick up right where you paused.</p>
+            <h2 className="text-[20px] font-extrabold leading-tight text-navy-900">My Learning</h2>
+            <p className="mt-0.5 text-[13.5px] text-ink-600">Pick up right where you paused.</p>
           </div>
-          <Link to="/my-learning" className="text-sm font-bold text-royal-600 hover:underline">
+          <Link to="/my-learning" className="text-[13.5px] font-bold text-royal-600 hover:underline">
             View All →
           </Link>
         </div>
 
         {myEnrolments.length === 0 ? (
-          <div className="academy-card flex flex-col items-center justify-center p-8 text-center">
-            <Compass className="h-10 w-10 text-royal-600" />
-            <h3 className="mt-3 text-lg font-bold text-navy-900">No courses enrolled yet</h3>
-            <p className="mt-1 max-w-md text-sm text-ink-600">
+          <div className="academy-card flex flex-col items-center justify-center px-6 py-7 text-center sm:py-8">
+            <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-royal-50 text-royal-600">
+              <Compass className="h-6 w-6" />
+            </div>
+            <h3 className="mt-3 text-[17px] font-bold text-navy-900">No courses enrolled yet</h3>
+            <p className="mt-1 max-w-md text-[13.5px] leading-relaxed text-ink-600">
               Explore our 3 flagship courses in Digital Literacy, ICT Integration, and AI for
               Educators to begin your CPD journey.
             </p>
             <Link to="/courses" className="btn-primary mt-4">
-              Browse Flagship Courses
+              Browse Flagship Courses <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
         ) : (

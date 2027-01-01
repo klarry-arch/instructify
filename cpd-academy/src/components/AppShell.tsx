@@ -71,15 +71,15 @@ export const AppShell: React.FC = () => {
           collapsed ? 'w-[78px]' : 'w-[252px]'
         }`}
       >
-        <div className="flex h-[74px] items-center justify-between border-b border-white/10 px-4">
+        <div className="flex h-[68px] shrink-0 items-center justify-between border-b border-white/10 px-4">
           <Link to="/dashboard" className="flex items-center gap-2.5 overflow-hidden">
-            <img src="/icons/icon.svg" alt="Instructify CPD" className="h-9 w-9 shrink-0 rounded-xl" />
+            <img src="/icons/icon.svg" alt="Instructify CPD" className="h-9 w-9 shrink-0 rounded-xl shadow-sm" />
             {!collapsed && (
               <div className="leading-tight">
                 <span className="block text-[15px] font-extrabold tracking-tight text-white">
-                  {branding.academyName.replace(' Academy', '')}
+                  Instructify
                 </span>
-                <span className="block text-[11px] font-semibold uppercase tracking-wider text-gold-500">
+                <span className="block text-[10.5px] font-bold uppercase tracking-[0.12em] text-gold-500">
                   CPD Academy
                 </span>
               </div>
@@ -95,7 +95,7 @@ export const AppShell: React.FC = () => {
           </button>
         </div>
 
-        <nav className="flex-1 space-y-1.5 px-3 py-4" aria-label="Main navigation">
+        <nav className="flex-1 space-y-1 overflow-y-auto px-3 py-3.5" aria-label="Main navigation">
           {navItems.map(({ to, label, icon: Icon }) => (
             <NavLink
               key={to}
@@ -159,17 +159,26 @@ export const AppShell: React.FC = () => {
           </div>
         </nav>
 
-        <div className="border-t border-white/10 p-3">
+        <div className="shrink-0 border-t border-white/10 p-3">
           {!collapsed && currentUser && (
-            <div className="mb-2.5 rounded-xl bg-white/10 px-3 py-2">
-              <p className="truncate text-xs font-bold text-white">{currentUser.fullName}</p>
-              <p className="truncate text-[11px] capitalize text-gold-500">{currentUser.role}</p>
+            <div className="mb-2.5 flex items-center gap-2.5 rounded-xl bg-white/10 px-3 py-2.5">
+              <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-gold-500 text-xs font-extrabold uppercase text-ink-900">
+                {currentUser.fullName.trim().charAt(0) || 'T'}
+              </span>
+              <div className="min-w-0">
+                <p className="truncate text-[13px] font-bold capitalize text-white">
+                  {currentUser.fullName}
+                </p>
+                <p className="truncate text-[11px] font-medium capitalize text-gold-500">
+                  {currentUser.role}
+                </p>
+              </div>
             </div>
           )}
           <button
             type="button"
             onClick={handleSignOut}
-            className="flex w-full items-center justify-center gap-2 rounded-xl border border-white/20 px-3 py-2 text-xs font-semibold text-royal-100 hover:bg-white/10 hover:text-white"
+            className="flex w-full items-center justify-center gap-2 rounded-xl border border-white/20 px-3 py-2 text-xs font-semibold text-royal-100 transition hover:bg-white/10 hover:text-white"
           >
             <LogOut className="h-4 w-4" />
             {!collapsed && <span>Sign Out</span>}
@@ -180,14 +189,16 @@ export const AppShell: React.FC = () => {
       {/* Main Content Area */}
       <div className="flex min-w-0 flex-1 flex-col">
         {/* Top Bar */}
-        <header className="no-print sticky top-0 z-30 flex h-[64px] items-center justify-between border-b border-surface-divider bg-white/95 px-4 backdrop-blur md:px-6">
+        <header className="no-print sticky top-0 z-30 border-b border-surface-divider bg-white/95 backdrop-blur">
+          <div className="flex h-[60px] items-center justify-between px-4 md:px-7">
           <div className="flex items-center gap-2.5">
             <Link to="/dashboard" className="flex items-center gap-2 md:hidden">
               <img src="/icons/icon.svg" alt="Instructify" className="h-8 w-8 rounded-lg" />
               <span className="text-sm font-extrabold text-navy-900">Instructify CPD</span>
             </Link>
             {isDemoMode && (
-              <span className="hidden rounded-full bg-gold-100 px-2.5 py-1 text-[11px] font-bold text-ink-900 sm:inline-flex">
+              <span className="hidden items-center gap-1.5 rounded-full border border-royal-100 bg-royal-50 px-3 py-1 text-[11.5px] font-semibold text-navy-800 sm:inline-flex">
+                <span className="h-1.5 w-1.5 rounded-full bg-royal-600" />
                 Local Demo Mode (Firebase Ready)
               </span>
             )}
@@ -268,10 +279,12 @@ export const AppShell: React.FC = () => {
               )}
             </div>
           </div>
+          </div>
+          <div className="h-[3px] bg-gradient-to-r from-gold-500 via-gold-600 to-gold-500" />
         </header>
 
         {/* Page Container */}
-        <main className="pb-safe-nav mx-auto w-full max-w-[1240px] flex-1 px-4 py-6 md:px-7 md:pb-10">
+        <main className="pb-safe-nav mx-auto w-full max-w-[1200px] flex-1 px-4 py-5 md:px-7 md:py-6 md:pb-10">
           <Outlet />
         </main>
       </div>
