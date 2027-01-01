@@ -178,9 +178,14 @@ namespace InstructifyCPDAcademySetup
             _btnCancel.Enabled = false;
             try
             {
-                _statusLabel.Text = "Preparing installation folder...";
+                _statusLabel.Text = "Closing any running academy instance...";
                 _progress.Value = 15;
                 Application.DoEvents();
+
+                foreach (Process p in Process.GetProcessesByName("Instructify-CPD-Academy"))
+                {
+                    try { p.Kill(); p.WaitForExit(3000); } catch { }
+                }
 
                 Directory.CreateDirectory(_installDir);
                 string appDir = Path.Combine(_installDir, "app");
@@ -200,7 +205,22 @@ namespace InstructifyCPDAcademySetup
                     }
                 }
 
-                ZipFile.ExtractToDirectory(tempZip, _installDir);
+                using (ZipArchive archive = ZipFile.OpenRead(tempZip))
+                {
+                    foreach (ZipArchiveEntry entry in archive.Entries)
+                    {
+                        string destPath = Path.Combine(_installDir, entry.FullName);
+                        if (string.IsNullOrEmpty(entry.Name))
+                        {
+                            Directory.CreateDirectory(destPath);
+                        }
+                        else
+                        {
+                            Directory.CreateDirectory(Path.GetDirectoryName(destPath));
+                            entry.ExtractToFile(destPath, true);
+                        }
+                    }
+                }
                 try { File.Delete(tempZip); } catch { }
 
                 // Copy self as uninstaller
