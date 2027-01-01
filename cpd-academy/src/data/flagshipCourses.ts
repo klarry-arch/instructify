@@ -112,7 +112,7 @@ export const FLAGSHIP_COURSES: Course[] = [
     priceKes: 1500,
     isFlagship: true,
     published: true,
-    thumbnail: '/images/course-digital.png',
+    thumbnail: '/images/course-digital.jpg',
     instructorName: 'Grace Wanjiku, M.Ed.',
     instructorTitle: 'Lead Digital Literacy Facilitator',
     outcomes: [
@@ -410,7 +410,7 @@ export const FLAGSHIP_COURSES: Course[] = [
     priceKes: 2000,
     isFlagship: true,
     published: true,
-    thumbnail: '/images/course-ict.png',
+    thumbnail: '/images/course-ict.jpg',
     instructorName: 'Dr. Samuel Ochieng',
     instructorTitle: 'ICT Pedagogy & CBC Specialist',
     outcomes: [
@@ -655,7 +655,7 @@ export const FLAGSHIP_COURSES: Course[] = [
     priceKes: 2500,
     isFlagship: true,
     published: true,
-    thumbnail: '/images/course-ai.png',
+    thumbnail: '/images/course-ai.jpg',
     instructorName: 'Alex Kipchirchir',
     instructorTitle: 'EdTech & AI Pedagogy Director',
     outcomes: [

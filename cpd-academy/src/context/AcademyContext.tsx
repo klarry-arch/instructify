@@ -44,6 +44,11 @@ function loadInitialState(): PersistedState {
     if (raw) {
       const parsed = JSON.parse(raw) as PersistedState;
       if (parsed && Array.isArray(parsed.courses) && parsed.courses.length > 0) {
+        // Migrate legacy .png course thumbnails to updated .jpg photos automatically
+        parsed.courses = parsed.courses.map((c) => ({
+          ...c,
+          thumbnail: c.thumbnail.replace(/\/images\/course-(digital|ict|ai)\.png$/i, '/images/course-$1.jpg'),
+        }));
         return parsed;
       }
     }

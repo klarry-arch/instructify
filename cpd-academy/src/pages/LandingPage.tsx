@@ -134,8 +134,8 @@ export const LandingPage: React.FC = () => {
           <div className="lg:col-span-5">
             <div className="relative overflow-hidden rounded-[28px] border border-surface-border bg-navy-900 p-6 text-white shadow-card-hover">
               <img
-                src="/images/hero.png"
-                alt="Kenyan educators collaborating with digital teaching tools"
+                src="/images/hero.jpg"
+                alt="Kenyan educators collaborating with an interactive digital smart board"
                 className="h-56 w-full rounded-2xl object-cover"
               />
               <div className="mt-5 space-y-3">
@@ -207,23 +207,41 @@ export const LandingPage: React.FC = () => {
           </div>
 
           <div className="mt-10 grid gap-6 md:grid-cols-3">
-            {LEARNING_PATHWAYS.map((p) => (
-              <div key={p.id} className="academy-card-hover flex flex-col p-6">
-                <span className="inline-flex w-fit rounded-lg bg-royal-50 px-3 py-1 text-xs font-bold text-royal-600">
-                  {p.code}
-                </span>
-                <h3 className="mt-4 text-xl font-bold text-navy-900">{p.title}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-ink-600">{p.objective}</p>
-                <ul className="mt-5 space-y-2 border-t border-surface-divider pt-4 text-sm text-ink-900">
-                  {p.courseSummaries.map((item) => (
-                    <li key={item} className="flex items-start gap-2">
-                      <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-tealbrand-500" />
-                      <span>{item}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
+            {LEARNING_PATHWAYS.map((p) => {
+              const pathwayImage =
+                p.id === 'digital-literacy'
+                  ? '/images/pathway-digital.jpg'
+                  : p.id === 'ict-integration'
+                    ? '/images/pathway-ict.jpg'
+                    : '/images/pathway-ai.jpg';
+              return (
+                <div key={p.id} className="academy-card-hover flex flex-col overflow-hidden">
+                  <div className="aspect-[16/9] w-full overflow-hidden bg-navy-900">
+                    <img
+                      src={pathwayImage}
+                      alt={p.title}
+                      className="h-full w-full object-cover"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div className="flex flex-1 flex-col p-6">
+                    <span className="inline-flex w-fit rounded-lg bg-royal-50 px-3 py-1 text-xs font-bold text-royal-600">
+                      {p.code}
+                    </span>
+                    <h3 className="mt-3 text-xl font-bold text-navy-900">{p.title}</h3>
+                    <p className="mt-2 text-sm leading-relaxed text-ink-600">{p.objective}</p>
+                    <ul className="mt-5 space-y-2 border-t border-surface-divider pt-4 text-sm text-ink-900">
+                      {p.courseSummaries.map((item) => (
+                        <li key={item} className="flex items-start gap-2">
+                          <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-tealbrand-500" />
+                          <span>{item}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </div>
+              );
+            })}
           </div>
         </div>
       </section>
