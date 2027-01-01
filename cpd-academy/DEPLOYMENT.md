@@ -49,3 +49,31 @@ firebase deploy --only hosting
 
 - **Certificates**: Generated strictly as *Instructify CPD Academy Certificates of Completion* with QR verification. Do not describe certificates as TSC-accredited unless official accreditation is granted.
 - **Kenya Data Protection Act, 2019**: The public verification endpoint (`/verify/:code`) returns only the holder’s name, course completed, completion date, certificate number, and verification status — withholding email, phone, and school records.
+
+## 5. Windows Desktop Installer (.exe)
+
+A self-contained Windows Setup executable with the embedded **Instructify CPD Academy** icon is pre-built at:
+
+- `release/Instructify-CPD-Academy-Setup.exe`
+
+Double-click to install into `%LocalAppData%\Instructify CPD Academy` (no Administrator password required). It creates a Desktop shortcut and Start Menu entry with the Instructify icon and registers cleanly in Windows **Settings → Apps** for one-click uninstall.
+
+To rebuild the `.exe` after code updates:
+```powershell
+cd c:\instructify\cpd-academy
+npm.cmd run build
+powershell -ExecutionPolicy Bypass -File .\installer\build-windows-installer.ps1
+```
+
+## 6. Android Installable Package (.apk)
+
+- **Automatic Cloud Build (GitHub Actions)**: Every push to `cpd-academy/` (or manual click of **Actions → Build Instructify CPD Academy Android APK → Run workflow**) compiles `Instructify-CPD-Academy.apk` with all 5 branded launcher icon densities (`mdpi`–`xxxhdpi`) and publishes it under **Artifacts**.
+- **Local Android Studio Build**:
+  ```powershell
+  cd c:\instructify\cpd-academy
+  npm.cmd install --no-save @capacitor/core @capacitor/cli @capacitor/android
+  npm.cmd run build
+  npx cap add android
+  powershell -ExecutionPolicy Bypass -File .\installer\apply-android-icons.ps1
+  npx cap open android
+  ```

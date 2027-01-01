@@ -1,0 +1,69 @@
+name: Build Instructify CPD Academy Android APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'cpd-academy/**'
+      - '.github/workflows/build-cpd-android-apk.yml'
+
+jobs:
+  build-android-apk:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: cpd-academy
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Set up Java 21 (for Android Gradle)
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '21'
+
+      - name: Install dependencies & Capacitor Android
+        run: |
+          npm install --no-audit --no-fund
+          npm install --no-save @capacitor/core@^7.0.0 @capacitor/cli@^7.0.0 @capacitor/android@^7.0.0
+
+      - name: Build production web bundle
+        run: npm run build
+
+      - name: Generate Capacitor Android project & apply Instructify icons
+        run: |
+          if [ ! -d "android" ]; then
+            npx cap add android
+          else
+            npx cap sync android
+          fi
+          mkdir -p android/app/src/main/res/mipmap-mdpi android/app/src/main/res/mipmap-hdpi android/app/src/main/res/mipmap-xhdpi android/app/src/main/res/mipmap-xxhdpi android/app/src/main/res/mipmap-xxxhdpi
+          for pair in "mipmap-mdpi:icon-48.png" "mipmap-hdpi:icon-72.png" "mipmap-xhdpi:icon-96.png" "mipmap-xxhdpi:icon-144.png" "mipmap-xxxhdpi:icon-192.png"; do
+            dir="${pair%%:*}"
+            file="${pair##*:}"
+            cp "installer/icons/$file" "android/app/src/main/res/$dir/ic_launcher.png"
+            cp "installer/icons/$file" "android/app/src/main/res/$dir/ic_launcher_round.png"
+            cp "installer/icons/$file" "android/app/src/main/res/$dir/ic_launcher_foreground.png"
+          done
+
+      - name: Build installable Android APK
+        run: |
+          cd android
+          chmod +x gradlew
+          ./gradlew assembleDebug
+          cp app/build/outputs/apk/debug/app-debug.apk ../Instructify-CPD-Academy.apk
+
+      - name: Upload Instructify-CPD-Academy.apk artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Instructify-CPD-Academy-Android-APK
+          path: cpd-academy/Instructify-CPD-Academy.apk
+          retention-days: 90
