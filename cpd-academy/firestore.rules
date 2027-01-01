@@ -1,0 +1,73 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function userRole() {
+      return get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role;
+    }
+
+    function isAdmin() {
+      return isSignedIn() && userRole() == 'admin';
+    }
+
+    function isInstructorOrAdmin() {
+      return isSignedIn() && (userRole() == 'instructor' || userRole() == 'admin');
+    }
+
+    // Users: learners can read/edit only their own profile (cannot self-promote role)
+    match /users/{userId} {
+      allow read: if isSignedIn() && (request.auth.uid == userId || isAdmin());
+      allow create: if isSignedIn() && request.auth.uid == userId && request.resource.data.role == 'learner';
+      allow update: if isSignedIn() && (
+        (request.auth.uid == userId && request.resource.data.role == resource.data.role) || isAdmin()
+      );
+    }
+
+    // Courses, Modules, Lessons: published courses readable by signed-in users; editable by instructor/admin
+    match /courses/{courseId} {
+      allow read: if resource.data.published == true || isInstructorOrAdmin();
+      allow write: if isInstructorOrAdmin();
+    }
+
+    // Enrolments: STRICTLY created/unlocked by backend Cloud Functions after server-side payment verification
+    match /enrolments/{enrolmentId} {
+      allow read: if isSignedIn() && (resource.data.userId == request.auth.uid || isInstructorOrAdmin());
+      allow create, delete: if isAdmin();
+      allow update: if isSignedIn() && (
+        (resource.data.userId == request.auth.uid
+          && request.resource.data.paymentStatus == resource.data.paymentStatus
+          && request.resource.data.courseId == resource.data.courseId)
+        || isAdmin()
+      );
+    }
+
+    // Payments: read-only for owner and admin; writes strictly via Cloud Functions
+    match /payments/{paymentId} {
+      allow read: if isSignedIn() && (resource.data.userId == request.auth.uid || isAdmin());
+      allow write: if false;
+    }
+
+    // Activity submissions & assessment attempts
+    match /activitySubmissions/{subId} {
+      allow read: if isSignedIn() && (resource.data.userId == request.auth.uid || isInstructorOrAdmin());
+      allow create: if isSignedIn() && request.resource.data.userId == request.auth.uid;
+      allow update: if isInstructorOrAdmin() || (isSignedIn() && resource.data.userId == request.auth.uid);
+    }
+
+    match /assessmentAttempts/{attemptId} {
+      allow read: if isSignedIn() && (resource.data.userId == request.auth.uid || isInstructorOrAdmin());
+      allow create: if isSignedIn() && request.resource.data.userId == request.auth.uid;
+      allow update, delete: if isAdmin();
+    }
+
+    // Public certificate verification (stores minimal non-PII fields only)
+    match /certificates/{certId} {
+      allow get: if true;
+      allow list: if isSignedIn();
+      allow write: if isAdmin();
+    }
+  }
+}

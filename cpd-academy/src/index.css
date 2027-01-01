@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+    scroll-behavior: smooth;
+    color: #172033;
+    background-color: #f6f8fc;
+  }
+
+  :focus-visible {
+    outline: 3px solid #246bce;
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-gold-500 px-5 py-3 text-[15px] font-bold text-ink-900 shadow-cta transition hover:bg-gold-600 active:translate-y-[1px] disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-royal-600 px-5 py-3 text-[15px] font-semibold text-white transition hover:bg-navy-800 active:translate-y-[1px] disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-royal-600 bg-white px-5 py-3 text-[15px] font-semibold text-royal-600 transition hover:bg-royal-50 active:translate-y-[1px] disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .academy-card {
+    @apply rounded-[20px] border border-surface-border bg-white shadow-card transition duration-200;
+  }
+
+  .academy-card-hover {
+    @apply academy-card hover:-translate-y-0.5 hover:shadow-card-hover;
+  }
+
+  .field-input {
+    @apply w-full rounded-[10px] border border-[#CDD5DF] bg-white px-3.5 py-2.5 text-[15px] text-ink-900 placeholder:text-ink-400 focus:border-royal-600 focus:outline-none focus:ring-4 focus:ring-royal-500/15;
+  }
+
+  .field-label {
+    @apply mb-1.5 block text-sm font-semibold text-ink-900;
+  }
+}
+
+/* Safe area padding for Android/iOS bottom navigation */
+.pb-safe-nav {
+  padding-bottom: calc(4.75rem + env(safe-area-inset-bottom, 0px));
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
