@@ -54,61 +54,72 @@ namespace InstructifyCPDAcademy
                 return;
             }
 
-            int port = GetFreeTcpPort();
-            _baseUrl = "http://127.0.0.1:" + port + "/";
-
-            _listener = new HttpListener();
-            _listener.Prefixes.Add(_baseUrl);
-            try
+            // Single-instance check: if already running, just open the app window on the existing port
+            string portFile = Path.Combine(baseDir, ".active-port");
+            bool createdNew;
+            using (Mutex mutex = new Mutex(true, "InstructifyCPDAcademySingleInstanceMutex", out createdNew))
             {
-                _listener.Start();
-            }
-            catch (Exception ex)
-            {
-                MessageBox.Show("Unable to start local academy server: " + ex.Message, "Instructify CPD Academy", MessageBoxButtons.OK, MessageBoxIcon.Error);
-                return;
-            }
+                if (!createdNew)
+                {
+                    if (File.Exists(portFile))
+                    {
+                        string existingPort = File.ReadAllText(portFile).Trim();
+                        if (!string.IsNullOrEmpty(existingPort))
+                        {
+                            _baseUrl = "http://127.0.0.1:" + existingPort + "/";
+                            OpenAppWindow(baseDir);
+                            return;
+                        }
+                    }
+                }
 
-            Thread serverThread = new Thread(ServeLoop) { IsBackground = true };
-            serverThread.Start();
+                int port = GetFreeTcpPort();
+                _baseUrl = "http://127.0.0.1:" + port + "/";
 
-            // System tray icon for instant reopen / clean exit
-            NotifyIcon tray = new NotifyIcon();
-            string icoFile = Path.Combine(baseDir, "instructify-cpd.ico");
-            tray.Icon = File.Exists(icoFile) ? new Icon(icoFile) : Icon.ExtractAssociatedIcon(Application.ExecutablePath);
-            tray.Text = "Instructify CPD Academy";
-            tray.Visible = true;
+                _listener = new HttpListener();
+                _listener.Prefixes.Add(_baseUrl);
+                try
+                {
+                    _listener.Start();
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show("Unable to start local academy server: " + ex.Message, "Instructify CPD Academy", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    return;
+                }
 
-            ContextMenuStrip menu = new ContextMenuStrip();
-            menu.Items.Add("Open Instructify CPD Academy", null, (s, e) => OpenAppWindow(baseDir));
-            menu.Items.Add(new ToolStripSeparator());
-            menu.Items.Add("Exit Academy", null, (s, e) =>
-            {
-                _running = false;
-                try { _listener.Stop(); } catch { }
-                tray.Visible = false;
-                Application.Exit();
-            });
-            tray.ContextMenuStrip = menu;
-            tray.DoubleClick += (s, e) => OpenAppWindow(baseDir);
+                try { File.WriteAllText(portFile, port.ToString()); } catch { }
 
-            Process appProc = OpenAppWindow(baseDir);
-            if (appProc != null)
-            {
-                appProc.EnableRaisingEvents = true;
-                appProc.Exited += (s, e) =>
+                Thread serverThread = new Thread(ServeLoop) { IsBackground = true };
+                serverThread.Start();
+
+                // System tray icon keeps the embedded server alive cleanly even when Edge/Chrome reuses a parent process
+                NotifyIcon tray = new NotifyIcon();
+                string icoFile = Path.Combine(baseDir, "instructify-cpd.ico");
+                tray.Icon = File.Exists(icoFile) ? new Icon(icoFile) : Icon.ExtractAssociatedIcon(Application.ExecutablePath);
+                tray.Text = "Instructify CPD Academy (Running)";
+                tray.Visible = true;
+
+                ContextMenuStrip menu = new ContextMenuStrip();
+                menu.Items.Add("Open Instructify CPD Academy", null, (s, e) => OpenAppWindow(baseDir));
+                menu.Items.Add(new ToolStripSeparator());
+                menu.Items.Add("Exit Academy", null, (s, e) =>
                 {
                     _running = false;
                     try { _listener.Stop(); } catch { }
-                    try { tray.Visible = false; } catch { }
+                    try { if (File.Exists(portFile)) File.Delete(portFile); } catch { }
+                    tray.Visible = false;
                     Application.Exit();
-                };
-            }
+                });
+                tray.ContextMenuStrip = menu;
+                tray.DoubleClick += (s, e) => OpenAppWindow(baseDir);
 
-            Application.Run();
+                OpenAppWindow(baseDir);
+                Application.Run();
+            }
         }
 
-        private static Process OpenAppWindow(string baseDir)
+        private static void OpenAppWindow(string baseDir)
         {
             string profileDir = Path.Combine(baseDir, "profile");
             Directory.CreateDirectory(profileDir);
@@ -131,17 +142,17 @@ namespace InstructifyCPDAcademy
                         ProcessStartInfo psi = new ProcessStartInfo
                         {
                             FileName = browser,
-                            Arguments = string.Format("--app=\"{0}\" --user-data-dir=\"{1}\" --window-size=1280,820", _baseUrl, profileDir),
+                            Arguments = string.Format("--app=\"{0}\" --user-data-dir=\"{1}\" --window-size=1280,820 --no-first-run", _baseUrl, profileDir),
                             UseShellExecute = false
                         };
-                        return Process.Start(psi);
+                        Process.Start(psi);
+                        return;
                     }
                     catch { }
                 }
             }
 
             Process.Start(new ProcessStartInfo { FileName = _baseUrl, UseShellExecute = true });
-            return null;
         }
 
         private static int GetFreeTcpPort()
