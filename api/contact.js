@@ -96,8 +96,19 @@ export default async function handler(req, res) {
 
     const type = category || inquiryType || 'General Enquiry';
     const typeLower = type.toLowerCase();
-    const isSupport = SUPPORT_CATEGORIES.some(sc => typeLower.includes(sc));
-    const recipientEmail = isSupport ? 'support@instructify.co.ke' : 'info@instructify.co.ke';
+    const isAccounts = typeLower.includes('billing') || typeLower.includes('payment') || typeLower.includes('invoice');
+    const isTraining = typeLower.includes('training') || typeLower.includes('teacher professional development') || typeLower.includes('course development') || typeLower.includes('workshop');
+    const isPartnership = typeLower.includes('partnership');
+    const isSupport = !isAccounts && SUPPORT_CATEGORIES.some(sc => typeLower.includes(sc));
+    const recipientEmail = isAccounts
+      ? 'accounts@instructify.co.ke'
+      : isTraining
+        ? 'training@instructify.co.ke'
+        : isPartnership
+          ? 'partnerships@instructify.co.ke'
+          : isSupport
+            ? 'support@instructify.co.ke'
+            : 'info@instructify.co.ke';
     const recipientName = isSupport ? 'Instructify Support Desk' : 'Instructify Kenya Team';
 
     const ticketId = `IK-REF-${new Date().getFullYear()}-${Math.floor(100000 + Math.random() * 900000)}`;

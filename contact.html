@@ -1196,8 +1196,11 @@
             <span class="channel-badge" style="background:#DCEAFF; color:#123F91;">24/7 Desk</span>
           </div>
           <p class="channel-body">
-            <strong>Commercial &amp; Advisory:</strong> <a href="mailto:info@instructify.co.ke" style="color:#1652B8; text-decoration:underline;">info@instructify.co.ke</a><br>
-            <strong>Technical &amp; Help Desk:</strong> <a href="mailto:support@instructify.co.ke" style="color:#16875B; text-decoration:underline;">support@instructify.co.ke</a>
+            <strong>General &amp; Advisory:</strong> <a href="mailto:info@instructify.co.ke" style="color:#1652B8; text-decoration:underline;">info@instructify.co.ke</a><br>
+            <strong>Training &amp; Workshops:</strong> <a href="mailto:training@instructify.co.ke" style="color:#1652B8; text-decoration:underline;">training@instructify.co.ke</a><br>
+            <strong>Accounts &amp; Billing:</strong> <a href="mailto:accounts@instructify.co.ke" style="color:#123F91; text-decoration:underline;">accounts@instructify.co.ke</a><br>
+            <strong>Partnerships:</strong> <a href="mailto:partnerships@instructify.co.ke" style="color:#123F91; text-decoration:underline;">partnerships@instructify.co.ke</a><br>
+            <strong>Technical Support:</strong> <a href="mailto:support@instructify.co.ke" style="color:#16875B; text-decoration:underline;">support@instructify.co.ke</a>
           </p>
         </div>
         <div class="channel-action-row">
@@ -1366,22 +1369,26 @@
               <label class="form-label" for="contact-inquiry">Enquiry Category <span style="color:red;">*</span></label>
               <select id="contact-inquiry" class="form-select" required onchange="updateRoutingIndicator(this.value)">
                 <option value="" disabled selected>Select an enquiry category</option>
-                <optgroup label="General &amp; Commercial (routes to info@instructify.co.ke)">
+                <optgroup label="General &amp; Advisory (routes to info@instructify.co.ke)">
                   <option value="General enquiry">General enquiry</option>
                   <option value="Consultancy services">School Consultancy &amp; Advisory</option>
-                  <option value="Teacher professional development">Teacher CPD &amp; Institutional Training</option>
                   <option value="ICT infrastructure">Smart Classrooms &amp; Hardware Setup</option>
                   <option value="Software deployment">Software &amp; LMS Deployment</option>
                   <option value="EdTech solutions">EdTech Solutions &amp; ClassVR</option>
-                  <option value="Course development">Course Creation &amp; Curriculum Design</option>
-                  <option value="Partnership opportunity">Institutional Partnership</option>
                   <option value="Media and corporate communication">Media &amp; Communications</option>
+                </optgroup>
+                <optgroup label="Training &amp; Workshops (routes to training@instructify.co.ke)">
+                  <option value="Teacher professional development">Teacher CPD &amp; Institutional Training</option>
+                  <option value="Course development">Course Creation &amp; Curriculum Design</option>
+                </optgroup>
+                <optgroup label="Partnerships &amp; Accounts">
+                  <option value="Partnership opportunity">Institutional Partnership (partnerships@instructify.co.ke)</option>
+                  <option value="Billing or payment support">Billing, Invoices, LPOs &amp; M-Pesa (accounts@instructify.co.ke)</option>
                 </optgroup>
                 <optgroup label="Technical &amp; Platform Support (routes to support@instructify.co.ke)">
                   <option value="Technical support">Technical support</option>
                   <option value="Account and login problems">Account &amp; login assistance</option>
                   <option value="Platform access issues">Platform access &amp; course viewing</option>
-                  <option value="Billing or payment support">Billing or M-Pesa payment support</option>
                   <option value="Resource access problems">Resource &amp; scheme download problems</option>
                   <option value="Other">Other assistance</option>
                 </optgroup>
@@ -1820,13 +1827,15 @@ function updateRoutingIndicator(category) {
     'technical support',
     'account and login problems',
     'platform access issues',
-    'billing or payment support',
     'resource access problems',
     'other'
   ];
 
   const catLower = category.toLowerCase();
-  const isSupport = supportCategories.some(sc => catLower.includes(sc));
+  const isAccounts = catLower.includes('billing') || catLower.includes('payment') || catLower.includes('invoice');
+  const isTraining = catLower.includes('teacher professional development') || catLower.includes('course development') || catLower.includes('training');
+  const isPartnership = catLower.includes('partnership');
+  const isSupport = !isAccounts && supportCategories.some(sc => catLower.includes(sc));
 
   indicator.style.display = 'flex';
   indicator.style.alignItems = 'center';
@@ -1836,7 +1845,25 @@ function updateRoutingIndicator(category) {
   indicator.style.fontSize = '12.5px';
   indicator.style.fontWeight = '600';
 
-  if (isSupport) {
+  if (isAccounts) {
+    indicator.style.background = '#FFF2B8';
+    indicator.style.border = '1px solid #FFC928';
+    indicator.style.color = '#172033';
+    iconEl.textContent = '🧾';
+    textEl.innerHTML = 'Accounts, Invoices &amp; M-Pesa Desk &rarr; <strong>accounts@instructify.co.ke</strong>';
+  } else if (isTraining) {
+    indicator.style.background = '#F1F6FF';
+    indicator.style.border = '1px solid #C2DAFF';
+    indicator.style.color = '#123F91';
+    iconEl.textContent = '🎓';
+    textEl.innerHTML = 'Training &amp; CPD Programmes Desk &rarr; <strong>training@instructify.co.ke</strong>';
+  } else if (isPartnership) {
+    indicator.style.background = '#F1F6FF';
+    indicator.style.border = '1px solid #C2DAFF';
+    indicator.style.color = '#123F91';
+    iconEl.textContent = '🤝';
+    textEl.innerHTML = 'Institutional Partnerships Desk &rarr; <strong>partnerships@instructify.co.ke</strong>';
+  } else if (isSupport) {
     indicator.style.background = '#F1F6FF';
     indicator.style.border = '1px solid #C2DAFF';
     indicator.style.color = '#123F91';
@@ -1958,11 +1985,24 @@ async function handleContactSubmit(e) {
       document.getElementById('receipt-client-email').textContent = email;
       document.getElementById('receipt-time').textContent = new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) + ' at ' + new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
       
-      const isSupport = (data.routeEmail && data.routeEmail.includes('support')) || category.toLowerCase().includes('support');
+      const routeMail = (data.routeEmail || '').toLowerCase();
+      const catLower = category.toLowerCase();
       const deskEl = document.getElementById('receipt-destination-desk');
       const emailEl = document.getElementById('receipt-destination-email');
       if (deskEl && emailEl) {
-        if (isSupport) {
+        if (routeMail.includes('accounts') || catLower.includes('billing') || catLower.includes('payment')) {
+          deskEl.textContent = 'Instructify Accounts & Billing Desk';
+          emailEl.textContent = 'accounts@instructify.co.ke';
+          emailEl.href = 'mailto:accounts@instructify.co.ke';
+        } else if (routeMail.includes('training') || catLower.includes('teacher professional development') || catLower.includes('course development')) {
+          deskEl.textContent = 'Instructify Training & CPD Desk';
+          emailEl.textContent = 'training@instructify.co.ke';
+          emailEl.href = 'mailto:training@instructify.co.ke';
+        } else if (routeMail.includes('partnerships') || catLower.includes('partnership')) {
+          deskEl.textContent = 'Instructify Partnerships Desk';
+          emailEl.textContent = 'partnerships@instructify.co.ke';
+          emailEl.href = 'mailto:partnerships@instructify.co.ke';
+        } else if (routeMail.includes('support') || catLower.includes('support')) {
           deskEl.textContent = 'Instructify Technical Support Desk';
           emailEl.textContent = 'support@instructify.co.ke';
           emailEl.href = 'mailto:support@instructify.co.ke';
